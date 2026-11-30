@@ -1905,47 +1905,50 @@
 "linkedin-4495832263": "2026-11-30",
 "linkedin-4495800867": "2026-11-30",
 "linkedin-4494140059": "2026-11-30",
-"linkedin-4494412360": "2026-11-30"
+"linkedin-4494412360": "2026-11-30",
+"linkedin-4493895104": "2026-11-30",
+"linkedin-4496221758": "2026-11-30",
+"linkedin-4495860138": "2026-11-30"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (2 vues)",
 "n": 0,
-"at": "2026-11-30T22:10"
+"at": "2026-11-30T22:17"
 },
 "Linkedin": {
 "ok": true,
-"message": "88 offres",
-"n": 88,
-"at": "2026-11-30T22:12"
+"message": "112 offres",
+"n": 112,
+"at": "2026-11-30T22:20"
 },
 "Indeed": {
 "ok": true,
 "message": "23 offres",
 "n": 23,
-"at": "2026-11-30T22:13"
+"at": "2026-11-30T22:21"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-11-30T22:14"
+"at": "2026-11-30T22:22"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-11-30T22:14"
+"at": "2026-11-30T22:22"
 },
 "Alertes email": {
-"ok": false,
-"message": "erreur : error: LOGIN command error: BAD [b'Too many arguments provided af79cd13be357-949587b3977mb140054514785a']",
+"ok": true,
+"message": "erreur : GMAIL_USER doit être ton adresse email complète (ex. prenom.nom@gmail.com)",
 "n": 0,
-"at": "2026-11-30T22:14"
+"at": "2026-11-30T22:22"
 }
 },
-"updated": "2026-11-30T22:09:45+00:00",
+"updated": "2026-11-30T22:16:40+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -1954,6 +1957,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-11-30T22:09:45+00:00",
+"last_collect": "2026-11-30T22:16:40+00:00",
 "last_added": 0
 }
