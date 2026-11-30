@@ -18,7 +18,7 @@ from datetime import date, datetime, timedelta
 
 import requests
 
-from .common import UA, clean_html, make_id
+from .common import UA, clean_html, make_id, norm
 
 S = requests.Session()
 S.headers.update({"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"})
@@ -209,13 +209,19 @@ def _fallback_page(page: str) -> dict | None:
     """Page sans JSON-LD : titre (h1 / <title>), lieu « 06 - NICE », description (meta ou corps)."""
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S | re.I)
     title_tag = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
-    title = clean_html(h1.group(1)) if h1 else ""
+    h1_lines = [l.strip() for l in clean_html(h1.group(1)).split("\n") if l.strip()] if h1 else []
+    title = h1_lines[0] if h1_lines else ""
+    company_h1 = h1_lines[1] if len(h1_lines) > 1 else ""
     full = clean_html(title_tag.group(1)) if title_tag else ""
-    if not title:
-        title = re.split(r"\s[|–-]\s", full)[0]
+    full = re.split(r"\s\|\s", full)[0].strip()
+    if (not title or len(title) < 12 or norm(title) in ("offres partenaires", "offre d emploi", "detail de l offre")) and full:
+        title = re.sub(r"\s+\d{2}\s*-\s*[\w'’ -]+$", "", full).strip() or full
     if not title:
         return None
-    loc = re.search(r"\b(\d{2} - [A-ZÀ-Ÿ' -]{2,40})", clean_html(page[:200000]))
+    text = clean_html(page[:300000])
+    loc = re.search(r"\b(\d{2} - [A-ZÀ-Ÿ][A-ZÀ-Ÿa-zà-ÿ' -]{1,40})", full) or \
+        re.search(r"\b([A-ZÀ-Ÿ][\wÀ-ÿ'’ -]{1,40} - \d{2})\b", text) or \
+        re.search(r"\b(\d{2} - [A-ZÀ-Ÿ' -]{2,40})", text)
     body = re.search(r'itemprop="description"[^>]*>(.*?)</(?:div|p|section)>', page, re.S | re.I)
     if body:
         desc = clean_html(body.group(1))
@@ -224,7 +230,8 @@ def _fallback_page(page: str) -> dict | None:
         desc = clean_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", main.group(1) if main else page,
                                  flags=re.S | re.I))[:5000]
     comp = re.search(r'itemprop="(?:hiringOrganization|name)"[^>]*>(.*?)<', page, re.S | re.I)
-    return {"title": title.strip()[:200], "company": clean_html(comp.group(1))[:80] if comp else "",
+    company = company_h1 or (clean_html(comp.group(1)) if comp else "")
+    return {"title": title.strip()[:200], "company": company[:80],
             "location": loc.group(1).strip() if loc else "", "description": desc,
             "date_posted": "", "lat": None, "lon": None, "contract": ""}
 

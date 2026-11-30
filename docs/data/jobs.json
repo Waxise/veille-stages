@@ -88,93 +88,6 @@
 "score": 71
 },
 {
-"id": "hellowork-84220546",
-"source": "hellowork",
-"title": "Stage - Gestion des Approvisionnements Supply Chain H/F \n Schneider Electric",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/84220546.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "1a1a6667460b546c",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"autres_sources": [],
-"parts": {
-"cv": 0.346,
-"domaine": 0.95,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"supply chain",
-"supply",
-"approvisionnements"
-],
-"score": 68
-},
-{
-"id": "hellowork-85823436",
-"source": "hellowork",
-"title": "Stage Supply Planning H/F \n Virbac",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85823436.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "c22eaeaf6e40ff03",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.245,
-"domaine": 0.909,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"supply",
-"supply planning",
-"planning"
-],
-"score": 64
-},
-{
-"id": "hellowork-82661204",
-"source": "hellowork",
-"title": "Stage - Développement Commercial H/F \n GROUPE SAINT-GOBAIN",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/82661204.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "a7b23d2adcb16352",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.186,
-"domaine": 0.865,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"développement commercial",
-"commercial"
-],
-"score": 60
-},
-{
 "id": "linkedin-4494714463",
 "source": "linkedin",
 "title": "STAGIAIRE CHARGE COMMERCIAL H/F",
@@ -203,34 +116,6 @@
 "score": 58
 },
 {
-"id": "hellowork-84186048",
-"source": "hellowork",
-"title": "Stagiaire Assistant Transport et Logistique H/F \n Banana Moon",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/84186048.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "3ca4bd0963121c6e",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.117,
-"domaine": 0.753,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique",
-"transport"
-],
-"score": 53
-},
-{
 "id": "linkedin-4485786317",
 "source": "linkedin",
 "title": "Stage Contrôleur de Gestion Opérations H/F",
@@ -257,91 +142,6 @@
 "opérations"
 ],
 "score": 52
-},
-{
-"id": "hellowork-84260001",
-"source": "hellowork",
-"title": "Stage - Assistant Sécurité et Logistique H/F \n CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/84260001.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "5d74fd6654b813c8",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.143,
-"domaine": 0.632,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
-"score": 49
-},
-{
-"id": "hellowork-84433493",
-"source": "hellowork",
-"title": "Stage Logistique H/F \n Newrest Services & Supports",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/84433493.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "fe966b0ae1e8f970",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.054,
-"domaine": 0.632,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
-"score": 46
-},
-{
-"id": "francetravail-8823312",
-"source": "francetravail",
-"title": "Offres partenaires",
-"company": "",
-"location": "06 - VALLAURIS",
-"url": "https://candidat.francetravail.fr/offres/recherche/detail/8823312",
-"description": "Aide \n Stage Assistant Trade Marketing & Développement Commercial H/F\n Stage Assistant Trade Marketing & Développement Commercial H/F\n 06 - Mougins \n Postuler à l'offre Stage Assistant Trade Marketing & Développement Commercial H/F \n Ajouter cette offre à ma sélection Offre ajoutée à ma sélection \n Envoyer à un ami \n Voir plus d'options de partage Imprimer\n le détail de l'offre Stage Assistant Trade Marketing & Développement Commercial H/F \n Localiser\n le lieu de travail de l'offre Stage Assistant Trade Marketing & Développement Commercial H/F \nSignaler cette offre\n D'autres offres peuvent vous intéresser :\n (déjà vu) \nElectricien (H/F)\nBTP INTERIM\n -  83 - FREJUS \n Vous êtes électricien et souhaitez mettre vos compétences au service de nouveaux projets ? Rejoignez-nous !\nBTP INTERIM FRÉJUS recherche pour l'un de ses clients un ÉLECTRICIEN (H/F) afin...\n Intérim\n - Temps plein\nPublié il y a 18 jours\n Intérim\nTemps plein\n (déjà vu) \nChargé / Chargée des affaires réglementaires\nAROMATECH\n -  06 - ST CEZAIRE SUR SIAGNE \n Aromatech est une entreprise familiale créée en 1987 à Grasse, capitale mondiale des arômes et des parfums. \nAvec nos Business Units à travers le monde, nous concevons, produisons et commercialisons...\n CDI\n - Temps plein\nPublié il y a 7 jours\n CDI\nTemps plein\n (déjà vu) \nTechnicien d'Atelier H/F (H/F)\nINTERIMA PROVENCE\n -  06 - GRASSE \n Le bureau Interima de Grasse recherche un Technicien d'Atelier H/F pour l'un de ses clients à Grasse, acteur innovant dans les technologies de nébulisation et de froid de contact. Leader mondial en...\n Intérim\n - Temps plein\nPublié il y a 11 jours\n Intérim\nTemps plein\n (déjà vu) \nSpécialiste HPC et algorithmes pour la radioastronomie (H/F)\nOBSERVATOIRE DE LA COTE D'AZUR\n -  06 - NICE \n Type de recrutement : Chercheur en contrat CDD, temps plein, 1 an\nNiveau : Doctorat avec expérience (max 4 ans).\nSalaire : Rémunération brute de l'ordre de 3002€ à 3493€/mois suivant...\n CDD\n - Temps plein\nPublié il y a plus de 30 jours\n CDD\nTemps plein\n (déjà vu) \nLaborantin (F/H)\nRANDSTAD\n -  06 - Grasse \n Vous aurez pour tâches principales:\n- Procéder à l'échantillonnage en suivant les procédures\n- Préparation et vérification des éléments nécessaires à la production (matières premières, produits,...\n Intérim\n - Temps plein\nPublié il y a 13 jours\n Intérim\nTemps plein\n (déjà vu) \nChargé / Chargée des affaires réglementaires (H/F)\nR2T INDUSTRIE ET SERVICES\n -  06 - Grasse \n Notre agence R2T CANNES (06) recherche, pour l'un de ses clients basé sur Mouans sartoux, un(e) Chargé(e) des affaires règlementaires (f/h).\nIntégré(e) au sein de l'équipe qualité et en étroite...\n CDI\n - Temps plein\nPublié il y a 14 jours\n CDI\nTemps plein\n (déjà vu) \nTechnicien Etudes (H/F)\nAGISCOM SERVICES\n -  06 - Grasse \n Qui sommes-nous ?\nLe Groupe Agiscom est un acteur reconnu dans les études et travaux en électricité, notamment dans les domaines des réseaux électriques et des colonnes montantes.\nVotre mission...\n CDI\n - Temps plein\nPublié il y a plus de 30 jours\nSoyez parmi les 1ers à postuler\n CDI\nTemps plein\n (déjà vu) \nPRODUCT DEFINITION ANALYST (H/F)\nSOCIETE POUR L'INFORMATIQUE INDUSTRIELLE\n -  06 - VALBONNE \n Dans le cadre du développement de nos activités dans le secteur de l'aviation, nous recherchons un/une Product Definition Analyst pour notre agence à Sophia-Antipolis. \nVos responsabilités seront...\n CDI\n - Temps plein\nPublié il y a plus de 30 jours\n CDI\nTemps plein\n (déjà vu) \nElectricien (H/F)\nASSOCIATION HOSPITALIERE SAINTE MARIE\n -  06 - NICE \n Nous recherchons pour notre équipe des Services Généraux au sein du Centre Hospitalier Sainte Marie Nice un Electricien H/F dans le cadre d'un CDD de 6 mois à temps plein, renouvelable, à compter de...\n CDD\n - Temps plein\nPublié il y a 27 jours\n CDD\nTemps plein\n (déjà vu) \nPost-doctorant/e en Chimie Moléculaire (H/F)\nUNIVERSITE COTE D AZUR\n -  06 - Nice \n Titre du projet : Valorisation des co-produits de bioraffineries par le développement de thermodurcissables et de composites durables\nL'objectif principal de ce projet est de valoriser les...\n CDD\n - Temps plein\nPublié il y a 28 jours\n CDD\nTemps plein\nAfficher plus d'offres\n Découvrez d'autres services web\n Réussir son CV et sa lettre de\nmotivation\n Suscitez l’intérêt du recruteur et donnez-lui envie de vous rencontrer.\n B.A.BA Entretien\n Apprenez à préparer votre prochain entretien.\n Informations sur le marché du travail\n Accédez aux informations et statistiques sur ce métier.\n Simulateur en cas de reprise d'emploi salarié\n Estimez vos droits aux allocations et aides.\n Voir plus de services (Emploi store) \n × Service indisponible\n Fermer",
-"date_posted": "",
-"contract": "",
-"distance_km": 22.0,
-"fp": "459d4478fae99a3d",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"autres_sources": [],
-"parts": {
-"cv": 0.791,
-"domaine": 0.551,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [
-"trade",
-"développement commercial",
-"commercial",
-"trade marketing"
-],
-"score": 40
 },
 {
 "id": "linkedin-4487021917",
@@ -420,33 +220,6 @@
 "debut_txt": "janvier",
 "mots": [
 "trade"
-],
-"score": 33
-},
-{
-"id": "hellowork-85531686",
-"source": "hellowork",
-"title": "Stage Planification H/F \n L'Industrie recrute",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85531686.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "860a57ffd7b2b8d9",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.313,
-"domaine": 0.33,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"planification"
 ],
 "score": 33
 },
@@ -1407,31 +1180,6 @@
 "score": 13
 },
 {
-"id": "hellowork-85697637",
-"source": "hellowork",
-"title": "Stage 2027 - Assistant Chargé de Formation H/F \n CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85697637.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "91bf35a5b0428b60",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.234,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 13
-},
-{
 "id": "linkedin-4495078819",
 "source": "linkedin",
 "title": "Stage Ingénieur Scripting API auto-generation H/F",
@@ -1455,231 +1203,6 @@
 "debut_txt": "",
 "mots": [],
 "score": 12
-},
-{
-"id": "hellowork-85271490",
-"source": "hellowork",
-"title": "Stage - Ingénieur Administration Système Réseau et Sécurité H/F \n Thales",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85271490.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "7af1d2b0f5af9168",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.131,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 12
-},
-{
-"id": "hellowork-84284252",
-"source": "hellowork",
-"title": "Stagiaire Chef de Secteur - Nice 06 H/F \n Lactalis",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/84284252.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "0a76ac5cb83ea49a",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.17,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 12
-},
-{
-"id": "hellowork-85527221",
-"source": "hellowork",
-"title": "Stage - Développeur Fullstack H/F \n AIR FRANCE",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85527221.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "388e28643a6469f3",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.103,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 11
-},
-{
-"id": "hellowork-83675345",
-"source": "hellowork",
-"title": "Stage - Ingénieur Sysops - Digital Platform Services - Biot H/F \n Sopra Steria",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/83675345.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "b5167c6c500a70d7",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.083,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 11
-},
-{
-"id": "hellowork-85650834",
-"source": "hellowork",
-"title": "Stage Pfe - Ingénieur Travaux H/F \n Groupe NGE",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85650834.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "a4e5ee1ccbbb5034",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.066,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 11
-},
-{
-"id": "hellowork-85722965",
-"source": "hellowork",
-"title": "Ingénieur en Topographie Stage H/F \n SOCOTEC",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85722965.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "81e31045f4383bbb",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.0,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 10
-},
-{
-"id": "hellowork-85944825",
-"source": "hellowork",
-"title": "Stage - Assistant Ingénieur d'Affaires H/F \n Bassetti",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85944825.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "3ce8598d200c9913",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.04,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 10
-},
-{
-"id": "hellowork-85457148",
-"source": "hellowork",
-"title": "Stage - Ingénieur Communications Acoustiques par Fibre Optique Das H/F \n Thales",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85457148.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "4834275dec96aeb1",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.011,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 10
-},
-{
-"id": "hellowork-85736848",
-"source": "hellowork",
-"title": "Stage - Assistant Ingénieur Scrum Master H/F \n Schneider Electric",
-"company": "",
-"location": "",
-"url": "https://www.hellowork.com/fr-fr/emplois/85736848.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "c87d2eff87739c18",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.022,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 10
 }
 ],
 "ignored": {
@@ -1734,7 +1257,6 @@
 "indeed-4a1062b3114a08d6": "2026-11-30",
 "indeed-54094f9de18c54ad": "2026-11-30",
 "indeed-bf617936e9d5046d": "2026-11-30",
-"francetravail-8555202": "2026-11-30",
 "linkedin-4496208217": "2026-11-30",
 "linkedin-4495999533": "2026-11-30",
 "linkedin-4495984167": "2026-11-30",
@@ -1747,8 +1269,7 @@
 "linkedin-4495809884": "2026-11-30",
 "linkedin-4494629217": "2026-11-30",
 "linkedin-4493044624": "2026-11-30",
-"linkedin-4494128965": "2026-11-30",
-"hellowork-84220564": "2026-11-30"
+"linkedin-4494128965": "2026-11-30"
 },
 "status": {
 "France Travail": {
