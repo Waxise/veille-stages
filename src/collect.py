@@ -294,13 +294,20 @@ def _html_of(msg) -> str:
 
 
 def collect_emails(cfg, known: set) -> tuple[list, str]:
-    user = (os.getenv("GMAIL_USER") or "").strip()
+    raw_user = os.getenv("GMAIL_USER") or ""
+    user = re.sub(r"\s+", "", raw_user)
     pwd = re.sub(r"\s+", "", os.getenv("GMAIL_APP_PASSWORD") or "")  # Google l'affiche en 4 blocs
     if not user or not pwd:
         return [], "non configuré (secrets GMAIL_USER / GMAIL_APP_PASSWORD absents)"
     host = os.getenv("IMAP_HOST", "imap.gmail.com")
+    if "@" not in user:
+        return [], "erreur : GMAIL_USER doit être ton adresse email complète (ex. prenom.nom@gmail.com)"
     M = imaplib.IMAP4_SSL(host)
-    M.login(user, pwd)
+    try:
+        M.login(user, pwd)
+    except imaplib.IMAP4.error as e:
+        return [], (f"connexion Gmail refusée ({str(e)[:80]}). Vérifie GMAIL_USER (adresse complète) "
+                    "et GMAIL_APP_PASSWORD (mot de passe d'application de 16 lettres)")
     M.select("INBOX", readonly=True)
     since = (date.today() - timedelta(days=cfg["collecte"]["jours_max"])).strftime("%d-%b-%Y")
     found: dict[str, dict] = {}
