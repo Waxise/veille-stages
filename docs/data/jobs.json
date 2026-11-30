@@ -1908,47 +1908,50 @@
 "linkedin-4494412360": "2026-11-30",
 "linkedin-4493895104": "2026-11-30",
 "linkedin-4496221758": "2026-11-30",
-"linkedin-4495860138": "2026-11-30"
+"linkedin-4495860138": "2026-11-30",
+"linkedin-4494577455": "2026-11-30",
+"linkedin-4494667229": "2026-11-30",
+"linkedin-4495047275": "2026-11-30"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (2 vues)",
 "n": 0,
-"at": "2026-11-30T22:17"
+"at": "2026-11-30T23:26"
 },
 "Linkedin": {
 "ok": true,
-"message": "112 offres",
-"n": 112,
-"at": "2026-11-30T22:20"
+"message": "89 offres",
+"n": 89,
+"at": "2026-11-30T23:28"
 },
 "Indeed": {
 "ok": true,
 "message": "23 offres",
 "n": 23,
-"at": "2026-11-30T22:21"
+"at": "2026-11-30T23:29"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-11-30T22:22"
+"at": "2026-11-30T23:30"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-11-30T22:22"
+"at": "2026-11-30T23:30"
 },
 "Alertes email": {
 "ok": true,
-"message": "erreur : GMAIL_USER doit être ton adresse email complète (ex. prenom.nom@gmail.com)",
+"message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-11-30T22:22"
+"at": "2026-11-30T23:30"
 }
 },
-"updated": "2026-11-30T22:16:40+00:00",
+"updated": "2026-11-30T23:25:45+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -1957,6 +1960,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-11-30T22:16:40+00:00",
+"last_collect": "2026-11-30T23:25:45+00:00",
 "last_added": 0
 }
