@@ -14,7 +14,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.726,
+"cv": 0.679,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -28,7 +28,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 85
+"score": 84
 },
 {
 "id": "linkedin-4489087743",
@@ -44,7 +44,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.719,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -358,7 +358,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.486,
+"cv": 0.422,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -374,7 +374,7 @@
 "approvisionneur",
 "commercial"
 ],
-"score": 36
+"score": 35
 },
 {
 "id": "linkedin-4478151481",
@@ -800,7 +800,7 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.475,
+"cv": 0.485,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -875,7 +875,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.685,
+"cv": 0.696,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1025,7 +1025,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.697,
+"cv": 0.707,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1034,7 +1034,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "indeed-f4a49c4688d961aa",
@@ -1175,7 +1175,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.463,
+"cv": 0.473,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1200,7 +1200,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.449,
+"cv": 0.459,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1275,7 +1275,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.434,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1897,42 +1897,42 @@
 "status": {
 "France Travail": {
 "ok": true,
-"message": "2 nouvelles offres via le site (2 vues)",
-"n": 2,
-"at": "2026-11-30T21:37"
+"message": "0 nouvelles offres via le site (2 vues)",
+"n": 0,
+"at": "2026-11-30T22:04"
 },
 "Linkedin": {
 "ok": true,
-"message": "85 offres",
-"n": 85,
-"at": "2026-11-30T21:39"
+"message": "60 offres",
+"n": 60,
+"at": "2026-11-30T22:06"
 },
 "Indeed": {
 "ok": true,
 "message": "23 offres",
 "n": 23,
-"at": "2026-11-30T21:40"
+"at": "2026-11-30T22:06"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-11-30T21:40"
+"at": "2026-11-30T22:07"
 },
 "HelloWork": {
 "ok": true,
-"message": "18 nouvelles offres (18 vues)",
-"n": 18,
-"at": "2026-11-30T21:41"
+"message": "0 nouvelles offres (18 vues)",
+"n": 0,
+"at": "2026-11-30T22:08"
 },
 "Alertes email": {
 "ok": false,
-"message": "non configuré (secrets GMAIL_USER / GMAIL_APP_PASSWORD absents)",
+"message": "erreur : error: LOGIN command error: BAD [b'Too many arguments provided 935f6e615fee7-108907dba28mb493968287aa5']",
 "n": 0,
-"at": "2026-11-30T21:41"
+"at": "2026-11-30T22:08"
 }
 },
-"updated": "2026-11-30T21:36:42+00:00",
+"updated": "2026-11-30T22:04:09+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -1941,6 +1941,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-11-30T21:36:42+00:00",
-"last_added": 23
+"last_collect": "2026-11-30T22:04:09+00:00",
+"last_added": 0
 }
