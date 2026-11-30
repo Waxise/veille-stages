@@ -1,1 +1,11 @@
-{"jobs": [], "ignored": {}, "status": {}}
+{
+"jobs": [],
+"ignored": {},
+"status": {},
+"updated": "2026-11-30T20:52:45+00:00",
+"apprentissage": {
+"n_avis": 0,
+"poids_appris": 0
+},
+"zone": "Nice + 30 km"
+}
