@@ -216,6 +216,7 @@ def _fallback_page(page: str) -> dict | None:
     full = re.split(r"\s\|\s", full)[0].strip()
     if (not title or len(title) < 12 or norm(title) in ("offres partenaires", "offre d emploi", "detail de l offre")) and full:
         title = re.sub(r"\s+\d{2}\s*-\s*[\w'’ -]+$", "", full).strip() or full
+    title = re.sub(r"^offre d[’'\s]emploi\s*[:-]?\s*", "", title, flags=re.I)
     if not title:
         return None
     text = clean_html(page[:300000])
