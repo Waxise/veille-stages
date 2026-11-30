@@ -32,13 +32,15 @@ recherches:
 
 # Mots du domaine : plus une offre en contient, plus elle monte.
 mots_domaine:
-  fort: [supply chain, logistique, logistics, achat, achats, acheteur, purchasing, procurement,
-         sourcing, approvisionnement, approvisionneur, supply planner, demand planner, planification,
-         s&op, adv, administration des ventes, import, export, commerce international,
-         international trade, transport, douane, stock, stocks, inventaire, inventory]
-  moyen: [commercial, développement commercial, business developer, business development, sales,
-          vente, ventes, key account, grands comptes, category manager, trade marketing,
-          négociation, fournisseurs, suppliers, operations, opérations, retail, e-commerce]
+  fort: [supply chain, supply, logistique, logistics, logisticien, achat, achats, acheteur, acheteuse,
+         purchasing, purchaser, procurement, sourcing, approvisionnement, approvisionnements,
+         approvisionneur, supply planner, supply planning, demand planner, demand planning,
+         prévisionniste, s&op, adv, administration des ventes, import, export, import export,
+         commerce international, international trade, trade, douane, customs, flux, stocks,
+         gestion des stocks, inventory, business developer, business development, développement commercial,
+         commercial, commerciale, sales, key account, category manager, trade marketing]
+  moyen: [vente, ventes, négociation, fournisseurs, suppliers, grands comptes, retail, e-commerce,
+          transport, operations, opérations, planification, planning, international]
 
 # Mots qui font écarter une offre (dans le titre)
 exclure_titre: [alternance, apprenti, apprentissage, alternant, cdi, intérim, interim, vendeur en magasin,

@@ -112,18 +112,23 @@ def score_debut(mois, cfg):
 
 
 def domain_score(j, cfg):
+    """→ (score domaine 0-1, score titre 0-1, mots trouvés). Le titre compte beaucoup plus que la description."""
     title, desc = f" {norm(j['title'])} ", f" {norm(j['description'][:5000])} "
-    pts, hits = 0.0, []
-    for poids, mots in ((1.0, cfg["mots_domaine"]["fort"]), (0.4, cfg["mots_domaine"]["moyen"])):
+    pts, hits, t_strong, t_mid = 0.0, [], False, False
+    for fort, mots in ((True, cfg["mots_domaine"]["fort"]), (False, cfg["mots_domaine"]["moyen"])):
         for w in mots:
             n = f" {norm(w)} "
             if n in title:
-                pts += 3 * poids
+                pts += 3.0 if fort else 1.2
+                t_strong |= fort
+                t_mid |= not fort
                 hits.append(w)
             elif n in desc:
-                pts += poids
-                hits.append(w)
-    return 1 - math.exp(-pts / 4), hits
+                pts += 0.6 if fort else 0.12
+                if fort:
+                    hits.append(w)
+    t = 1.0 if t_strong else 0.6 if t_mid else 0.0
+    return 1 - math.exp(-pts / 3), t, hits
 
 
 # ---------------------------------------------------------------- embeddings
@@ -173,18 +178,18 @@ def score_all(jobs: list[dict], feedback: dict, cfg: dict) -> dict:
     feats = []
     for i, j in enumerate(jobs):
         full = f"{j['title']}\n{j['description']}"
-        dom, hits = domain_score(j, cfg)
+        dom, tdom, hits = domain_score(j, cfg)
         d = extract_duree(full)
         m = extract_debut(full)
         sd, sm = score_duree(d, cfg), score_debut(m, cfg)
         cv = float(0.7 * pct[i] + 0.3 * min(1, max(0, (sims[i] - 0.1) / 0.5)))
-        base = 0.40 * cv + 0.30 * dom + 0.15 * sm + 0.15 * sd
-        j["parts"] = {"cv": round(cv, 3), "domaine": round(dom, 3), "debut": sm, "duree": sd}
+        base = (0.25 * cv + 0.45 * dom + 0.15 * sm + 0.15 * sd) * (0.6 + 0.4 * tdom)
+        j["parts"] = {"cv": round(cv, 3), "domaine": round(dom, 3), "titre": tdom, "debut": sm, "duree": sd}
         j["duree_txt"] = (f"{d[0]} mois" if d[0] == d[1] else f"{d[0]} à {d[1]} mois") if d else ""
         j["debut_txt"] = ("dès que possible" if m == "asap" else MOIS_AFF.get(m, m)) if m else ""
         j["mots"] = hits[:6]
         j["_base"] = base
-        feats.append([cv, dom, sm, sd])
+        feats.append([cv, dom, tdom, sm, sd])
 
     # ---- apprentissage sur tes avis
     F = np.hstack([X, np.asarray(feats)])
