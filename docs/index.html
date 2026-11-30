@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille stages · Nice</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1c1a;--muted:#6b6a65;--line:#e4e2da;--accent:#0f6e56;--accent-bg:#e1f5ee;
+--amber:#854f0b;--amber-bg:#faeeda;--red:#a32d2d;--red-bg:#fcebeb;--gray-bg:#f1efe8;--radius:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#171715;--card:#21201d;--ink:#eceae3;--muted:#a3a19a;--line:#35342f;
+--accent:#5dcaa5;--accent-bg:#0b3a2e;--amber:#fac775;--amber-bg:#3d2a0a;--red:#f09595;--red-bg:#3e1616;--gray-bg:#2c2b27}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 80px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+h1{font-size:22px;font-weight:600;margin:0}
+.sub{color:var(--muted);font-size:13px;margin-top:2px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 10px}
+button:hover{border-color:var(--muted)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;margin-top:12px;font-size:13px}
+.status{display:flex;flex-wrap:wrap;gap:6px 14px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.learn{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{flex:1;min-width:120px;height:6px;background:var(--gray-bg);border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.tabs{display:flex;gap:4px;margin:18px 0 10px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{border:none;background:none;border-bottom:2px solid transparent;border-radius:0;padding:8px 10px;color:var(--muted);white-space:nowrap}
+.tab.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.filters input[type=search]{flex:1;min-width:180px}
+input,select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+label.chk{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:52px 1fr;gap:4px 14px}
+.card.new{border-left:3px solid var(--accent)}
+.score{grid-row:span 3;width:52px;height:52px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:18px}
+.score small{font-size:9px;font-weight:500;opacity:.8}
+.s-hi{background:var(--accent-bg);color:var(--accent)}.s-mid{background:var(--amber-bg);color:var(--amber)}.s-lo{background:var(--gray-bg);color:var(--muted)}
+.title{font-weight:600;font-size:16px;color:var(--ink);text-decoration:none}
+.title:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.chip{font-size:12px;padding:2px 8px;border-radius:99px;background:var(--gray-bg);color:var(--muted)}
+.chip.ok{background:var(--accent-bg);color:var(--accent)}.chip.warn{background:var(--amber-bg);color:var(--amber)}.chip.bad{background:var(--red-bg);color:var(--red)}
+.ia{font-size:13px;margin-top:6px;padding:6px 10px;border-radius:8px;background:var(--gray-bg)}
+.actions{grid-column:2;display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.actions button{font-size:13px;padding:4px 10px}
+.actions button.on{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.more{margin-left:auto;border:none;background:none;color:var(--muted);font-size:12px}
+.desc{grid-column:2;white-space:pre-wrap;font-size:13px;color:var(--muted);max-height:340px;overflow:auto;border-top:1px solid var(--line);padding-top:8px;margin-top:6px}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+.banner{background:var(--amber-bg);color:var(--amber);border-radius:10px;padding:8px 12px;font-size:13px;margin-top:12px}
+.banner button{margin-left:8px;font-size:12px;padding:2px 8px}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:8px 14px;border-radius:99px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.settings label{display:block;margin:8px 0 3px;font-weight:600}
+.settings input{width:100%}
+.settings p{color:var(--muted);margin:4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Veille stages</h1>
+      <div class="sub" id="sub">Chargement…</div>
+    </div>
+    <div style="display:flex;gap:6px">
+      <button id="btnSources" title="État des sources">Sources</button>
+      <button id="btnSettings" title="Réglages">Réglages</button>
+    </div>
+  </header>
+
+  <div class="panel" id="sources" hidden></div>
+  <div class="panel settings" id="settings" hidden>
+    <p>Pour que tes avis entraînent le tri automatique, cette page les enregistre dans ton dépôt GitHub. Elle a besoin d'un jeton personnel limité à ce dépôt (voir le README). Il reste stocké dans ce navigateur uniquement.</p>
+    <label for="repo">Dépôt (propriétaire/nom)</label>
+    <input id="repo" placeholder="tinochampion/veille-stages">
+    <label for="token">Jeton GitHub (fine-grained, « Contents : read and write »)</label>
+    <input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
+    <div style="margin-top:10px;display:flex;gap:8px"><button id="saveSettings">Enregistrer</button><button id="syncNow">Synchroniser maintenant</button></div>
+  </div>
+  <div id="banner"></div>
+
+  <div class="panel learn" id="learn"></div>
+
+  <nav class="tabs" id="tabs"></nav>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Rechercher (titre, entreprise, ville…)">
+    <select id="src"><option value="">Toutes les sources</option></select>
+    <select id="sort"><option value="score">Tri : pertinence</option><option value="date">Tri : plus récentes</option></select>
+    <label class="chk"><input type="checkbox" id="onlyNew"> Nouvelles (48 h)</label>
+  </div>
+  <div id="list"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v);}catch{ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch{} }
+};
+const SRC_NAMES = {linkedin:"LinkedIn", indeed:"Indeed", google:"Google Jobs", hellowork:"HelloWork",
+  francetravail:"France Travail", wttj:"Welcome to the Jungle", apec:"APEC", email:"Alerte email"};
+const TABS = [
+  {k:"todo", label:"À trier", f: v => !v},
+  {k:"like", label:"Intéressantes", f: v => v === 1},
+  {k:"applied", label:"Postulées", f: v => v === 2},
+  {k:"no", label:"Écartées", f: v => v === -1},
+];
+let DATA = {jobs:[]}, serverFb = {}, tab = "todo", openDesc = new Set();
+let pending = LS.get("pendingFb", {});
+
+function fbValue(id){
+  if (id in pending) return pending[id] ? pending[id].v : 0;
+  return serverFb[id] ? serverFb[id].v : 0;
+}
+function repoGuess(){
+  const h = location.hostname, seg = location.pathname.split("/").filter(Boolean)[0];
+  return h.endsWith(".github.io") && seg ? `${h.split(".")[0]}/${seg}` : "";
+}
+function cfg(){ return {repo: LS.get("repo", "") || repoGuess(), token: LS.get("token", "")}; }
+
+function ago(iso){
+  if(!iso) return "";
+  const d = (Date.now() - new Date(iso).getTime()) / 36e5;
+  if (d < 1) return "à l'instant";
+  if (d < 24) return `il y a ${Math.round(d)} h`;
+  const j = Math.round(d / 24);
+  return j === 1 ? "hier" : `il y a ${j} j`;
+}
+
+async function load(){
+  const t = Date.now();
+  try {
+    const [a, b] = await Promise.all([fetch(`data/jobs.json?t=${t}`), fetch(`data/feedback.json?t=${t}`)]);
+    DATA = a.ok ? await a.json() : {jobs:[]};
+    serverFb = b.ok ? await b.json() : {};
+  } catch(e){ DATA = {jobs:[]}; }
+  // avis déjà présents côté serveur : on nettoie la file d'attente
+  for (const [id, p] of Object.entries(pending)){
+    const s = serverFb[id];
+    if ((p === null && !s) || (p && s && s.v === p.v)) delete pending[id];
+  }
+  LS.set("pendingFb", pending);
+  const srcs = [...new Set(DATA.jobs.map(j => j.source))].sort();
+  $("#src").innerHTML = `<option value="">Toutes les sources</option>` +
+    srcs.map(s => `<option value="${esc(s)}">${esc(SRC_NAMES[s] || s)}</option>`).join("");
+  renderHeader(); render();
+}
+
+function renderHeader(){
+  const n48 = DATA.jobs.filter(j => Date.now() - new Date(j.first_seen).getTime() < 48*36e5).length;
+  $("#sub").textContent = DATA.updated
+    ? `${DATA.zone || "Nice + 30 km"} · ${DATA.jobs.length} offres · ${n48} nouvelles en 48 h · mise à jour ${ago(DATA.last_collect || DATA.updated)}`
+    : "Pas encore de données : la première collecte n'a pas tourné.";
+  const st = DATA.status || {};
+  const entries = Object.entries(st);
+  $("#sources").innerHTML = entries.length ? `<div class="status">` + entries.map(([k, v]) =>
+    `<span><span class="dot" style="background:${v.ok ? "var(--accent)" : "var(--red)"}"></span><b>${esc(k)}</b> : ${esc(v.message)}</span>`
+  ).join("") + `</div>` : "Aucune collecte pour l'instant.";
+  const L = DATA.apprentissage || {n_avis:0, n_pos:0, n_neg:0, poids_appris:0};
+  const need = Math.max(0, 3 - (L.n_pos||0)) + Math.max(0, 3 - (L.n_neg||0));
+  $("#learn").innerHTML = `<b>Apprentissage</b>
+    <span class="meta">${L.n_avis || 0} avis pris en compte (${L.n_pos||0} 👍 / ${L.n_neg||0} 👎)</span>
+    <div class="bar" title="Influence de tes avis sur la note"><i style="width:${Math.round((L.poids_appris||0)/0.6*100)}%"></i></div>
+    <span class="meta">${need > 0 ? `encore ${need} avis pour l'activer` : `influence ${Math.round((L.poids_appris||0)*100)} %`}</span>`;
+  const {token} = cfg(), np = Object.keys(pending).length;
+  $("#banner").innerHTML = !token
+    ? `<div class="banner">Tes avis sont gardés dans ce navigateur. Ajoute ton jeton GitHub dans Réglages pour qu'ils entraînent le tri.<button onclick="toggle('#settings')">Réglages</button></div>`
+    : np ? `<div class="banner">${np} avis en attente d'envoi.<button onclick="sync()">Réessayer</button></div>` : "";
+}
+
+function cardHtml(j){
+  const v = fbValue(j.id), s = j.score ?? 0;
+  const cls = s >= 70 ? "s-hi" : s >= 50 ? "s-mid" : "s-lo";
+  const isNew = Date.now() - new Date(j.first_seen).getTime() < 48*36e5;
+  const p = j.parts || {};
+  const chips = [];
+  if (j.duree_txt) chips.push(`<span class="chip ${p.duree >= 1 ? "ok" : p.duree < 0.5 ? "bad" : "warn"}">⏱ ${esc(j.duree_txt)}</span>`);
+  else chips.push(`<span class="chip">⏱ durée ?</span>`);
+  if (j.debut_txt) chips.push(`<span class="chip ${p.debut >= 1 ? "ok" : p.debut >= 0.6 ? "warn" : "bad"}">📅 début ${esc(j.debut_txt)}</span>`);
+  else chips.push(`<span class="chip">📅 début ?</span>`);
+  (j.mots || []).slice(0, 4).forEach(m => chips.push(`<span class="chip ok">${esc(m)}</span>`));
+  const srcs = [{source:j.source, url:j.url}, ...(j.autres_sources || [])];
+  const srcHtml = srcs.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener" class="chip">${esc(SRC_NAMES[x.source] || x.source)} ↗</a>`).join("");
+  const dist = j.distance_km >= 1 ? ` · ${Math.round(j.distance_km)} km` : "";
+  const posted = j.date_posted ? `publiée le ${new Date(j.date_posted).toLocaleDateString("fr-FR", {day:"numeric", month:"short"})}` : `vue ${ago(j.first_seen)}`;
+  const tip = `CV ${Math.round((p.cv||0)*100)} · domaine ${Math.round((p.domaine||0)*100)} · début ${Math.round((p.debut||0)*100)} · durée ${Math.round((p.duree||0)*100)}` + (p.appris != null ? ` · tes goûts ${Math.round(p.appris*100)}` : "");
+  return `<article class="card${isNew && !v ? " new" : ""}" data-id="${esc(j.id)}">
+    <div class="score ${cls}" title="${esc(tip)}">${s}<small>/100</small></div>
+    <div><a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
+    <div class="meta">${esc(j.company || "Entreprise non précisée")} · ${esc(j.location || "lieu ?")}${dist} · ${posted}</div>
+    <div class="chips">${chips.join("")}${srcHtml}</div>
+    ${j.ia ? `<div class="ia" style="grid-column:2">🤖 ${esc(j.ia.note)}/10 · ${esc(j.ia.avis)}</div>` : ""}
+    <div class="actions">
+      <button data-v="1" class="${v===1?"on":""}">👍 Intéressé</button>
+      <button data-v="2" class="${v===2?"on":""}">✅ Postulé</button>
+      <button data-v="-1" class="${v===-1?"on":""}">👎 Pas pour moi</button>
+      <button class="more" data-more>${openDesc.has(j.id) ? "Masquer" : "Description"}</button>
+    </div>
+    ${openDesc.has(j.id) ? `<div class="desc">${esc(j.description || "Pas de description.")}</div>` : ""}
+  </article>`;
+}
+
+function render(){
+  const counts = Object.fromEntries(TABS.map(t => [t.k, DATA.jobs.filter(j => t.f(fbValue(j.id))).length]));
+  $("#tabs").innerHTML = TABS.map(t => `<button class="tab ${t.k===tab?"on":""}" data-tab="${t.k}">${t.label} (${counts[t.k]})</button>`).join("");
+  const T = TABS.find(t => t.k === tab), q = $("#q").value.trim().toLowerCase(), src = $("#src").value;
+  let list = DATA.jobs.filter(j => T.f(fbValue(j.id)));
+  if (src) list = list.filter(j => j.source === src || (j.autres_sources||[]).some(x => x.source === src));
+  if ($("#onlyNew").checked) list = list.filter(j => Date.now() - new Date(j.first_seen).getTime() < 48*36e5);
+  if (q) list = list.filter(j => `${j.title} ${j.company} ${j.location} ${j.description}`.toLowerCase().includes(q));
+  if ($("#sort").value === "date") list.sort((a, b) => (b.first_seen||"").localeCompare(a.first_seen||""));
+  $("#list").innerHTML = list.length ? list.map(cardHtml).join("")
+    : `<div class="empty">${tab === "todo" ? "Rien à trier pour l'instant 🎉" : "Aucune offre ici."}</div>`;
+}
+
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200); }
+function toggle(sel){ const el = $(sel); el.hidden = !el.hidden; }
+
+function setFb(id, v){
+  const cur = fbValue(id);
+  const nv = cur === v ? 0 : v;
+  pending[id] = nv ? {v: nv, t: new Date().toISOString()} : null;
+  LS.set("pendingFb", pending);
+  render(); renderHeader();
+  toast(nv === 1 ? "Noté comme intéressant" : nv === 2 ? "Noté comme postulé" : nv === -1 ? "Offre écartée" : "Avis retiré");
+  clearTimeout(setFb._h); setFb._h = setTimeout(sync, 1500);
+}
+
+const b64 = s => btoa(unescape(encodeURIComponent(s)));
+const unb64 = s => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
+let syncing = false;
+async function sync(){
+  const {repo, token} = cfg();
+  if (!token || !repo || syncing || !Object.keys(pending).length) return;
+  syncing = true;
+  const url = `https://api.github.com/repos/${repo}/contents/docs/data/feedback.json`;
+  const H = {Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json"};
+  try {
+    for (let attempt = 0; attempt < 3; attempt++){
+      const g = await fetch(url + `?t=${Date.now()}`, {headers: H});
+      let sha, remote = {};
+      if (g.ok){ const d = await g.json(); sha = d.sha; remote = JSON.parse(unb64(d.content) || "{}"); }
+      else if (g.status !== 404) throw new Error(`lecture ${g.status}`);
+      const sent = {...pending};
+      for (const [id, p] of Object.entries(sent)){ if (p) remote[id] = p; else delete remote[id]; }
+      const r = await fetch(url, {method: "PUT", headers: H, body: JSON.stringify({
+        message: `Avis : ${Object.keys(sent).length} offre(s)`, content: b64(JSON.stringify(remote, null, 1)), sha})});
+      if (r.ok){
+        serverFb = remote;
+        for (const id of Object.keys(sent)) if (JSON.stringify(pending[id]) === JSON.stringify(sent[id])) delete pending[id];
+        LS.set("pendingFb", pending);
+        toast("Avis enregistrés · le tri se met à jour d'ici 2 min");
+        break;
+      }
+      if (r.status !== 409 && r.status !== 422) throw new Error(`écriture ${r.status}`);
+    }
+  } catch(e){ toast(`Synchronisation impossible (${e.message}) : vérifie le jeton`); }
+  syncing = false; renderHeader();
+}
+
+$("#list").addEventListener("click", e => {
+  const card = e.target.closest(".card"); if (!card) return;
+  const id = card.dataset.id;
+  if (e.target.closest("[data-more]")){ openDesc.has(id) ? openDesc.delete(id) : openDesc.add(id); render(); return; }
+  const b = e.target.closest("button[data-v]"); if (b) setFb(id, Number(b.dataset.v));
+});
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b){ tab = b.dataset.tab; render(); } });
+["#q", "#src", "#sort", "#onlyNew"].forEach(s => $(s).addEventListener("input", render));
+$("#btnSources").onclick = () => toggle("#sources");
+$("#btnSettings").onclick = () => { toggle("#settings"); $("#repo").value = cfg().repo; $("#token").value = cfg().token; };
+$("#saveSettings").onclick = () => { LS.set("repo", $("#repo").value.trim()); LS.set("token", $("#token").value.trim()); toast("Réglages enregistrés"); $("#settings").hidden = true; renderHeader(); sync(); };
+$("#syncNow").onclick = () => sync();
+load().then(sync);
+</script>
+</body>
+</html>

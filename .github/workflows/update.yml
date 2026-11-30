@@ -1,0 +1,63 @@
+name: Mise à jour des offres
+
+on:
+  schedule:
+    - cron: "17 5,11,17,22 * * *"   # ~6h, 12h, 18h, 23h (heure de Paris en hiver)
+  workflow_dispatch:                 # bouton "Run workflow" pour lancer à la main
+  push:
+    branches: [main]
+    paths:
+      - docs/data/feedback.json      # tes avis -> recalcul immédiat du tri
+      - config.yaml
+      - profile/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-offres
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Cache du modèle d'embeddings
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-paraphrase-multilingual-MiniLM-L12-v2
+
+      - name: Installation
+        run: pip install -r requirements.txt
+
+      - name: Collecte et classement
+        env:
+          RESCORE_ONLY: ${{ github.event_name == 'push' && '1' || '0' }}
+          FT_CLIENT_ID: ${{ secrets.FT_CLIENT_ID }}
+          FT_CLIENT_SECRET: ${{ secrets.FT_CLIENT_SECRET }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m src.run
+
+      - name: Publication
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add docs/data/jobs.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Offres mises à jour $(date -u +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1

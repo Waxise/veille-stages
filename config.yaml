@@ -1,0 +1,74 @@
+# Réglages de la veille. Modifie ce fichier directement sur GitHub :
+# chaque modification relance un calcul des scores.
+
+zone:
+  ville: Nice
+  code_insee: "06088"        # code commune de Nice (API France Travail)
+  latitude: 43.7034
+  longitude: 7.2663
+  rayon_km: 30
+
+# Ce que tu cherches, en une phrase : sert de "profil idéal" en plus du CV.
+cible: >
+  Stage de fin d'études de 4 à 6 mois à partir de février ou mars, en supply chain,
+  achats, approvisionnement, logistique, commerce international, import-export,
+  administration des ventes ou développement commercial. Internship in supply chain,
+  purchasing, procurement, logistics, international trade or business development.
+
+# Recherches lancées à chaque collecte (LinkedIn, Indeed, HelloWork, France Travail)
+recherches:
+  - stage supply chain
+  - stage logistique
+  - stage achats
+  - stage approvisionnement
+  - stage commerce international
+  - stage import export
+  - stage développement commercial
+  - stage business developer
+  - stage ADV administration des ventes
+  - supply chain internship
+  - purchasing internship
+  - business development internship
+
+# Mots du domaine : plus une offre en contient, plus elle monte.
+mots_domaine:
+  fort: [supply chain, logistique, logistics, achat, achats, acheteur, purchasing, procurement,
+         sourcing, approvisionnement, approvisionneur, supply planner, demand planner, planification,
+         s&op, adv, administration des ventes, import, export, commerce international,
+         international trade, transport, douane, stock, stocks, inventaire, inventory]
+  moyen: [commercial, développement commercial, business developer, business development, sales,
+          vente, ventes, key account, grands comptes, category manager, trade marketing,
+          négociation, fournisseurs, suppliers, operations, opérations, retail, e-commerce]
+
+# Mots qui font écarter une offre (dans le titre)
+exclure_titre: [alternance, apprenti, apprentissage, alternant, cdi, intérim, interim, vendeur en magasin,
+                préparateur de commandes, cariste, chauffeur, livreur, manutentionnaire, magasinier]
+
+stage:
+  duree_min_mois: 4
+  duree_max_mois: 6
+  # Mois de début : note de 0 à 1 (janvier gardé car négociable)
+  mois_debut:
+    janvier: 0.8
+    fevrier: 1.0
+    mars: 1.0
+    avril: 0.6
+    mai: 0.3
+
+# Collecte
+collecte:
+  jours_max: 7              # ne récupère que les offres publiées depuis 7 jours
+  resultats_par_recherche: 30
+  garder_jours: 45          # les offres plus anciennes disparaissent (sauf celles notées)
+  sources:
+    france_travail: true
+    linkedin: true
+    indeed: true
+    google: true
+    hellowork: true
+    emails: true
+
+# Option : une note IA sur les meilleures offres (si la clé ANTHROPIC_API_KEY est fournie)
+ia:
+  modele: claude-haiku-5-5
+  nb_offres_par_run: 15

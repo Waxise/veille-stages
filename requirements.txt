@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers
+python-jobspy
+scikit-learn
+numpy
+pyyaml
+requests
+anthropic
