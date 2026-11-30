@@ -294,7 +294,8 @@ def _html_of(msg) -> str:
 
 
 def collect_emails(cfg, known: set) -> tuple[list, str]:
-    user, pwd = os.getenv("GMAIL_USER"), os.getenv("GMAIL_APP_PASSWORD")
+    user = (os.getenv("GMAIL_USER") or "").strip()
+    pwd = re.sub(r"\s+", "", os.getenv("GMAIL_APP_PASSWORD") or "")  # Google l'affiche en 4 blocs
     if not user or not pwd:
         return [], "non configuré (secrets GMAIL_USER / GMAIL_APP_PASSWORD absents)"
     host = os.getenv("IMAP_HOST", "imap.gmail.com")
