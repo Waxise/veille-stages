@@ -26,7 +26,7 @@ Ta page sera disponible quelques minutes plus tard à : <https://waxise.github.i
 
 | Secret | Où le trouver | Obligatoire ? |
 |---|---|---|
-| `FT_CLIENT_ID` et `FT_CLIENT_SECRET` | <https://francetravail.io> → créer un compte → *Mes applications* → créer une application → s'abonner à l'API **« Offres d'emploi v2 »** → copier l'identifiant client et la clé secrète | Fortement conseillé (source officielle et fiable) |
+| `FT_CLIENT_ID` et `FT_CLIENT_SECRET` | API « Offres d'emploi » de francetravail.io : elle n'est plus en libre-service (accès sur demande). **Sans ces secrets, le robot lit directement les pages publiques de candidat.francetravail.fr.** | Non |
 | `GMAIL_USER` | ton adresse Gmail qui reçoit les alertes | Conseillé |
 | `GMAIL_APP_PASSWORD` | <https://myaccount.google.com/apppasswords> (la validation en 2 étapes doit être activée) → créer un mot de passe d'application « veille » → coller les 16 caractères | Conseillé |
 | `ANTHROPIC_API_KEY` | <https://console.anthropic.com> : facultatif, ajoute une note IA + une phrase d'avis sur les 15 meilleures offres de chaque collecte (quelques centimes par jour) | Non |

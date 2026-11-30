@@ -42,7 +42,7 @@ FT_SEARCH_URL = "https://api.francetravail.io/partenaire/offresdemploi/v2/offres
 def collect_france_travail(cfg) -> tuple[list, str]:
     cid, secret = os.getenv("FT_CLIENT_ID"), os.getenv("FT_CLIENT_SECRET")
     if not cid or not secret:
-        return [], "non configuré (secrets FT_CLIENT_ID / FT_CLIENT_SECRET absents)"
+        return collect_france_travail_site(cfg, known=_KNOWN)
     r = requests.post(FT_TOKEN_URL, data={
         "grant_type": "client_credentials", "client_id": cid, "client_secret": secret,
         "scope": "api_offresdemploiv2 o2dsoffre"}, timeout=30)
@@ -75,6 +75,38 @@ def collect_france_travail(cfg) -> tuple[list, str]:
                            o.get("typeContratLibelle", ""), jid=f"francetravail-{o['id']}"))
         time.sleep(0.3)
     return out, f"{len(out)} offres"
+
+
+_KNOWN: set = set()
+
+
+def collect_france_travail_site(cfg, known: set) -> tuple[list, str]:
+    """Sans accès à l'API : lit les pages publiques de recherche de candidat.francetravail.fr."""
+    ids = []
+    for q in cfg["recherches"]:
+        try:
+            r = S.get("https://candidat.francetravail.fr/offres/recherche",
+                      params={"motsCles": q, "lieux": cfg["zone"]["code_insee"],
+                              "rayon": cfg["zone"]["rayon_km"], "tri": 0, "offresPartenaires": "true"},
+                      timeout=25)
+        except requests.RequestException as e:
+            print(f"  francetravail '{q}': {e}")
+            continue
+        if r.status_code != 200:
+            print(f"  francetravail '{q}': HTTP {r.status_code}")
+            continue
+        for m in re.finditer(r"/offres/recherche/detail/([0-9A-Z]{6,9})", r.text):
+            if m.group(1) not in ids:
+                ids.append(m.group(1))
+        time.sleep(random.uniform(1, 2.5))
+    out = []
+    for i in [i for i in ids if f"francetravail-{i}" not in known][:80]:
+        url = f"https://candidat.francetravail.fr/offres/recherche/detail/{i}"
+        d = fetch_jobposting(url)
+        if d and d["title"]:
+            out.append(job("francetravail", url=url, jid=f"francetravail-{i}", **d))
+        time.sleep(random.uniform(0.8, 2))
+    return out, f"{len(out)} nouvelles offres via le site ({len(ids)} vues)"
 
 
 # ---------------------------------------------------------------- JobSpy
@@ -170,7 +202,31 @@ def fetch_jobposting(url: str) -> dict | None:
                 "lat": geo.get("latitude"), "lon": geo.get("longitude"),
                 "contract": ", ".join(et) if isinstance(et, list) else str(et),
             }
-    return None
+    return _fallback_page(r.text)
+
+
+def _fallback_page(page: str) -> dict | None:
+    """Page sans JSON-LD : titre (h1 / <title>), lieu « 06 - NICE », description (meta ou corps)."""
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S | re.I)
+    title_tag = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+    title = clean_html(h1.group(1)) if h1 else ""
+    full = clean_html(title_tag.group(1)) if title_tag else ""
+    if not title:
+        title = re.split(r"\s[|–-]\s", full)[0]
+    if not title:
+        return None
+    loc = re.search(r"\b(\d{2} - [A-ZÀ-Ÿ' -]{2,40})", clean_html(page[:200000]))
+    body = re.search(r'itemprop="description"[^>]*>(.*?)</(?:div|p|section)>', page, re.S | re.I)
+    if body:
+        desc = clean_html(body.group(1))
+    else:
+        main = re.search(r"<main[^>]*>(.*?)</main>", page, re.S | re.I)
+        desc = clean_html(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", main.group(1) if main else page,
+                                 flags=re.S | re.I))[:5000]
+    comp = re.search(r'itemprop="(?:hiringOrganization|name)"[^>]*>(.*?)<', page, re.S | re.I)
+    return {"title": title.strip()[:200], "company": clean_html(comp.group(1))[:80] if comp else "",
+            "location": loc.group(1).strip() if loc else "", "description": desc,
+            "date_posted": "", "lat": None, "lon": None, "contract": ""}
 
 
 # ---------------------------------------------------------------- HelloWork
@@ -298,6 +354,8 @@ def collect_all(cfg, known: set) -> tuple[list, dict]:
     if src.get("emails"):
         plan.append(("Alertes email", lambda: collect_emails(cfg, known)))
 
+    _KNOWN.clear()
+    _KNOWN.update(known)
     jobs, status = [], {}
     for name, fn in plan:
         t0 = time.time()
