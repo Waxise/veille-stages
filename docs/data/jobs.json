@@ -14,7 +14,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.671,
+"cv": 0.665,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -31,6 +31,33 @@
 "score": 83
 },
 {
+"id": "linkedin-4482103218",
+"source": "linkedin",
+"title": "STAGE 6 mois - Commercial terrain CHR - F/H - Nice - MARS 2027",
+"company": "Coca-Cola Europacific Partners",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4482103218",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "356cd91953af56a7",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.726,
+"domaine": 0.632,
+"titre": 1.0,
+"debut": 1.0,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [
+"commercial"
+],
+"score": 77
+},
+{
 "id": "linkedin-4489087743",
 "source": "linkedin",
 "title": "Sales Associate Intern",
@@ -44,7 +71,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.711,
+"cv": 0.713,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -71,7 +98,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.591,
+"cv": 0.59,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -99,7 +126,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.406,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -135,7 +162,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.36,
+"cv": 0.352,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -164,7 +191,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.19,
+"cv": 0.181,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -192,7 +219,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.384,
+"cv": 0.375,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -220,7 +247,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.129,
+"cv": 0.122,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -232,7 +259,7 @@
 "logistique",
 "transport"
 ],
-"score": 54
+"score": 53
 },
 {
 "id": "linkedin-4485786317",
@@ -248,7 +275,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.79,
+"cv": 0.797,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -261,6 +288,34 @@
 "opérations"
 ],
 "score": 51
+},
+{
+"id": "indeed-79c1a1437d9f6845",
+"source": "indeed",
+"title": "Stage - Assistant(e) Opérations Marina",
+"company": "Yacht Club de Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=79c1a1437d9f6845",
+"description": "L’Assistant(e) Opérations Marina assistera l’équipe de la YCM Marina dans la gestion quotidienne des réservations, le suivi administratif des escales, l’accueil des clients et la coordination des opérations portuaires afin de garantir un niveau de service conforme aux standards du YCM.  \n  \nDurée : 6 mois  \n  \n**Missions principales :**  \n\n* Traitement des demandes d’amarrage\n* Mise à jour des plannings et suivi des disponibilités\n* Préparation des dossiers d’arrivée et de départ des yachts\n* Mise à jour des dossiers clients et des bases de données\n* Assistance au suivi de la facturation et des paiements\n* Classement et archivage des documents administratifs\n* Accueil des membres, capitaines et représentants de yachts\n* Accueil des membres, capitaines et représentants de yachts\n* Coordination avec les différents services du Club\n\n  \n**Profil Recherché :**  \n\n* Bac+2 à bac+5 en administration, gestion, commerce, tourisme, hôtellerie ou secteur maritime\n* Excellente maîtrise du français et de l’anglais\n* Italien apprécié\n* Maîtrise du Pack Office (Word, Excel, Outlook, PowerPoint)\n* Organisation, polyvalence, esprit d’équipe\n* Discrétion et confidentialité\n* Capacité à travailler dans un environnement international exigeant",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 13.3,
+"fp": "00af93ca2e598be1",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.396,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 49
 },
 {
 "id": "hellowork-84433493",
@@ -276,7 +331,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.072,
+"cv": 0.068,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -303,7 +358,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.089,
+"cv": 0.085,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -358,7 +413,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.417,
+"cv": 0.415,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -377,6 +432,33 @@
 "score": 35
 },
 {
+"id": "linkedin-4496726825",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496726825",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "58f34303b5c1fb4f",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.679,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 35
+},
+{
 "id": "linkedin-4478151481",
 "source": "linkedin",
 "title": "Stagiaire Student Services",
@@ -390,7 +472,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.894,
+"cv": 0.896,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -415,7 +497,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.579,
+"cv": 0.578,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -442,7 +524,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.263,
+"cv": 0.25,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -469,7 +551,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.635,
+"cv": 0.631,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -496,7 +578,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.812,
+"cv": 0.817,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -521,7 +603,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.826,
+"cv": 0.831,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -546,7 +628,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.763,
+"cv": 0.771,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -573,7 +655,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.739,
+"cv": 0.749,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -598,7 +680,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.66,
+"cv": 0.655,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -623,7 +705,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.645,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -648,7 +730,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.751,
+"cv": 0.759,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -673,7 +755,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.625,
+"cv": 0.622,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -700,7 +782,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.869,
+"cv": 0.872,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -725,7 +807,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.881,
+"cv": 0.883,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -750,7 +832,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.516,
+"cv": 0.509,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -775,7 +857,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.539,
+"cv": 0.531,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -800,7 +882,7 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.48,
+"cv": 0.476,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -825,7 +907,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.603,
+"cv": 0.601,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -850,7 +932,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.801,
+"cv": 0.807,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -875,7 +957,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.914,
+"cv": 0.915,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -900,7 +982,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.688,
+"cv": 0.691,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -925,7 +1007,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.859,
+"cv": 0.862,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -950,7 +1032,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.839,
+"cv": 0.843,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -959,7 +1041,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
+"score": 23
 },
 {
 "id": "linkedin-4494156632",
@@ -975,13 +1057,38 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.774,
+"cv": 0.782,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "linkedin-4496721282",
+"source": "linkedin",
+"title": "Event assistant (registration) - Internship 6 months",
+"company": "European Society of Cardiology",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496721282",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 16.0,
+"fp": "5d3fc40515793b9d",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.555,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 22
@@ -1000,7 +1107,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.729,
+"cv": 0.739,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1025,7 +1132,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.491,
+"cv": 0.486,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1050,7 +1157,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.699,
+"cv": 0.701,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1100,7 +1207,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.615,
+"cv": 0.612,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1125,7 +1232,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1150,7 +1257,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.549,
+"cv": 0.541,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1175,7 +1282,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.503,
+"cv": 0.497,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1200,7 +1307,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.464,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1225,7 +1332,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.454,
+"cv": 0.451,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1250,7 +1357,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.373,
+"cv": 0.364,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1259,7 +1366,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
 },
 {
 "id": "linkedin-4495599373",
@@ -1275,7 +1382,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.386,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1300,7 +1407,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.429,
+"cv": 0.426,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1325,7 +1432,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.349,
+"cv": 0.342,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1350,7 +1457,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.338,
+"cv": 0.332,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1375,7 +1482,32 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.323,
+"cv": 0.308,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
+},
+{
+"id": "linkedin-4496722126",
+"source": "linkedin",
+"title": "Stage chef de projets télécom F/H",
+"company": "VINCI Energies",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496722126",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 11.4,
+"fp": "5996b5e14789a5ff",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.319,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1400,7 +1532,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.304,
+"cv": 0.289,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1425,32 +1557,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.28,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 14
-},
-{
-"id": "linkedin-4468383952",
-"source": "linkedin",
-"title": "Stage - Assistant Chef de Projet (H/F)",
-"company": "BASSETTI Group",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4468383952",
-"description": "",
-"date_posted": "2026-11-30",
-"contract": "",
-"distance_km": 0.0,
-"fp": "c237fdd38d1ac4b0",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.245,
+"cv": 0.266,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1475,7 +1582,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.29,
+"cv": 0.276,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1485,6 +1592,31 @@
 "debut_txt": "",
 "mots": [],
 "score": 14
+},
+{
+"id": "linkedin-4468383952",
+"source": "linkedin",
+"title": "Stage - Assistant Chef de Projet (H/F)",
+"company": "BASSETTI Group",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4468383952",
+"description": "",
+"date_posted": "2026-11-30",
+"contract": "",
+"distance_km": 0.0,
+"fp": "c237fdd38d1ac4b0",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.233,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 13
 },
 {
 "id": "linkedin-4478477642",
@@ -1500,7 +1632,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.215,
+"cv": 0.204,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1525,7 +1657,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.2,
+"cv": 0.19,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1550,7 +1682,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.229,
+"cv": 0.218,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1575,7 +1707,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.157,
+"cv": 0.149,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1600,7 +1732,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.141,
+"cv": 0.134,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1625,7 +1757,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.168,
+"cv": 0.159,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1650,7 +1782,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.118,
+"cv": 0.112,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1675,32 +1807,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.103,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 11
-},
-{
-"id": "hellowork-85944825",
-"source": "hellowork",
-"title": "Stage - Assistant Ingénieur d'Affaires H/F",
-"company": "Bassetti",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85944825.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "064ce834f3c4f534",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.04,
+"cv": 0.098,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1725,7 +1832,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.062,
+"cv": 0.059,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1735,6 +1842,31 @@
 "debut_txt": "",
 "mots": [],
 "score": 11
+},
+{
+"id": "hellowork-85944825",
+"source": "hellowork",
+"title": "Stage - Assistant Ingénieur d'Affaires H/F",
+"company": "Bassetti",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85944825.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "064ce834f3c4f534",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.038,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 10
 },
 {
 "id": "hellowork-85722965",
@@ -1775,7 +1907,7 @@
 "fp": "8fb6eaf83752a387",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.01,
+"cv": 0.009,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1800,7 +1932,7 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.03,
+"cv": 0.028,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1825,7 +1957,7 @@
 "fp": "872cfa79d769cb83",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.02,
+"cv": 0.019,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1942,47 +2074,53 @@
 "linkedin-4494919066": "2026-12-01",
 "linkedin-4496253251": "2026-12-01",
 "linkedin-4495614657": "2026-12-01",
-"linkedin-4494900618": "2026-12-01"
+"linkedin-4494900618": "2026-12-01",
+"linkedin-4488838146": "2026-12-01",
+"linkedin-4487967517": "2026-12-01",
+"linkedin-4487456707": "2026-12-01",
+"linkedin-4496710130": "2026-12-01",
+"indeed-8e21e405ed5ea836": "2026-12-01",
+"indeed-f5b677ce4ad084d1": "2026-12-01"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (2 vues)",
 "n": 0,
-"at": "2026-12-01T07:31"
+"at": "2026-12-01T13:20"
 },
 "Linkedin": {
 "ok": true,
-"message": "107 offres",
-"n": 107,
-"at": "2026-12-01T07:35"
+"message": "78 offres",
+"n": 78,
+"at": "2026-12-01T13:22"
 },
 "Indeed": {
 "ok": true,
-"message": "23 offres",
-"n": 23,
-"at": "2026-12-01T07:35"
+"message": "25 offres",
+"n": 25,
+"at": "2026-12-01T13:23"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-01T07:36"
+"at": "2026-12-01T13:23"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-01T07:37"
+"at": "2026-12-01T13:24"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-01T07:37"
+"at": "2026-12-01T13:24"
 }
 },
-"updated": "2026-12-01T07:31:21+00:00",
+"updated": "2026-12-01T13:19:50+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -1991,6 +2129,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-01T07:31:21+00:00",
-"last_added": 1
+"last_collect": "2026-12-01T13:19:50+00:00",
+"last_added": 5
 }
