@@ -14,7 +14,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.665,
+"cv": 0.676,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -28,7 +28,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 83
+"score": 84
 },
 {
 "id": "linkedin-4482103218",
@@ -44,7 +44,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.726,
+"cv": 0.74,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -71,7 +71,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.713,
+"cv": 0.728,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -98,7 +98,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.59,
+"cv": 0.606,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -110,42 +110,7 @@
 "demand planner",
 "prévisionniste"
 ],
-"score": 70
-},
-{
-"id": "indeed-95e9ba7669f0c337",
-"source": "indeed",
-"title": "Stage Supply Planning (H/F)",
-"company": "Virbac",
-"location": "Carros, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=95e9ba7669f0c337",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "d2132547cbbc981d",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.406,
-"domaine": 0.909,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"supply",
-"supply planning",
-"planning"
-],
-"score": 68,
-"autres_sources": [
-{
-"source": "hellowork",
-"url": "https://www.hellowork.com/fr-fr/emplois/85823436.html"
-}
-]
+"score": 71
 },
 {
 "id": "hellowork-84220546",
@@ -162,7 +127,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.352,
+"cv": 0.353,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -178,6 +143,41 @@
 "score": 68
 },
 {
+"id": "indeed-95e9ba7669f0c337",
+"source": "indeed",
+"title": "Stage Supply Planning (H/F)",
+"company": "Virbac",
+"location": "Carros, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=95e9ba7669f0c337",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "d2132547cbbc981d",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.402,
+"domaine": 0.909,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"supply",
+"supply planning",
+"planning"
+],
+"score": 67,
+"autres_sources": [
+{
+"source": "hellowork",
+"url": "https://www.hellowork.com/fr-fr/emplois/85823436.html"
+}
+]
+},
+{
 "id": "hellowork-82661204",
 "source": "hellowork",
 "title": "Stage - Développement Commercial H/F",
@@ -191,7 +191,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.181,
+"cv": 0.168,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -219,7 +219,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.375,
+"cv": 0.374,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -247,7 +247,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.122,
+"cv": 0.113,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -275,13 +275,41 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.797,
+"cv": 0.806,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 52
+},
+{
+"id": "indeed-55935db99473d069",
+"source": "indeed",
+"title": "Stage - Assistant directeur des opérations F/H",
+"company": "Sheraton Nice",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=55935db99473d069",
+"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Description du poste**\n------------------------\n\n**Sheraton Nice**\n\n**Envie d’un stage où chaque journée est différente et où vous serez au cœur de l’action ?**\n\nRejoignez notre équipe et plongez dans les coulisses de l’hôtellerie haut de gamme en assistant notre Direction dans la gestion quotidienne de l’hôtel !\n\nVos missions :\n\nÊtre le bras droit de la Direction et assurer un suivi efficace des dossiers administratifs.  \nCoordonner les projets et veiller à ce que tout roule comme sur des roulettes.  \nParticiper aux reportings et à l’analyse des performances de l’hôtel.  \nContribuer à la satisfaction client en apportant un service irréprochable.\n\nVotre profil :\n\n✔ Étudiant(e) en **hôtellerie**, **management** ou administration.  \n✔ **Organisé**(e), **réactif**(ve) et doté(e) d’un excellent **sens du relationnel**.  \n✔ À l’aise avec les outils bureautiques et les nouvelles technologies.  \n✔ **Bilingue anglais/français** (et si vous avez une autre langue dans votre poche, c’est encore mieux !).  \n✔ Curieux(se) et toujours partant(e) pour apprendre et relever de nouveaux défis.\n\nConditions du stage :\n\n* **Durée :** 6 mois\n* **Rémunération :** selon la législation en vigueur.\n* **Horaires :** flexibles, en fonction des besoins de l’hôtel.\n\nCe que nous vous offrons :\n\n* Un stage formateur et stimulant, au sein d’un hôtel de renommée internationale.\n* Une équipe dynamique et bienveillante, prête à partager son savoir-faire.\n* Une immersion dans l’univers de l’hôtellerie de luxe.\n* Une expérience enrichissante pour booster votre CV.\n\n  \n\n**Prêt(e) à embarquer dans l’aventure Sheraton Nice ?** Envoyez-nous votre candidature et venez vivre une expérience unique avec nous !",
+"date_posted": "2026-12-01",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "4907b4d1c32878f0",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.483,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [
 "operations",
@@ -303,7 +331,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.394,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -331,7 +359,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.068,
+"cv": 0.063,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -358,7 +386,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.085,
+"cv": 0.078,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -413,7 +441,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.415,
+"cv": 0.411,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -445,7 +473,34 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.688,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 35
+},
+{
+"id": "linkedin-4496630526",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "Olyos Group",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496630526",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\nAvantages :\n  \n  \n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes principales missions :**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses de ROI / recommandations d'améliorations :**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis :**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton profil :**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le grand plus :**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "98811b1d8e6fecf9",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.719,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -472,7 +527,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.896,
+"cv": 0.897,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -497,8 +552,35 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.578,
+"cv": 0.596,
 "domaine": 0.274,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"trade"
+],
+"score": 33
+},
+{
+"id": "linkedin-4486071605",
+"source": "linkedin",
+"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486071605",
+"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "8f1982c1587a0d15",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.645,
+"domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0
@@ -524,7 +606,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.25,
+"cv": 0.233,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -534,33 +616,6 @@
 "debut_txt": "",
 "mots": [
 "planification"
-],
-"score": 32
-},
-{
-"id": "linkedin-4486071605",
-"source": "linkedin",
-"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486071605",
-"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "8f1982c1587a0d15",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.631,
-"domaine": 0.213,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
 ],
 "score": 31
 },
@@ -578,7 +633,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.817,
+"cv": 0.824,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -603,7 +658,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.831,
+"cv": 0.837,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -628,7 +683,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.781,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -655,7 +710,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.749,
+"cv": 0.761,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -680,7 +735,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.655,
+"cv": 0.666,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -705,7 +760,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.645,
+"cv": 0.657,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -715,6 +770,31 @@
 "debut_txt": "février",
 "mots": [],
 "score": 29
+},
+{
+"id": "linkedin-4492693219",
+"source": "linkedin",
+"title": "Stage Gestion du service Client H/F – Mars 2027",
+"company": "Barrière",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492693219",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 26.1,
+"fp": "7edb1fde75a6e3c8",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.876,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "mars",
+"mots": [],
+"score": 28
 },
 {
 "id": "linkedin-4480526788",
@@ -730,7 +810,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.759,
+"cv": 0.771,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -755,7 +835,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.622,
+"cv": 0.636,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -766,31 +846,6 @@
 "mots": [
 "approvisionnement"
 ],
-"score": 27
-},
-{
-"id": "linkedin-4492693219",
-"source": "linkedin",
-"title": "Stage Gestion du service Client H/F – Mars 2027",
-"company": "Barrière",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4492693219",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 26.1,
-"fp": "7edb1fde75a6e3c8",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.872,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 0.6
-},
-"duree_txt": "",
-"debut_txt": "mars",
-"mots": [],
 "score": 27
 },
 {
@@ -807,7 +862,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.883,
+"cv": 0.886,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -832,7 +887,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.509,
+"cv": 0.524,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -857,7 +912,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.531,
+"cv": 0.543,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -882,7 +937,7 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.476,
+"cv": 0.493,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -891,6 +946,33 @@
 "duree_txt": "6 mois",
 "debut_txt": "février",
 "mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4487931092",
+"source": "linkedin",
+"title": "STAGE 2 MOIS - 35H - CONSEILLER DE VENTE (H/F) - GALERIES LAFAYETTES NICE",
+"company": "JACQUEMUS",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4487931092",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "78bb010c47e0515e",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.277,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.15
+},
+"duree_txt": "2 mois",
+"debut_txt": "",
+"mots": [
+"vente"
+],
 "score": 26
 },
 {
@@ -907,7 +989,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.601,
+"cv": 0.617,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -932,7 +1014,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.807,
+"cv": 0.815,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -957,7 +1039,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.915,
+"cv": 0.916,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -982,7 +1064,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.691,
+"cv": 0.699,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1007,7 +1089,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.862,
+"cv": 0.867,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1032,7 +1114,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.843,
+"cv": 0.849,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1057,7 +1139,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.782,
+"cv": 0.792,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1082,7 +1164,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.555,
+"cv": 0.566,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1107,7 +1189,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.739,
+"cv": 0.752,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1132,7 +1214,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.486,
+"cv": 0.503,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1157,7 +1239,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.701,
+"cv": 0.709,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1166,7 +1248,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "indeed-f4a49c4688d961aa",
@@ -1182,7 +1264,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.568,
+"cv": 0.587,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1191,7 +1273,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 20
 },
 {
 "id": "linkedin-4495598983",
@@ -1207,7 +1289,32 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.612,
+"cv": 0.627,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
+},
+{
+"id": "linkedin-4494842224",
+"source": "linkedin",
+"title": "Internship - AI Project Management Officer (AI PMO)",
+"company": "Cintoo",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494842224",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 16.0,
+"fp": "390a3a55c78e1b4b",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.576,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1232,7 +1339,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.52,
+"cv": 0.534,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1257,7 +1364,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.541,
+"cv": 0.553,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1282,7 +1389,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.497,
+"cv": 0.513,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1291,7 +1398,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "indeed-4f505204ca1963e3",
@@ -1307,7 +1414,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.464,
+"cv": 0.474,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1332,7 +1439,32 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.451,
+"cv": 0.462,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "linkedin-4481247328",
+"source": "linkedin",
+"title": "Stage – Ingénieur Développement Espion/Simulateur CAN – (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4481247328",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 26.1,
+"fp": "f4fd38b844a979da",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1382,7 +1514,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.386,
+"cv": 0.384,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1407,7 +1539,32 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.426,
+"cv": 0.421,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
+"id": "linkedin-4496793684",
+"source": "linkedin",
+"title": "Stagiaire -  Assistant(e) Commercial(e)",
+"company": "Le Domaine du Mas de Pierre",
+"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496793684",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 11.6,
+"fp": "601bfee628c328a5",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.433,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1432,7 +1589,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.342,
+"cv": 0.343,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1457,7 +1614,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.332,
+"cv": 0.335,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1482,7 +1639,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.308,
+"cv": 0.312,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1507,7 +1664,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.319,
+"cv": 0.322,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1532,7 +1689,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.289,
+"cv": 0.295,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1557,7 +1714,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.266,
+"cv": 0.248,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1582,7 +1739,57 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.276,
+"cv": 0.257,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 14
+},
+{
+"id": "linkedin-4496624589",
+"source": "linkedin",
+"title": "Stagiaire Campus Junior",
+"company": "EF",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496624589",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "eed5659c1790e7af",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.268,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 14
+},
+{
+"id": "linkedin-4489466239",
+"source": "linkedin",
+"title": "Stage Boutique Noël",
+"company": "Guerlain",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4489466239",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "c347eae7395bf63f",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.286,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1607,7 +1814,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.233,
+"cv": 0.217,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1632,7 +1839,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.204,
+"cv": 0.19,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1657,7 +1864,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.19,
+"cv": 0.177,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1682,7 +1889,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.218,
+"cv": 0.203,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1707,7 +1914,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.149,
+"cv": 0.138,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1732,7 +1939,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.134,
+"cv": 0.124,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1757,7 +1964,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.159,
+"cv": 0.147,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1782,7 +1989,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.112,
+"cv": 0.104,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1791,7 +1998,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 12
+"score": 11
 },
 {
 "id": "hellowork-85527221",
@@ -1807,7 +2014,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.098,
+"cv": 0.091,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1832,7 +2039,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.059,
+"cv": 0.054,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1857,7 +2064,7 @@
 "fp": "064ce834f3c4f534",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.038,
+"cv": 0.034,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1907,7 +2114,7 @@
 "fp": "8fb6eaf83752a387",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.009,
+"cv": 0.008,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1932,7 +2139,7 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.028,
+"cv": 0.025,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1957,7 +2164,7 @@
 "fp": "872cfa79d769cb83",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.019,
+"cv": 0.017,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2080,47 +2287,53 @@
 "linkedin-4487456707": "2026-12-01",
 "linkedin-4496710130": "2026-12-01",
 "indeed-8e21e405ed5ea836": "2026-12-01",
-"indeed-f5b677ce4ad084d1": "2026-12-01"
+"indeed-f5b677ce4ad084d1": "2026-12-01",
+"linkedin-4494855916": "2026-12-01",
+"linkedin-4478272491": "2026-12-01",
+"linkedin-4490854107": "2026-12-01",
+"linkedin-4494876279": "2026-12-01",
+"linkedin-4494633451": "2026-12-01",
+"linkedin-4497027983": "2026-12-01"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (2 vues)",
 "n": 0,
-"at": "2026-12-01T13:20"
+"at": "2026-12-01T19:02"
 },
 "Linkedin": {
 "ok": true,
-"message": "78 offres",
-"n": 78,
-"at": "2026-12-01T13:22"
+"message": "100 offres",
+"n": 100,
+"at": "2026-12-01T19:05"
 },
 "Indeed": {
 "ok": true,
-"message": "25 offres",
-"n": 25,
-"at": "2026-12-01T13:23"
+"message": "17 offres",
+"n": 17,
+"at": "2026-12-01T19:06"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-01T13:23"
+"at": "2026-12-01T19:07"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-01T13:24"
+"at": "2026-12-01T19:07"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-01T13:24"
+"at": "2026-12-01T19:07"
 }
 },
-"updated": "2026-12-01T13:19:50+00:00",
+"updated": "2026-12-01T19:01:41+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -2129,6 +2342,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-01T13:19:50+00:00",
-"last_added": 5
+"last_collect": "2026-12-01T19:01:41+00:00",
+"last_added": 8
 }
