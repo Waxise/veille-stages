@@ -14,7 +14,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.671,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -28,7 +28,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 84
+"score": 83
 },
 {
 "id": "linkedin-4489087743",
@@ -44,7 +44,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.719,
+"cv": 0.711,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -71,7 +71,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.597,
+"cv": 0.591,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -99,7 +99,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.412,
+"cv": 0.407,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -135,7 +135,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.363,
+"cv": 0.36,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -164,7 +164,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.192,
+"cv": 0.19,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -192,7 +192,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.388,
+"cv": 0.384,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -220,7 +220,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.13,
+"cv": 0.129,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -248,7 +248,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.799,
+"cv": 0.79,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -276,7 +276,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.073,
+"cv": 0.072,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -303,7 +303,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.09,
+"cv": 0.089,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -358,7 +358,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.422,
+"cv": 0.417,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -415,35 +415,8 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.585,
+"cv": 0.579,
 "domaine": 0.274,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
-],
-"score": 32
-},
-{
-"id": "linkedin-4486071605",
-"source": "linkedin",
-"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486071605",
-"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "8f1982c1587a0d15",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.642,
-"domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0
@@ -469,7 +442,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.266,
+"cv": 0.263,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -481,6 +454,33 @@
 "planification"
 ],
 "score": 32
+},
+{
+"id": "linkedin-4486071605",
+"source": "linkedin",
+"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486071605",
+"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "8f1982c1587a0d15",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.635,
+"domaine": 0.213,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"trade"
+],
+"score": 31
 },
 {
 "id": "indeed-6a88b51c581aaa20",
@@ -496,7 +496,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.81,
+"cv": 0.812,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -521,7 +521,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.825,
+"cv": 0.826,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -546,7 +546,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.763,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -573,7 +573,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.748,
+"cv": 0.739,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -598,7 +598,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.66,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -623,7 +623,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.657,
+"cv": 0.649,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -648,7 +648,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.759,
+"cv": 0.751,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -673,7 +673,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.632,
+"cv": 0.625,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -750,7 +750,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.522,
+"cv": 0.516,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -775,7 +775,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.539,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -800,7 +800,7 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.485,
+"cv": 0.48,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -825,7 +825,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.609,
+"cv": 0.603,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -833,6 +833,31 @@
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
+"mots": [],
+"score": 25
+},
+{
+"id": "linkedin-4496561421",
+"source": "linkedin",
+"title": "Stage chef de projets télécom F/H",
+"company": "Axians France",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496561421",
+"description": "Axians recrute un(e) stagiaire chef(fe) de projet télécom,\n  \n  \nRattaché(e) au Responsable d'affaires, vous interviendrez sur 3 axes majeurs :\n  \n  \n✔ Planification : encadrement et pilotage des équipes terrain\n  \n  \n✔ Opérations : gestion de projet de A à Z, de la conception à la réalisation\n  \n  \n✔ Développement : KPI, optimisation d’outils et suivi des performances\n  \n  \nA ce titre, vos principales missions sont les suivantes :\n  \n  \n\n* Etudier le Cahier des Clauses Techniques Particulières (CCTP) et les contrats associés à cette activité\n* Aider à la réalisation de l'ordonnancement du déploiement\n* Aider à la planification des interventions et au pilotage des travaux\n* Participer au suivi des projets et restituer aux chefs de projets et aux responsables d'affaires\n* Etudier et proposer des pistes d'améliorations fonctionnelles (qualité, délais et structure)\n* Etudier et proposer des pistes d'amélioration de la rentabilité\n\n5ème année d’école d’ingénieur ou école de commerce, vous recherchez un stage de fin d'études.\n  \n  \n✔ Curieux(se), adaptable et réactif(ve), vous avez un excellent esprit d’analyse\n  \n  \n✔ Vous aimez proposer des solutions innovantes et travailler en équipe\n  \n  \n✔ Vous êtes à l’aise avec les bases de données et les outils d’analyse",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "2d08a7f23e990c61",
+"first_seen": "2026-12-01T07:31:21+00:00",
+"parts": {
+"cv": 0.801,
+"domaine": 0.113,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
 "mots": [],
 "score": 25
 },
@@ -875,7 +900,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.696,
+"cv": 0.688,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -900,7 +925,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.858,
+"cv": 0.859,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -950,7 +975,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.783,
+"cv": 0.774,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -975,7 +1000,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.737,
+"cv": 0.729,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1000,7 +1025,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.497,
+"cv": 0.491,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1025,7 +1050,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.707,
+"cv": 0.699,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1034,7 +1059,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "indeed-f4a49c4688d961aa",
@@ -1050,7 +1075,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.574,
+"cv": 0.568,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1059,7 +1084,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "linkedin-4495598983",
@@ -1075,7 +1100,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.621,
+"cv": 0.615,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1100,7 +1125,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1125,7 +1150,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.555,
+"cv": 0.549,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1150,7 +1175,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.509,
+"cv": 0.503,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1159,7 +1184,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 18
+"score": 17
 },
 {
 "id": "indeed-4f505204ca1963e3",
@@ -1175,7 +1200,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.473,
+"cv": 0.468,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1200,7 +1225,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.459,
+"cv": 0.454,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1225,7 +1250,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.377,
+"cv": 0.373,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1250,7 +1275,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.396,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1275,7 +1300,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.434,
+"cv": 0.429,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1300,7 +1325,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.349,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1325,7 +1350,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.342,
+"cv": 0.338,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1350,7 +1375,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.323,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1375,7 +1400,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.307,
+"cv": 0.304,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1384,7 +1409,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 15
+"score": 14
 },
 {
 "id": "linkedin-4488828619",
@@ -1400,7 +1425,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.283,
+"cv": 0.28,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1425,7 +1450,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.248,
+"cv": 0.245,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1450,7 +1475,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.29,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1475,7 +1500,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.217,
+"cv": 0.215,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1500,7 +1525,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.202,
+"cv": 0.2,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1525,7 +1550,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.232,
+"cv": 0.229,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1550,7 +1575,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.159,
+"cv": 0.157,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1575,7 +1600,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.143,
+"cv": 0.141,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1600,7 +1625,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.169,
+"cv": 0.168,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1625,7 +1650,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.119,
+"cv": 0.118,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1650,7 +1675,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.104,
+"cv": 0.103,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1675,7 +1700,7 @@
 "fp": "064ce834f3c4f534",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.041,
+"cv": 0.04,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1700,7 +1725,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.063,
+"cv": 0.062,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1911,47 +1936,53 @@
 "linkedin-4495860138": "2026-11-30",
 "linkedin-4494577455": "2026-11-30",
 "linkedin-4494667229": "2026-11-30",
-"linkedin-4495047275": "2026-11-30"
+"linkedin-4495047275": "2026-11-30",
+"linkedin-4494572733": "2026-12-01",
+"linkedin-4496249343": "2026-12-01",
+"linkedin-4494919066": "2026-12-01",
+"linkedin-4496253251": "2026-12-01",
+"linkedin-4495614657": "2026-12-01",
+"linkedin-4494900618": "2026-12-01"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (2 vues)",
 "n": 0,
-"at": "2026-11-30T23:26"
+"at": "2026-12-01T07:31"
 },
 "Linkedin": {
 "ok": true,
-"message": "89 offres",
-"n": 89,
-"at": "2026-11-30T23:28"
+"message": "107 offres",
+"n": 107,
+"at": "2026-12-01T07:35"
 },
 "Indeed": {
 "ok": true,
 "message": "23 offres",
 "n": 23,
-"at": "2026-11-30T23:29"
+"at": "2026-12-01T07:35"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-11-30T23:30"
+"at": "2026-12-01T07:36"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-11-30T23:30"
+"at": "2026-12-01T07:37"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-11-30T23:30"
+"at": "2026-12-01T07:37"
 }
 },
-"updated": "2026-11-30T23:25:45+00:00",
+"updated": "2026-12-01T07:31:21+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -1960,6 +1991,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-11-30T23:25:45+00:00",
-"last_added": 0
+"last_collect": "2026-12-01T07:31:21+00:00",
+"last_added": 1
 }
