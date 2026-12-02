@@ -2504,10 +2504,10 @@
 "at": "2026-12-02T19:20"
 }
 },
-"updated": "2026-12-02T19:14:56+00:00",
+"updated": "2026-12-02T21:14:31+00:00",
 "apprentissage": {
-"n_avis": 0,
-"n_pos": 0,
+"n_avis": 1,
+"n_pos": 1,
 "n_neg": 0,
 "poids_appris": 0.0,
 "methode": "embeddings"
