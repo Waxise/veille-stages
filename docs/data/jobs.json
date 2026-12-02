@@ -14,7 +14,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.676,
+"cv": 0.678,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -44,7 +44,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.74,
+"cv": 0.742,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -71,7 +71,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.728,
+"cv": 0.73,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -98,7 +98,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.609,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -127,7 +127,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.353,
+"cv": 0.358,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -156,7 +156,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.402,
+"cv": 0.407,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -169,7 +169,7 @@
 "supply planning",
 "planning"
 ],
-"score": 67,
+"score": 68,
 "autres_sources": [
 {
 "source": "hellowork",
@@ -191,7 +191,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.168,
+"cv": 0.167,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -219,7 +219,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.374,
+"cv": 0.379,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -247,7 +247,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.113,
+"cv": 0.112,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -275,7 +275,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.806,
+"cv": 0.807,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -303,7 +303,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.483,
+"cv": 0.487,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -331,7 +331,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.394,
+"cv": 0.398,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -359,7 +359,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.063,
+"cv": 0.062,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -441,7 +441,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.411,
+"cv": 0.416,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -473,7 +473,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.688,
+"cv": 0.69,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -500,7 +500,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.719,
+"cv": 0.72,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -527,7 +527,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.897,
+"cv": 0.898,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -552,7 +552,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.596,
+"cv": 0.599,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -579,7 +579,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.645,
+"cv": 0.647,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -606,7 +606,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.233,
+"cv": 0.231,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -633,7 +633,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.824,
+"cv": 0.825,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -658,7 +658,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.837,
+"cv": 0.838,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -683,7 +683,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.781,
+"cv": 0.783,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -710,7 +710,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.761,
+"cv": 0.763,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -735,7 +735,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.666,
+"cv": 0.668,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -760,7 +760,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.657,
+"cv": 0.659,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -810,7 +810,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.772,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -835,7 +835,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.636,
+"cv": 0.639,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -846,6 +846,31 @@
 "mots": [
 "approvisionnement"
 ],
+"score": 27
+},
+{
+"id": "indeed-25b810b2c193799f",
+"source": "indeed",
+"title": "Stage Chef de produit Animaux d'élevage (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=25b810b2c193799f",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'élevage.\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur la gamme Micronutrition et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n* Participer à l'organisation d'évènements professionnels.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "9733057a5bd7c335",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.497,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
 "score": 27
 },
 {
@@ -887,7 +912,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.524,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -912,38 +937,13 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.543,
+"cv": 0.547,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0
 },
 "duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 26
-},
-{
-"id": "indeed-25b810b2c193799f",
-"source": "indeed",
-"title": "Stage Chef de produit Animaux d'élevage (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=25b810b2c193799f",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'élevage.\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur la gamme Micronutrition et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n* Participer à l'organisation d'évènements professionnels.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "9733057a5bd7c335",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.493,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0
-},
-"duree_txt": "6 mois",
 "debut_txt": "février",
 "mots": [],
 "score": 26
@@ -962,7 +962,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.277,
+"cv": 0.275,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -989,7 +989,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.617,
+"cv": 0.619,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1014,7 +1014,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.815,
+"cv": 0.816,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1064,7 +1064,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.699,
+"cv": 0.701,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1139,7 +1139,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.792,
+"cv": 0.793,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1164,7 +1164,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.566,
+"cv": 0.57,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1189,7 +1189,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.752,
+"cv": 0.754,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1214,7 +1214,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.503,
+"cv": 0.506,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1239,7 +1239,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.711,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1264,7 +1264,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.587,
+"cv": 0.59,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1289,7 +1289,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.627,
+"cv": 0.63,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1314,7 +1314,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.576,
+"cv": 0.58,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1339,7 +1339,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.534,
+"cv": 0.538,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1364,7 +1364,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.553,
+"cv": 0.556,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1389,7 +1389,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.513,
+"cv": 0.517,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1414,7 +1414,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.478,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1439,7 +1439,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.462,
+"cv": 0.466,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1464,7 +1464,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.45,
+"cv": 0.455,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1489,7 +1489,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.364,
+"cv": 0.37,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1498,7 +1498,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 16
+"score": 17
 },
 {
 "id": "linkedin-4495599373",
@@ -1514,7 +1514,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.384,
+"cv": 0.389,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1539,7 +1539,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.421,
+"cv": 0.426,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1564,7 +1564,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.437,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1589,7 +1589,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.343,
+"cv": 0.349,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1614,7 +1614,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.335,
+"cv": 0.34,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1639,7 +1639,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.312,
+"cv": 0.31,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1664,7 +1664,32 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.322,
+"cv": 0.32,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
+},
+{
+"id": "linkedin-4496685036",
+"source": "linkedin",
+"title": "Assistant Qualité H/F - Stage Grasse",
+"company": "Clinique du Palais",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496685036",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 28.0,
+"fp": "279ac3652fb6ed7e",
+"first_seen": "2026-12-01T23:57:29+00:00",
+"parts": {
+"cv": 0.331,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1689,7 +1714,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.295,
+"cv": 0.292,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1714,7 +1739,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.248,
+"cv": 0.246,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1739,7 +1764,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.257,
+"cv": 0.255,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1764,7 +1789,7 @@
 "fp": "eed5659c1790e7af",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.268,
+"cv": 0.265,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1789,7 +1814,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.286,
+"cv": 0.284,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1814,7 +1839,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.217,
+"cv": 0.215,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1839,7 +1864,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.19,
+"cv": 0.188,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1864,7 +1889,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.177,
+"cv": 0.175,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1889,7 +1914,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.203,
+"cv": 0.201,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1914,7 +1939,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.138,
+"cv": 0.137,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1939,7 +1964,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.124,
+"cv": 0.123,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1964,7 +1989,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.147,
+"cv": 0.146,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1989,7 +2014,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.104,
+"cv": 0.103,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2014,7 +2039,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.091,
+"cv": 0.09,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2293,47 +2318,49 @@
 "linkedin-4490854107": "2026-12-01",
 "linkedin-4494876279": "2026-12-01",
 "linkedin-4494633451": "2026-12-01",
-"linkedin-4497027983": "2026-12-01"
+"linkedin-4497027983": "2026-12-01",
+"linkedin-4494860479": "2026-12-01",
+"indeed-2ea19344f116d4f1": "2026-12-01"
 },
 "status": {
 "France Travail": {
 "ok": true,
-"message": "0 nouvelles offres via le site (2 vues)",
+"message": "0 nouvelles offres via le site (1 vues)",
 "n": 0,
-"at": "2026-12-01T19:02"
+"at": "2026-12-01T23:57"
 },
 "Linkedin": {
 "ok": true,
-"message": "100 offres",
-"n": 100,
-"at": "2026-12-01T19:05"
+"message": "62 offres",
+"n": 62,
+"at": "2026-12-01T23:59"
 },
 "Indeed": {
 "ok": true,
 "message": "17 offres",
 "n": 17,
-"at": "2026-12-01T19:06"
+"at": "2026-12-02T00:00"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-01T19:07"
+"at": "2026-12-02T00:01"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-01T19:07"
+"at": "2026-12-02T00:01"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-01T19:07"
+"at": "2026-12-02T00:01"
 }
 },
-"updated": "2026-12-01T19:01:41+00:00",
+"updated": "2026-12-01T23:57:29+00:00",
 "apprentissage": {
 "n_avis": 0,
 "n_pos": 0,
@@ -2342,6 +2369,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-01T19:01:41+00:00",
-"last_added": 8
+"last_collect": "2026-12-01T23:57:29+00:00",
+"last_added": 1
 }
