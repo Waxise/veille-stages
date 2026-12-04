@@ -2946,40 +2946,40 @@
 "ok": true,
 "message": "0 nouvelles offres via le site (1 vues)",
 "n": 0,
-"at": "2026-12-04T18:11"
+"at": "2026-12-04T23:08"
 },
 "Linkedin": {
 "ok": true,
-"message": "33 offres",
-"n": 33,
-"at": "2026-12-04T18:13"
+"message": "56 offres",
+"n": 56,
+"at": "2026-12-04T23:10"
 },
 "Indeed": {
 "ok": true,
-"message": "15 offres",
-"n": 15,
-"at": "2026-12-04T18:14"
+"message": "14 offres",
+"n": 14,
+"at": "2026-12-04T23:11"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-04T18:14"
+"at": "2026-12-04T23:12"
 },
 "HelloWork": {
 "ok": true,
-"message": "2 nouvelles offres (18 vues)",
-"n": 2,
-"at": "2026-12-04T18:15"
+"message": "0 nouvelles offres (18 vues)",
+"n": 0,
+"at": "2026-12-04T23:12"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-04T18:15"
+"at": "2026-12-04T23:12"
 }
 },
-"updated": "2026-12-04T18:11:35+00:00",
+"updated": "2026-12-04T23:08:36+00:00",
 "apprentissage": {
 "n_avis": 8,
 "n_pos": 3,
@@ -2988,6 +2988,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-04T18:11:35+00:00",
-"last_added": 6
+"last_collect": "2026-12-04T23:08:36+00:00",
+"last_added": 0
 }
