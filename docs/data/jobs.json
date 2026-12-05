@@ -50,7 +50,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.564
+"appris": 0.565
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -75,7 +75,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.72,
+"cv": 0.718,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -103,12 +103,12 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.71,
+"cv": 0.708,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.396
+"appris": 0.397
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -131,7 +131,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.575,
+"cv": 0.576,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -161,7 +161,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.315,
+"cv": 0.309,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -191,7 +191,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.363,
+"cv": 0.362,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -227,7 +227,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.151,
+"cv": 0.148,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -240,7 +240,7 @@
 "développement commercial",
 "commercial"
 ],
-"score": 61
+"score": 60
 },
 {
 "id": "linkedin-4494714463",
@@ -256,7 +256,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.333,
+"cv": 0.327,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -285,7 +285,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.096,
+"cv": 0.094,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -314,7 +314,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.48,
+"cv": 0.484,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -343,7 +343,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.796,
+"cv": 0.792,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -372,12 +372,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.439,
+"cv": 0.443,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.458
+"appris": 0.459
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -401,7 +401,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.355,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -430,7 +430,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.067,
+"cv": 0.065,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -458,7 +458,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.053,
+"cv": 0.051,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -486,7 +486,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.673,
+"cv": 0.672,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -503,6 +503,35 @@
 "score": 49
 },
 {
+"id": "linkedin-4455796373",
+"source": "linkedin",
+"title": "Operations Intern - Région Sud - Start Date 2027",
+"company": "Amazon",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4455796373",
+"description": "",
+"date_posted": "2026-12-05",
+"contract": "",
+"distance_km": 11.4,
+"fp": "5c60070570467a5a",
+"first_seen": "2026-12-05T17:58:08+00:00",
+"parts": {
+"cv": 0.335,
+"domaine": 0.551,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.466
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 42
+},
+{
 "id": "indeed-9f1fb57647001b33",
 "source": "indeed",
 "title": "Chargé(e) d'affaires – métaux précieux H/F",
@@ -516,7 +545,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.849,
+"cv": 0.844,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -548,7 +577,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.655,
+"cv": 0.654,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -635,7 +664,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.702,
+"cv": 0.7,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -663,7 +692,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.664,
+"cv": 0.663,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -691,7 +720,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.535,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -719,7 +748,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.37,
+"cv": 0.369,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -752,7 +781,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.737,
+"cv": 0.734,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
@@ -787,7 +816,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.887,
+"cv": 0.882,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -813,7 +842,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.214,
+"cv": 0.21,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -841,7 +870,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.566,
+"cv": 0.568,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -869,7 +898,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.607,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -880,6 +909,34 @@
 "debut_txt": "janvier",
 "mots": [
 "trade"
+],
+"score": 34
+},
+{
+"id": "linkedin-4389550185",
+"source": "linkedin",
+"title": "Stage Renfort Noël – Conseiller.e de Vente Parfum Beauté H/F - Cannes",
+"company": "CHANEL",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4389550185",
+"description": "",
+"date_posted": "2026-12-05",
+"contract": "",
+"distance_km": 26.1,
+"fp": "b483543eda94364b",
+"first_seen": "2026-12-05T17:58:08+00:00",
+"parts": {
+"cv": 0.394,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.307
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"vente"
 ],
 "score": 34
 },
@@ -897,7 +954,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.729,
+"cv": 0.727,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -927,7 +984,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.811,
+"cv": 0.807,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -953,7 +1010,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.822,
+"cv": 0.818,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -979,7 +1036,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.768,
+"cv": 0.765,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1007,7 +1064,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.687,
+"cv": 0.686,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -1067,7 +1124,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.752,
+"cv": 0.749,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1145,12 +1202,12 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.204,
+"cv": 0.2,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.337
+"appris": 0.336
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1173,7 +1230,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.869,
+"cv": 0.864,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1199,7 +1256,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.76,
+"cv": 0.756,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1225,7 +1282,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.784,
+"cv": 0.78,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1251,7 +1308,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.141,
+"cv": 0.138,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1263,32 +1320,6 @@
 "mots": [
 "vente"
 ],
-"score": 29
-},
-{
-"id": "linkedin-4494427640",
-"source": "linkedin",
-"title": "Stagiaire Chef(fe) de Projet – & Innovation IA F/H",
-"company": "VINCI Energies",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494427640",
-"description": "Axians recrute un(e) stagiaire de fin études Chef(fe) de Projet – & Innovation IA\n  \n  \nRattaché(e) au Responsable d'affaires, vous interviendrez sur 4 axes majeurs :\n  \n  \n\n* Planification : encadrement et pilotage des équipes terrain, optimisation de l'ordonnancement et coordination des interventions.\n* Opérations : gestion de projet de A à Z, de la phase de conception à la réalisation, en garantissant le respect des engagements contractuels, des délais et de la qualité.\n* Développement et performance : suivi des KPI, optimisation des outils de pilotage et amélioration continue de la performance opérationnelle et financière.\n* Innovation et Intelligence Artificielle : analyse des modes de fonctionnement existants, identification des opportunités d'intégration de l'IA et déploiement de solutions permettant de simplifier les processus et de faciliter le quotidien des équipes.\n\nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n\n* Étudier les Cahiers des Clauses Techniques Particulières (CCTP) et les contrats associés à l'activité.\n* Participer à l'élaboration et à l'optimisation de l'ordonnancement des déploiements.\n* Contribuer à la planification des interventions et au pilotage des travaux.\n* Participer au suivi des projets et assurer le reporting auprès des chefs de projets et des responsables d'affaires.\n* Analyser les indicateurs de performance (KPI) et proposer des actions correctives.\n* Étudier et proposer des pistes d'amélioration fonctionnelle portant sur la qualité, les délais et l'organisation.\n* Identifier et proposer des leviers d'amélioration de la rentabilité des activités.\n* Réaliser un état des lieux des modes de travail et des processus existants afin d'identifier les tâches chronophages, répétitives ou à faible valeur ajoutée.\n* Identifier les opportunités d'utilisation de l'Intelligence Artificielle pour automatiser certaines tâches, fiabiliser les données et optimiser les processus opérationnels.\n* Proposer et développer des solutions innovantes basées sur l'IA pour simplifier le quotidien des équipes terrain, des chefs de projets et des responsables d'affaires.\n* Contribuer à la digitalisation des outils de suivi, de planification et de reporting, notamment par l'automatisation de tâches et la création d'outils d'aide à la décision.\n* Accompagner les équipes dans l'adoption de ces nouveaux outils et mesurer les gains obtenus en matière de temps, de productivité et de qualité.\n\nVous recherchez un stage de fin études et appréciez les challenges liés au management de projet.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "40bf8ce355e32f28",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.878,
-"domaine": 0.113,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.441
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
 "score": 29
 },
 {
@@ -1305,7 +1336,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.84,
+"cv": 0.835,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1316,6 +1347,32 @@
 "debut_txt": "",
 "mots": [],
 "score": 29
+},
+{
+"id": "linkedin-4494427640",
+"source": "linkedin",
+"title": "Stagiaire Chef(fe) de Projet – & Innovation IA F/H",
+"company": "VINCI Energies",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494427640",
+"description": "Axians recrute un(e) stagiaire de fin études Chef(fe) de Projet – & Innovation IA\n  \n  \nRattaché(e) au Responsable d'affaires, vous interviendrez sur 4 axes majeurs :\n  \n  \n\n* Planification : encadrement et pilotage des équipes terrain, optimisation de l'ordonnancement et coordination des interventions.\n* Opérations : gestion de projet de A à Z, de la phase de conception à la réalisation, en garantissant le respect des engagements contractuels, des délais et de la qualité.\n* Développement et performance : suivi des KPI, optimisation des outils de pilotage et amélioration continue de la performance opérationnelle et financière.\n* Innovation et Intelligence Artificielle : analyse des modes de fonctionnement existants, identification des opportunités d'intégration de l'IA et déploiement de solutions permettant de simplifier les processus et de faciliter le quotidien des équipes.\n\nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n\n* Étudier les Cahiers des Clauses Techniques Particulières (CCTP) et les contrats associés à l'activité.\n* Participer à l'élaboration et à l'optimisation de l'ordonnancement des déploiements.\n* Contribuer à la planification des interventions et au pilotage des travaux.\n* Participer au suivi des projets et assurer le reporting auprès des chefs de projets et des responsables d'affaires.\n* Analyser les indicateurs de performance (KPI) et proposer des actions correctives.\n* Étudier et proposer des pistes d'amélioration fonctionnelle portant sur la qualité, les délais et l'organisation.\n* Identifier et proposer des leviers d'amélioration de la rentabilité des activités.\n* Réaliser un état des lieux des modes de travail et des processus existants afin d'identifier les tâches chronophages, répétitives ou à faible valeur ajoutée.\n* Identifier les opportunités d'utilisation de l'Intelligence Artificielle pour automatiser certaines tâches, fiabiliser les données et optimiser les processus opérationnels.\n* Proposer et développer des solutions innovantes basées sur l'IA pour simplifier le quotidien des équipes terrain, des chefs de projets et des responsables d'affaires.\n* Contribuer à la digitalisation des outils de suivi, de planification et de reporting, notamment par l'automatisation de tâches et la création d'outils d'aide à la décision.\n* Accompagner les équipes dans l'adoption de ces nouveaux outils et mesurer les gains obtenus en matière de temps, de productivité et de qualité.\n\nVous recherchez un stage de fin études et appréciez les challenges liés au management de projet.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "40bf8ce355e32f28",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.872,
+"domaine": 0.113,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.441
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 28
 },
 {
 "id": "indeed-25b810b2c193799f",
@@ -1331,12 +1388,12 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.447,
+"cv": 0.451,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.443
+"appris": 0.444
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1357,7 +1414,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.583,
+"cv": 0.584,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1383,7 +1440,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.799,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1409,7 +1466,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.502,
+"cv": 0.505,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1435,7 +1492,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.244,
+"cv": 0.24,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1463,17 +1520,43 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.473,
+"cv": 0.476,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.355
+"appris": 0.356
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
-"score": 26
+"score": 27
+},
+{
+"id": "linkedin-4474765396",
+"source": "linkedin",
+"title": "STAGE PFE - Ingénieur étude de prix H/F",
+"company": "NGE - BTP",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4474765396",
+"description": "Participer à la construction et à la rénovation d'infrastructures au service des territoires. Rejoindre un Groupe en plein développement en France et à l'international (5 milliards d'euros de chiffre d'affaires). Intégrer une entreprise composée de près de 27 000 femmes et hommes réunis autour de 3 valeurs fortes : l'unité, la transparence et l'ambition. Accepter de vivre une expérience riche en rejoignant des équipes de passionnés.\n  \n  \nDans le cadre du développement de notre activité, nous recherchons un(e)\n**stagiaire Ingénieur étude de prix**\n(H/F) pour notre filiale\n**Guintoli**\n, spécialisée dans le\n**VRD/Terrassement**\n, basée à\n**Nice (06).**\nRattaché au Responsable du bureau d’études de prix, vous participerez aux études de prix dans son ensemble et plus particulièrement sur\n**l'intégration**\n**de l'IA dans les études de projet.**\n**Vos Missions Principales**\n\n* Répondre aux appels d’offres publics et privés,\n* Etablir le prix des consultations directes (sous-traitants, cotraitants, etc.) et du -matériel,\n* Rédiger les mémoires techniques,\n* Contribuer au bon fonctionnement de l’agence\n\nElève Ingénieur en dernière année d’école type ESTP, ESITC, INSA, ENSAM, ou bien option TP / Matériaux et vous avez un intérêt fort pour les sujets liés à l'étude de prix.\n  \n  \nDoté(e) d'un excellent relationnel, vous êtes organisé(e), disponible et possédez de réelles aptitudes et une forte appétence à collaborer en équipe et vous êtes force de proposition et savez vous montrer innovant, rejoignez nous.",
+"date_posted": "2026-12-05",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "798f63638484b8fd",
+"first_seen": "2026-12-05T17:58:08+00:00",
+"parts": {
+"cv": 0.895,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.448
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
 },
 {
 "id": "indeed-cd9e1b3f5cdde567",
@@ -1517,7 +1600,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.68,
+"cv": 0.678,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1543,7 +1626,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.904,
+"cv": 0.905,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1569,7 +1652,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.862,
+"cv": 0.857,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1595,7 +1678,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.832,
+"cv": 0.828,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1649,7 +1732,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.494,
+"cv": 0.498,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1675,7 +1758,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.744,
+"cv": 0.741,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1701,12 +1784,12 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.542,
+"cv": 0.544,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.359
+"appris": 0.36
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1727,7 +1810,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.777,
+"cv": 0.773,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1753,7 +1836,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.455,
+"cv": 0.459,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1779,7 +1862,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.694,
+"cv": 0.693,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1805,7 +1888,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.559,
+"cv": 0.561,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1831,7 +1914,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.592,
+"cv": 0.593,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1857,12 +1940,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.518,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.404
+"appris": 0.405
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1883,7 +1966,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.525,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1909,7 +1992,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.55,
+"cv": 0.552,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1935,12 +2018,12 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.509,
+"cv": 0.512,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.377
+"appris": 0.378
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1961,7 +2044,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.488,
+"cv": 0.491,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1987,7 +2070,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.463,
+"cv": 0.467,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2013,7 +2096,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.431,
+"cv": 0.436,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2039,7 +2122,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.421,
+"cv": 0.425,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2065,7 +2148,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.411,
+"cv": 0.416,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2091,7 +2174,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.325,
+"cv": 0.319,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2143,7 +2226,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.3,
+"cv": 0.295,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2195,7 +2278,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.308,
+"cv": 0.302,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2221,7 +2304,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.406,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2247,7 +2330,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.38,
+"cv": 0.379,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2273,7 +2356,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.388,
+"cv": 0.387,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2299,38 +2382,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.283,
+"cv": 0.278,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.378
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 17
-},
-{
-"id": "linkedin-4496685036",
-"source": "linkedin",
-"title": "Assistant Qualité H/F - Stage Grasse",
-"company": "Clinique du Palais",
-"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496685036",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 28.0,
-"fp": "279ac3652fb6ed7e",
-"first_seen": "2026-12-01T23:57:29+00:00",
-"parts": {
-"cv": 0.293,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.31
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2351,7 +2408,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.259,
+"cv": 0.254,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2377,7 +2434,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.228,
+"cv": 0.224,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2403,7 +2460,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.105,
+"cv": 0.103,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2429,7 +2486,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.125,
+"cv": 0.123,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2440,6 +2497,32 @@
 "debut_txt": "",
 "mots": [],
 "score": 17
+},
+{
+"id": "linkedin-4496685036",
+"source": "linkedin",
+"title": "Assistant Qualité H/F - Stage Grasse",
+"company": "Clinique du Palais",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496685036",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 28.0,
+"fp": "279ac3652fb6ed7e",
+"first_seen": "2026-12-01T23:57:29+00:00",
+"parts": {
+"cv": 0.287,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.31
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
 },
 {
 "id": "hellowork-85527221",
@@ -2455,7 +2538,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.077,
+"cv": 0.075,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2465,7 +2548,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
 },
 {
 "id": "linkedin-4495523738",
@@ -2481,7 +2564,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.275,
+"cv": 0.27,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2507,7 +2590,7 @@
 "fp": "eed5659c1790e7af",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.237,
+"cv": 0.233,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2533,7 +2616,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.189,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2559,7 +2642,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.118,
+"cv": 0.116,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2585,7 +2668,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.089,
+"cv": 0.087,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2637,7 +2720,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.252,
+"cv": 0.247,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2663,7 +2746,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.169,
+"cv": 0.166,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2689,7 +2772,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.158,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2715,7 +2798,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.181,
+"cv": 0.177,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2741,7 +2824,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.046,
+"cv": 0.045,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3042,47 +3125,48 @@
 "linkedin-4496133203": "2026-12-05",
 "linkedin-4498130983": "2026-12-05",
 "linkedin-4497549615": "2026-12-05",
-"linkedin-4497551518": "2026-12-05"
+"linkedin-4497551518": "2026-12-05",
+"linkedin-4496072020": "2026-12-05"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (1 vues)",
 "n": 0,
-"at": "2026-12-05T12:03"
+"at": "2026-12-05T17:58"
 },
 "Linkedin": {
 "ok": true,
-"message": "105 offres",
-"n": 105,
-"at": "2026-12-05T12:07"
+"message": "81 offres",
+"n": 81,
+"at": "2026-12-05T18:00"
 },
 "Indeed": {
 "ok": true,
 "message": "12 offres",
 "n": 12,
-"at": "2026-12-05T12:08"
+"at": "2026-12-05T18:01"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-05T12:09"
+"at": "2026-12-05T18:01"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-05T12:09"
+"at": "2026-12-05T18:02"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-05T12:09"
+"at": "2026-12-05T18:02"
 }
 },
-"updated": "2026-12-05T12:03:21+00:00",
+"updated": "2026-12-05T17:58:08+00:00",
 "apprentissage": {
 "n_avis": 8,
 "n_pos": 3,
@@ -3091,6 +3175,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-05T12:03:21+00:00",
-"last_added": 1
+"last_collect": "2026-12-05T17:58:08+00:00",
+"last_added": 3
 }
