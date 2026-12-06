@@ -3240,42 +3240,42 @@
 "status": {
 "France Travail": {
 "ok": true,
-"message": "0 nouvelles offres via le site (1 vues)",
+"message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-06T17:58"
+"at": "2026-12-06T22:59"
 },
 "Linkedin": {
 "ok": true,
-"message": "39 offres",
-"n": 39,
-"at": "2026-12-06T17:59"
+"message": "50 offres",
+"n": 50,
+"at": "2026-12-06T23:00"
 },
 "Indeed": {
 "ok": true,
-"message": "12 offres",
-"n": 12,
-"at": "2026-12-06T18:00"
+"message": "10 offres",
+"n": 10,
+"at": "2026-12-06T23:01"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-06T18:01"
+"at": "2026-12-06T23:02"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-06T18:01"
+"at": "2026-12-06T23:03"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-06T18:01"
+"at": "2026-12-06T23:03"
 }
 },
-"updated": "2026-12-06T17:57:42+00:00",
+"updated": "2026-12-06T22:59:07+00:00",
 "apprentissage": {
 "n_avis": 8,
 "n_pos": 3,
@@ -3284,6 +3284,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-06T17:57:42+00:00",
-"last_added": 1
+"last_collect": "2026-12-06T22:59:07+00:00",
+"last_added": 0
 }
