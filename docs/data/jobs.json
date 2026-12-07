@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.486
+"appris": 0.513
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -49,7 +49,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.357
+"appris": 0.375
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -80,14 +80,14 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.477
+"appris": 0.459
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [
 "commercial"
 ],
-"score": 71
+"score": 70
 },
 {
 "id": "hellowork-84220546",
@@ -109,7 +109,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.668
+"appris": 0.689
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -117,6 +117,35 @@
 "supply chain",
 "supply",
 "approvisionnements"
+],
+"score": 67
+},
+{
+"id": "linkedin-4485784358",
+"source": "linkedin",
+"title": "Stage Prévisionniste / Demand Planner H/F",
+"company": "Olyos Group",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4485784358",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 24.6,
+"fp": "8d72a74044a85e9b",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.573,
+"domaine": 0.865,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.56
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"demand planner",
+"prévisionniste"
 ],
 "score": 67
 },
@@ -139,7 +168,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.686
+"appris": 0.701
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -175,43 +204,14 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.286
+"appris": 0.288
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "sales"
 ],
-"score": 66
-},
-{
-"id": "linkedin-4485784358",
-"source": "linkedin",
-"title": "Stage Prévisionniste / Demand Planner H/F",
-"company": "Olyos Group",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4485784358",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 24.6,
-"fp": "8d72a74044a85e9b",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.573,
-"domaine": 0.865,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.533
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"demand planner",
-"prévisionniste"
-],
-"score": 66
+"score": 65
 },
 {
 "id": "hellowork-82661204",
@@ -232,7 +232,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.577
+"appris": 0.593
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -241,35 +241,6 @@
 "commercial"
 ],
 "score": 59
-},
-{
-"id": "linkedin-4494714463",
-"source": "linkedin",
-"title": "STAGIAIRE CHARGE COMMERCIAL H/F",
-"company": "Mouratoglou Academy",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494714463",
-"description": "Bienvenue à la Mouratoglou Academy & Resort, la plus prestigieuse académie de tennis d'Europe. Situé au coeur de la Côte d'Azur, notre complexe de 12 hectares regroupe une académie de tennis de renommée internationale, un hôtel 4 étoiles premium, et un country club haut de gamme dédiée au fitness et au bien-être. Intégrez un environnement unique et rejoignez une équipe jeune, dynamique et passionnée.\n  \n  \nAu travers de ses recrutements, Mouratoglou Academy cultive une politique en faveur de la diversité, de l'égalité professionnelle et de l'emploi des travailleurs handicapés.\n  \nSi vous êtes prêt à relever ce défi, rejoignez-nous et faites partie de cette aventure unique !\n  \n  \nLES MISSIONS :\n  \n  \n- Être l'interlocuteur privilégié de nos prospects et clients, de la première prise de contact jusqu'à leur arrivée\n  \n  \n- Comprendre les besoins de chaque client afin de proposer une expérience personnalisée et différenciante\n  \n  \n- Transformer les demandes entrantes en réservations, avec un haut niveau d'exigence commerciale\n  \n  \n- Développer le chiffre d'affaires en optimisant le taux de conversion et le panier moyen\n  \n  \n- Valoriser l'ensemble de nos offres (stages, hébergement, services, options) dans une logique de montée en gamme\n  \n  \n- Préparer les séjours en coordination avec les équipes internes pour garantir une expérience fluide et premium\n  \n  \n- Assurer le suivi administratif des dossiers (devis, facturation, encaissements) avec rigueur\n  \n  \n- Veiller à la satisfaction client à chaque étape du parcours, dans une logique d'excellence\n  \n  \n- Participer à l'amélioration continue de nos offres, outils et process\n  \n  \n- Contribuer à l'expérience globale sur site, en lien avec les équipes opérationnelles\n  \n  \n- Incarner et faire vivre les standards de qualité et les valeurs de la Mouratoglou Academy\n  \n  \n  \n  \nVous êtes rigoureux, dynamique, et pro-actif, et appréciez travailler en équipe et évoluer dans un environnement effervescent\n  \n  \n- Vous êtes un passionné de sport et connaissez particulièrement le milieu du tennis,\n  \n  \n- Formation Bac +3 / Bac +5 (Commerce, Management, Hôtellerie, Économie)\n  \n  \n- Forte sensibilité commerciale et orientation résultats\n  \n  \n- Bilingue français / anglais (indispensable - environnement international quotidien)\n  \n  \n- Appétence pour le tennis\n  \n  \n- Première expérience en vente, relation client, événementiel ou hôtellerie\n  \n  \n- Organisé(e), persuasif(ve), dynamique et orienté(e) solutions\n  \n  \n- Une troisième langue est un plus",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "a27d0026247bec71",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.322,
-"domaine": 0.711,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.392
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"commercial",
-"commerciale"
-],
-"score": 53
 },
 {
 "id": "hellowork-84186048",
@@ -290,7 +261,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.512
+"appris": 0.523
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -319,13 +290,42 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.57
+"appris": 0.586
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "operations",
 "opérations"
+],
+"score": 53
+},
+{
+"id": "linkedin-4494714463",
+"source": "linkedin",
+"title": "STAGIAIRE CHARGE COMMERCIAL H/F",
+"company": "Mouratoglou Academy",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494714463",
+"description": "Bienvenue à la Mouratoglou Academy & Resort, la plus prestigieuse académie de tennis d'Europe. Situé au coeur de la Côte d'Azur, notre complexe de 12 hectares regroupe une académie de tennis de renommée internationale, un hôtel 4 étoiles premium, et un country club haut de gamme dédiée au fitness et au bien-être. Intégrez un environnement unique et rejoignez une équipe jeune, dynamique et passionnée.\n  \n  \nAu travers de ses recrutements, Mouratoglou Academy cultive une politique en faveur de la diversité, de l'égalité professionnelle et de l'emploi des travailleurs handicapés.\n  \nSi vous êtes prêt à relever ce défi, rejoignez-nous et faites partie de cette aventure unique !\n  \n  \nLES MISSIONS :\n  \n  \n- Être l'interlocuteur privilégié de nos prospects et clients, de la première prise de contact jusqu'à leur arrivée\n  \n  \n- Comprendre les besoins de chaque client afin de proposer une expérience personnalisée et différenciante\n  \n  \n- Transformer les demandes entrantes en réservations, avec un haut niveau d'exigence commerciale\n  \n  \n- Développer le chiffre d'affaires en optimisant le taux de conversion et le panier moyen\n  \n  \n- Valoriser l'ensemble de nos offres (stages, hébergement, services, options) dans une logique de montée en gamme\n  \n  \n- Préparer les séjours en coordination avec les équipes internes pour garantir une expérience fluide et premium\n  \n  \n- Assurer le suivi administratif des dossiers (devis, facturation, encaissements) avec rigueur\n  \n  \n- Veiller à la satisfaction client à chaque étape du parcours, dans une logique d'excellence\n  \n  \n- Participer à l'amélioration continue de nos offres, outils et process\n  \n  \n- Contribuer à l'expérience globale sur site, en lien avec les équipes opérationnelles\n  \n  \n- Incarner et faire vivre les standards de qualité et les valeurs de la Mouratoglou Academy\n  \n  \n  \n  \nVous êtes rigoureux, dynamique, et pro-actif, et appréciez travailler en équipe et évoluer dans un environnement effervescent\n  \n  \n- Vous êtes un passionné de sport et connaissez particulièrement le milieu du tennis,\n  \n  \n- Formation Bac +3 / Bac +5 (Commerce, Management, Hôtellerie, Économie)\n  \n  \n- Forte sensibilité commerciale et orientation résultats\n  \n  \n- Bilingue français / anglais (indispensable - environnement international quotidien)\n  \n  \n- Appétence pour le tennis\n  \n  \n- Première expérience en vente, relation client, événementiel ou hôtellerie\n  \n  \n- Organisé(e), persuasif(ve), dynamique et orienté(e) solutions\n  \n  \n- Une troisième langue est un plus",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 16.0,
+"fp": "a27d0026247bec71",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.322,
+"domaine": 0.711,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.378
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"commercial",
+"commerciale"
 ],
 "score": 52
 },
@@ -348,7 +348,7 @@
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.309
+"appris": 0.31
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -356,7 +356,7 @@
 "operations",
 "opérations"
 ],
-"score": 50
+"score": 49
 },
 {
 "id": "linkedin-4497522884",
@@ -377,7 +377,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.487
+"appris": 0.502
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -387,63 +387,6 @@
 "international"
 ],
 "score": 49
-},
-{
-"id": "hellowork-84433493",
-"source": "hellowork",
-"title": "Stage Logistique H/F",
-"company": "Newrest Services & Supports",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/84433493.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "ca7d0a561a941796",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.048,
-"domaine": 0.632,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.557
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
-"score": 48
-},
-{
-"id": "indeed-79c1a1437d9f6845",
-"source": "indeed",
-"title": "Stage - Assistant(e) Opérations Marina",
-"company": "Yacht Club de Monaco",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=79c1a1437d9f6845",
-"description": "L’Assistant(e) Opérations Marina assistera l’équipe de la YCM Marina dans la gestion quotidienne des réservations, le suivi administratif des escales, l’accueil des clients et la coordination des opérations portuaires afin de garantir un niveau de service conforme aux standards du YCM.  \n  \nDurée : 6 mois  \n  \n**Missions principales :**  \n\n* Traitement des demandes d’amarrage\n* Mise à jour des plannings et suivi des disponibilités\n* Préparation des dossiers d’arrivée et de départ des yachts\n* Mise à jour des dossiers clients et des bases de données\n* Assistance au suivi de la facturation et des paiements\n* Classement et archivage des documents administratifs\n* Accueil des membres, capitaines et représentants de yachts\n* Accueil des membres, capitaines et représentants de yachts\n* Coordination avec les différents services du Club\n\n  \n**Profil Recherché :**  \n\n* Bac+2 à bac+5 en administration, gestion, commerce, tourisme, hôtellerie ou secteur maritime\n* Excellente maîtrise du français et de l’anglais\n* Italien apprécié\n* Maîtrise du Pack Office (Word, Excel, Outlook, PowerPoint)\n* Organisation, polyvalence, esprit d’équipe\n* Discrétion et confidentialité\n* Capacité à travailler dans un environnement international exigeant",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 13.3,
-"fp": "00af93ca2e598be1",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.348,
-"domaine": 0.568,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.474
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [
-"operations",
-"opérations"
-],
-"score": 48
 },
 {
 "id": "hellowork-84260001",
@@ -464,14 +407,42 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.513
+"appris": 0.525
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "logistique"
 ],
-"score": 47
+"score": 48
+},
+{
+"id": "hellowork-84433493",
+"source": "hellowork",
+"title": "Stage Logistique H/F",
+"company": "Newrest Services & Supports",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/84433493.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "ca7d0a561a941796",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.048,
+"domaine": 0.632,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.564
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique"
+],
+"score": 48
 },
 {
 "id": "indeed-55935db99473d069",
@@ -492,7 +463,36 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.381
+"appris": 0.353
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 47
+},
+{
+"id": "indeed-79c1a1437d9f6845",
+"source": "indeed",
+"title": "Stage - Assistant(e) Opérations Marina",
+"company": "Yacht Club de Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=79c1a1437d9f6845",
+"description": "L’Assistant(e) Opérations Marina assistera l’équipe de la YCM Marina dans la gestion quotidienne des réservations, le suivi administratif des escales, l’accueil des clients et la coordination des opérations portuaires afin de garantir un niveau de service conforme aux standards du YCM.  \n  \nDurée : 6 mois  \n  \n**Missions principales :**  \n\n* Traitement des demandes d’amarrage\n* Mise à jour des plannings et suivi des disponibilités\n* Préparation des dossiers d’arrivée et de départ des yachts\n* Mise à jour des dossiers clients et des bases de données\n* Assistance au suivi de la facturation et des paiements\n* Classement et archivage des documents administratifs\n* Accueil des membres, capitaines et représentants de yachts\n* Accueil des membres, capitaines et représentants de yachts\n* Coordination avec les différents services du Club\n\n  \n**Profil Recherché :**  \n\n* Bac+2 à bac+5 en administration, gestion, commerce, tourisme, hôtellerie ou secteur maritime\n* Excellente maîtrise du français et de l’anglais\n* Italien apprécié\n* Maîtrise du Pack Office (Word, Excel, Outlook, PowerPoint)\n* Organisation, polyvalence, esprit d’équipe\n* Discrétion et confidentialité\n* Capacité à travailler dans un environnement international exigeant",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 13.3,
+"fp": "00af93ca2e598be1",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.348,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.436
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -521,7 +521,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.598
+"appris": 0.601
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -553,7 +553,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.674
+"appris": 0.664
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -582,7 +582,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.684
+"appris": 0.664
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -611,7 +611,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.683
+"appris": 0.664
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -640,7 +640,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.435
+"appris": 0.438
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -669,7 +669,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.708
+"appris": 0.687
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -697,14 +697,14 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.704
+"appris": 0.684
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "commerciale"
 ],
-"score": 41
+"score": 42
 },
 {
 "id": "linkedin-4478151481",
@@ -725,7 +725,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.684
+"appris": 0.653
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -751,7 +751,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.651
+"appris": 0.638
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -814,7 +814,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.353
+"appris": 0.336
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -824,37 +824,39 @@
 "score": 37
 },
 {
-"id": "francetravail-8823312",
-"source": "francetravail",
-"title": "Stage - Ingénieur Category Buyer - (H/F) -",
-"company": "",
-"location": "06 - Cannes -",
-"url": "https://candidat.francetravail.fr/offres/recherche/detail/8823312",
-"description": "Aide \n Stage - Ingénieur Category Buyer - (H/F)\n Stage - Ingénieur Category Buyer - (H/F)\n 06 - Cannes \n Postuler à l'offre Stage - Ingénieur Category Buyer - (H/F) \n Ajouter cette offre à ma sélection Offre ajoutée à ma sélection \n Envoyer à un ami \n Voir plus d'options de partage Imprimer\n le détail de l'offre Stage - Ingénieur Category Buyer - (H/F) \n Localiser\n le lieu de travail de l'offre Stage - Ingénieur Category Buyer - (H/F) \nSignaler cette offre\n D'autres offres peuvent vous intéresser :\n (déjà vu) \nDirecteur/Responsable des achats (F/H)\nRANDSTAD\n -  06 - Grasse \n En étroite collaboration avec le/la Directeur(trice) Achats, vous l'accompagnez dans le pilotage opérationnel du service, la gestion des relations fournisseurs et la sécurisation des...\n CDI\n - Temps plein\nPublié il y a 3 jours\n CDI\nTemps plein\n (déjà vu) \nAssistant Achats en alternance (H/F)\nRONI\n -  06 - VALLAURIS \n En tant qu'assistant(e) achats en alternance, vous accompagnez la Responsable achats dans l'approvisionnement des fleurs, végétaux, contenants, fournitures et équipements nécessaires à nos...\n CDI\n - Temps plein\nPublié il y a 12 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur Junior Fruits et Légumes (H/F)\nPAC PRIMEURS\n -  06 - PEGOMAS \n Rejoignez un univers passionnant, au cœur du vivant et du commerce des fruits et légumes !\nVotre environnement\nLes fruits et légumes sont des produits vivants, dont les marchés évoluent...\n CDI\n - Temps plein\nPublié il y a 7 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD PROFESSIONAL\n -  06 - Cannes \n Au sein de la joint-venture Thales Alenia Space (TAS), acteur majeur du spatial européen, vous intégrez la Direction des Achats pour piloter stratégiquement et opérationnellement le portefeuille de...\n Intérim\n - Temps plein\nPublié il y a 13 jours\n Intérim\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD\n -  06 - Mouans-Sartoux \n Directement rattaché(e) au/à la Responsable Achats, vous êtes le garant de la disponibilité de tous nos composants (packaging, matières premières) et prestations externalisées, au meilleur rapport...\n Intérim\n - Temps plein\nPublié il y a 24 jours\nSoyez parmi les 1ers à postuler\n Intérim\nTemps plein\n (déjà vu) \nVendeur approvisionneur H/F (H/F)\nSELECTA\n -  06 - Cannes \n SELECTA vous connaissez ? Le partenaire qui accompagne vos pauses café lorsque vous sortez de chez vous. C'est nous !\nLeader européen des concepts de pauses, des solutions café, boissons et...\n CDI\n - Temps plein\nPublié il y a 5 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (H/F)\nDIFFUSION D'ARTICLES MANUFACTURES\n -  06 - Carros \n Vous êtes responsable de votre portefeuille de produits, de son sourcing jusqu'à sa commercialisation, avec pour objectif de développer une offre compétitive, cohérente et...\n CDI\n - Temps plein\nPublié il y a 18 jours\n CDI\nTemps plein\n (déjà vu) \nGestionnaire Achats H/F\nGroupe Trouillet\n -  83 - Puget-sur-Argens \n POSTE : Gestionnaire Achats H/F\nDESCRIPTION : \nDans le cadre de la centralisation de notre fonction achats au siège, nous créons deux postes de Gestionnaire Achats F/H. Rattaché(e) au Responsable...\n CDI\n - Non renseigné\nPublié il y a 5 jours\n CDI\nNon renseigné\n (déjà vu) \nEmployé ELS (H/F)\nGroupement Mousquetaires\n -  06 - Saint-Laurent-du-Var \n Description du poste\nAprès une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre...\n CDI\n - Non renseigné\nPublié il y a 17 jours\n CDI\nNon renseigné\n (déjà vu) \nEMPLOYE COMMERCIAL (H/F)\nIntermarché\n -  83 - Fréjus \n Après une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre périmètre. À l'écoute...\n CDI\n - Non renseigné\nPublié il y a 10 jours\n CDI\nNon renseigné\nAfficher plus d'offres\n Découvrez d'autres services web\n Réussir son CV et sa lettre de\nmotivation\n Suscitez l’intérêt du recruteur et donnez-lui envie de vous rencontrer.\n B.A.BA Entretien\n Apprenez à préparer votre prochain entretien.\n Informations sur le marché du travail\n Accédez aux informations et statistiques sur ce métier.\n Simulateur en cas de reprise d'emploi salarié\n Estimez vos droits aux allocations et aides.\n Voir plus de services (Emploi store) \n × Service indisponible\n Fermer",
-"date_posted": "",
+"id": "linkedin-4488850156",
+"source": "linkedin",
+"title": "Stage - Assistant Chargé d'Affaires F/H",
+"company": "La Banque Postale",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4488850156",
+"description": "Type de contrat : Stage\n\nIl y a 3 semaines\n\nDomaine métier Développement Commercial Relations Client\n\nVille Sophia Antipolis\n\n**Introduction**\n----------------\n\nRéférence de l'offre : 4773\n\n  \n\nOn vous propose de rejoindre La Banque Postale où vos actions contribueront à vous épanouir et à rendre notre croissance à la fois saine et durable.\n  \nUne banque qui croit vraiment que la finance a un sens, qu’elle joue un vrai rôle sociétal.\n  \nD’ailleurs, on accompagne plus d’un million de clients financièrement fragiles et on est la 1ère banque mondiale en matière de RSE grâce nos actions en faveur d’une finance durable.\n  \nNotre jeunesse nous rend aussi conquérants. A raison ! Notre Groupe Banque/Assurance accompagne plus de 20 millions de clients, ce qui fait de nous le 3ème groupe du secteur en France.\n\n  \n\n**Environnement de travail :** La banque des entreprises et du développement local (BEDL) est le pôle métier de La Banque Postale dédiée aux clients personnes morales : grandes entreprises, PME/ETI, secteur public et économie sociale, et institutions financières.\n  \nNous sommes le 1er financeur bancaire des collectivités et des hôpitaux publics, le partenaire bancaire de la moitié des grandes entreprises du CAC 40 et du SBF 120, mais aussi de 11 000 PME/ETI partout en France.\n  \nLa BEDL conjugue des expertises avancées (transaction banking, financements structurés, financements d'actifs et de projets, immobilier, finance de marché, affacturage et leasing) avec la proximité territoriale de ses 27 centres d'affaires en régions, pour apporter des solutions au plus près des besoins de ses clients.\n\nEn rejoignant La Banque Postale dans le cadre d’une alternance ou d’un stage, vous rejoignez une entreprise labélisée Happy Trainees, qui accorde une grande importance au bien-être des étudiants. C'est également la possibilité de faire partie du BurOH!, notre communauté dédiée à l’entraide, aux échanges et à la création de liens entre étudiants.\n\n  \n\nMaintenant qu’on se connait, on vous en dit plus sur le stage ?\n\n**Description de l'offre**\n--------------------------\n\n  \n\n* Instruction des dossiers de financement et perfectionner ses compétences en analyse financière\n* Assurer le renouvellement administratif des dossiers et la récupération des documents juridiques et financiers\n* Assurer le respect de la réglementation bancaire et notamment des procédures KYC (Know Your Customer)\n* En appui avec les Chargé(e)s d’Affaires, exploiter et développer le potentiel de tous les clients du Centre d’Affaires dans un objectif d’accroissement de PNB et de rentabilité\n* Participer au développement de la part de marché de LBP sur le territoire, au travers notamment de la prospection et de la promotion des expertises métiers (cash management, salle des marchés, corporate finance, crédit bail, affacturage, etc…)\n* Préparer les rendez-vous clients et prospects, accompagner les Chargé(e)s d’Affaires en rdv\n* Contribuer à l’élaboration des propositions commerciales et participer aux négociations commerciales\n\n**Informations complémentaires**\n--------------------------------\n\n**Votre formation ?**\n  \nVous préparez un diplôme de niveau BAC+5.\n  \nVous disposez des compétences clés suivantes :\n\nVous êtes :\n\n* Curieux / analytique\nEnvie : d’apprendre/* /obtenir des résultats\n* Esprit d’équipe\n* Agile / capacité d’adaptation\n* Autonomie/prise d’initiatives/organisé\n\nVous maîtrisez :\n\n* Capacité rédactionnelle\n* Pack office (excel notamment)\n* Maîtrise du français\n  \n\n**Quelques précisions importantes :**  \nLa durée estimée de ce stage est de : 6 mois\n  \nLa gratification est mensuelle et dépend de l'âge ainsi que du diplôme préparé.\n\n  \n\n**Envie de postuler ? Déposez votre candidature dans votre espace.**  \nPour voir si on est fait pour s’entendre, on vous proposera un entretien opérationnel et un entretien RH pour exprimer vos motivations. Et si on décide de travailler ensemble, vous suivrez un processus d’intégration digitalisé et personnalisé.\n\n  \n\n*Banque citoyenne, La Banque Postale s’engage en faveur de la diversité et de l’égalité des chances pour donner accès à tous ses métiers sans discrimination de genre, d’origine sociale ou culturelle, d’orientation sexuelle ou de handicap.*",
+"date_posted": "2026-11-30",
 "contract": "",
-"distance_km": 26.1,
-"fp": "910f9d9acfefa3c0",
-"first_seen": "2026-11-30T21:36:42+00:00",
+"distance_km": 21.8,
+"fp": "1d106d75c51f757e",
+"first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.361,
-"domaine": 0.711,
+"cv": 0.727,
+"domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
-"duree": 0.6,
-"appris": 0.448
+"duree": 1.0,
+"appris": 0.524
 },
-"duree_txt": "",
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [
-"achats",
-"acheteur",
-"sourcing",
-"approvisionnement",
-"approvisionneur",
+"développement commercial",
 "commercial"
 ],
-"score": 37
+"score": 37,
+"autres_sources": [
+{
+"source": "indeed",
+"url": "https://fr.indeed.com/viewjob?jk=e5e17b789d30a85e"
+}
+]
 },
 {
 "id": "linkedin-4486071605",
@@ -885,32 +887,6 @@
 "score": 37
 },
 {
-"id": "indeed-6a88b51c581aaa20",
-"source": "indeed",
-"title": "Stage 6 mois Assistant(e) en communication développement durable / 6 months Sustainability Communications Internship",
-"company": "World Athletics",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=6a88b51c581aaa20",
-"description": "**Join us at World Athletics!**\n\n**We are the world’s oldest, and most universal, sport.‍ ️‍ ️**\n\n**World Athletics** is the global governing body for the sport of athletics, encompassing track, field, road, trail and cross‑country events. We work with 6 continental areas and 214 national member federations, guiding and growing the sport globally.\n\nWe organise leading international competitions, including the World Athletics Championships, the World Athletics Series (WAS) events, and the one‑day meeting circuits such as the Wanda Diamond League, Continental Tour, World Indoor Tour and Road Race Label events.\n\n**Headquartered in Monaco**, World Athletics employs 120 staff members from 32 nationalities. Under the presidency of Lord Sebastian Coe, the organisation has undergone significant modernisation and reform, strengthening the sport at all levels.\n\nOur vision is clear: “***To use the power and accessibility of athletics and our athletes to create a healthier and fitter world***.” We strive to grow athletics from playgrounds and parks all the way to the Olympic podium.\n\nOur values: **Respect, Integrity, Leadership, Commitment, Innovation and Excellence.**\n\nAre you passionate about athletics and interested in sports communication, sustainability, and administration?\n\nWould you like to gain first-hand experience within an international sports governing body and contribute to the communication of sustainability initiatives across athletics?\n\nJoin the Special Projects & Sustainability team at World Athletics for a unique internship opportunity!\n\nLearning in a truly international environment, you will assist with implementation of the Sustainability team’s 2027 communications plan and campaigns, with a focus on upgrading and maintaining the Athletics for a Better World Standard’s English language best practice section on the World Athletics website and promotion of the World Athletics Athlete Refugee Team.\n\nImplemented in 2024, the Athletics for a Better World Standard is globally recognised as a best-in-class example in international sport, therefore the intern will ensure that their duties are carried out in a way that reflect World Athletics’ core values: integrity, inclusivity, innovation, and the advancement of athletics globally.\n\nIf you are eager to contribute to the growth of athletics worldwide and gain valuable experience in the field of sustainability and sport, we would love to hear from you.\n\n* Structured 6-month internship program with clear learning objectives\n* Hands-on experience within an international department\n* Mentoring and guidance from experienced professionals\n* Paid internship.\n\n**6 months full time (start 1st March 2027).** Student must be registered in a school/university with an internship agreement in France or Monaco, being less than 26 years old (no alternance possible).\n\n*World Athletics is an equal opportunity employer and positively encourages applications from suitably qualified and eligible candidates regardless of sex, ethnicity, disability, age, sexual orientation, gender identity, religion and belief.*\n\n* Regular communication with event organisers to collect, collate, organise and summarise best practice examples from events.\n* Writing articles for publication on the World Athletics website.\n* Helping produce promotional content and assets as needed for events and campaigns.\n* Assistance with campaign impact analysis.\n* Assistance with promotions and campaigns around the World Athletics Athlete Refugee Team (ART).\n* Maintaining an athletics sustainability register of external communications and coverage.\n* Regularly attend meetings, prepare meeting notes, minutes and reports.\n* Draft, edit, and revise internal and external documents, presentations, and other material.\n* Work with other World Athletics departments to continue to build a broader organisational communications approach to sustainability.\n\n* Master II (bac+5) in Communication, Social Sciences or equivalent with an academic focus or interest in environmental and/or social sustainability and/or communications.\n* Strong interest in environmental, social and economic sustainability\n* Strong interest in communication and campaigns\n* Interests in sport administration, administrative data and data analysis.\n* Fluency in English is essential (C1 to C2 level); any other language is an asset.\n* Strong English spoken and written communication skills.\n* Proficiency in Microsoft Office 365 tools including Excel, Teams, PowerPoint, Copilot and SharePoint; some graphic design, web design and social media skills an asset.\n* Basic understanding of and an interest in sport broadly, and athletics in particular, is an asset.\n* Effective time management and strong organizational skills, first experience in project management appreciated.\n* Ability to adapt priorities and outputs to changing circumstances in a fast-paced environment.\n* Strong organisational and analytical skills, ability to anticipate.\n* Structured, proactive approach with a continuous improvement mindset.\n* Curious mind, openness to diversity and multicultural environments, adaptability.\n* Impeccable ethics and personal integrity, respectfulness, and absolute discretion.\n* Excellent interpersonal and communication skills; team spirit, motivation, and engagement.\n* Ability to foster collaboration, capacity for pedagogy and maintain strong professional relationships internally and externally.\n* Ability to manage multiple priorities and deadlines while maintaining high-quality output in a in fast-paced, challenging environments.\n* High attention to details",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 13.3,
-"fp": "e35657a4b7f5c778",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.795,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.587
-},
-"duree_txt": "6 mois",
-"debut_txt": "mars",
-"mots": [],
-"score": 37
-},
-{
 "id": "hellowork-86201833",
 "source": "hellowork",
 "title": "Stage - Ingénieur Full Stack H/F",
@@ -929,7 +905,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.7
+"appris": 0.687
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -941,6 +917,39 @@
 "url": "https://www.linkedin.com/jobs/view/4497589573"
 }
 ]
+},
+{
+"id": "francetravail-8823312",
+"source": "francetravail",
+"title": "Stage - Ingénieur Category Buyer - (H/F) -",
+"company": "",
+"location": "06 - Cannes -",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/8823312",
+"description": "Aide \n Stage - Ingénieur Category Buyer - (H/F)\n Stage - Ingénieur Category Buyer - (H/F)\n 06 - Cannes \n Postuler à l'offre Stage - Ingénieur Category Buyer - (H/F) \n Ajouter cette offre à ma sélection Offre ajoutée à ma sélection \n Envoyer à un ami \n Voir plus d'options de partage Imprimer\n le détail de l'offre Stage - Ingénieur Category Buyer - (H/F) \n Localiser\n le lieu de travail de l'offre Stage - Ingénieur Category Buyer - (H/F) \nSignaler cette offre\n D'autres offres peuvent vous intéresser :\n (déjà vu) \nDirecteur/Responsable des achats (F/H)\nRANDSTAD\n -  06 - Grasse \n En étroite collaboration avec le/la Directeur(trice) Achats, vous l'accompagnez dans le pilotage opérationnel du service, la gestion des relations fournisseurs et la sécurisation des...\n CDI\n - Temps plein\nPublié il y a 3 jours\n CDI\nTemps plein\n (déjà vu) \nAssistant Achats en alternance (H/F)\nRONI\n -  06 - VALLAURIS \n En tant qu'assistant(e) achats en alternance, vous accompagnez la Responsable achats dans l'approvisionnement des fleurs, végétaux, contenants, fournitures et équipements nécessaires à nos...\n CDI\n - Temps plein\nPublié il y a 12 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur Junior Fruits et Légumes (H/F)\nPAC PRIMEURS\n -  06 - PEGOMAS \n Rejoignez un univers passionnant, au cœur du vivant et du commerce des fruits et légumes !\nVotre environnement\nLes fruits et légumes sont des produits vivants, dont les marchés évoluent...\n CDI\n - Temps plein\nPublié il y a 7 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD PROFESSIONAL\n -  06 - Cannes \n Au sein de la joint-venture Thales Alenia Space (TAS), acteur majeur du spatial européen, vous intégrez la Direction des Achats pour piloter stratégiquement et opérationnellement le portefeuille de...\n Intérim\n - Temps plein\nPublié il y a 13 jours\n Intérim\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD\n -  06 - Mouans-Sartoux \n Directement rattaché(e) au/à la Responsable Achats, vous êtes le garant de la disponibilité de tous nos composants (packaging, matières premières) et prestations externalisées, au meilleur rapport...\n Intérim\n - Temps plein\nPublié il y a 24 jours\nSoyez parmi les 1ers à postuler\n Intérim\nTemps plein\n (déjà vu) \nVendeur approvisionneur H/F (H/F)\nSELECTA\n -  06 - Cannes \n SELECTA vous connaissez ? Le partenaire qui accompagne vos pauses café lorsque vous sortez de chez vous. C'est nous !\nLeader européen des concepts de pauses, des solutions café, boissons et...\n CDI\n - Temps plein\nPublié il y a 5 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (H/F)\nDIFFUSION D'ARTICLES MANUFACTURES\n -  06 - Carros \n Vous êtes responsable de votre portefeuille de produits, de son sourcing jusqu'à sa commercialisation, avec pour objectif de développer une offre compétitive, cohérente et...\n CDI\n - Temps plein\nPublié il y a 18 jours\n CDI\nTemps plein\n (déjà vu) \nGestionnaire Achats H/F\nGroupe Trouillet\n -  83 - Puget-sur-Argens \n POSTE : Gestionnaire Achats H/F\nDESCRIPTION : \nDans le cadre de la centralisation de notre fonction achats au siège, nous créons deux postes de Gestionnaire Achats F/H. Rattaché(e) au Responsable...\n CDI\n - Non renseigné\nPublié il y a 5 jours\n CDI\nNon renseigné\n (déjà vu) \nEmployé ELS (H/F)\nGroupement Mousquetaires\n -  06 - Saint-Laurent-du-Var \n Description du poste\nAprès une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre...\n CDI\n - Non renseigné\nPublié il y a 17 jours\n CDI\nNon renseigné\n (déjà vu) \nEMPLOYE COMMERCIAL (H/F)\nIntermarché\n -  83 - Fréjus \n Après une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre périmètre. À l'écoute...\n CDI\n - Non renseigné\nPublié il y a 10 jours\n CDI\nNon renseigné\nAfficher plus d'offres\n Découvrez d'autres services web\n Réussir son CV et sa lettre de\nmotivation\n Suscitez l’intérêt du recruteur et donnez-lui envie de vous rencontrer.\n B.A.BA Entretien\n Apprenez à préparer votre prochain entretien.\n Informations sur le marché du travail\n Accédez aux informations et statistiques sur ce métier.\n Simulateur en cas de reprise d'emploi salarié\n Estimez vos droits aux allocations et aides.\n Voir plus de services (Emploi store) \n × Service indisponible\n Fermer",
+"date_posted": "",
+"contract": "",
+"distance_km": 26.1,
+"fp": "910f9d9acfefa3c0",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.361,
+"domaine": 0.711,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.405
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"achats",
+"acheteur",
+"sourcing",
+"approvisionnement",
+"approvisionneur",
+"commercial"
+],
+"score": 36
 },
 {
 "id": "linkedin-4486055933",
@@ -961,7 +970,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.529
+"appris": 0.491
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -989,7 +998,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.499
+"appris": 0.491
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -999,6 +1008,32 @@
 ],
 "score": 36,
 "autres_sources": []
+},
+{
+"id": "indeed-6a88b51c581aaa20",
+"source": "indeed",
+"title": "Stage 6 mois Assistant(e) en communication développement durable / 6 months Sustainability Communications Internship",
+"company": "World Athletics",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=6a88b51c581aaa20",
+"description": "**Join us at World Athletics!**\n\n**We are the world’s oldest, and most universal, sport.‍ ️‍ ️**\n\n**World Athletics** is the global governing body for the sport of athletics, encompassing track, field, road, trail and cross‑country events. We work with 6 continental areas and 214 national member federations, guiding and growing the sport globally.\n\nWe organise leading international competitions, including the World Athletics Championships, the World Athletics Series (WAS) events, and the one‑day meeting circuits such as the Wanda Diamond League, Continental Tour, World Indoor Tour and Road Race Label events.\n\n**Headquartered in Monaco**, World Athletics employs 120 staff members from 32 nationalities. Under the presidency of Lord Sebastian Coe, the organisation has undergone significant modernisation and reform, strengthening the sport at all levels.\n\nOur vision is clear: “***To use the power and accessibility of athletics and our athletes to create a healthier and fitter world***.” We strive to grow athletics from playgrounds and parks all the way to the Olympic podium.\n\nOur values: **Respect, Integrity, Leadership, Commitment, Innovation and Excellence.**\n\nAre you passionate about athletics and interested in sports communication, sustainability, and administration?\n\nWould you like to gain first-hand experience within an international sports governing body and contribute to the communication of sustainability initiatives across athletics?\n\nJoin the Special Projects & Sustainability team at World Athletics for a unique internship opportunity!\n\nLearning in a truly international environment, you will assist with implementation of the Sustainability team’s 2027 communications plan and campaigns, with a focus on upgrading and maintaining the Athletics for a Better World Standard’s English language best practice section on the World Athletics website and promotion of the World Athletics Athlete Refugee Team.\n\nImplemented in 2024, the Athletics for a Better World Standard is globally recognised as a best-in-class example in international sport, therefore the intern will ensure that their duties are carried out in a way that reflect World Athletics’ core values: integrity, inclusivity, innovation, and the advancement of athletics globally.\n\nIf you are eager to contribute to the growth of athletics worldwide and gain valuable experience in the field of sustainability and sport, we would love to hear from you.\n\n* Structured 6-month internship program with clear learning objectives\n* Hands-on experience within an international department\n* Mentoring and guidance from experienced professionals\n* Paid internship.\n\n**6 months full time (start 1st March 2027).** Student must be registered in a school/university with an internship agreement in France or Monaco, being less than 26 years old (no alternance possible).\n\n*World Athletics is an equal opportunity employer and positively encourages applications from suitably qualified and eligible candidates regardless of sex, ethnicity, disability, age, sexual orientation, gender identity, religion and belief.*\n\n* Regular communication with event organisers to collect, collate, organise and summarise best practice examples from events.\n* Writing articles for publication on the World Athletics website.\n* Helping produce promotional content and assets as needed for events and campaigns.\n* Assistance with campaign impact analysis.\n* Assistance with promotions and campaigns around the World Athletics Athlete Refugee Team (ART).\n* Maintaining an athletics sustainability register of external communications and coverage.\n* Regularly attend meetings, prepare meeting notes, minutes and reports.\n* Draft, edit, and revise internal and external documents, presentations, and other material.\n* Work with other World Athletics departments to continue to build a broader organisational communications approach to sustainability.\n\n* Master II (bac+5) in Communication, Social Sciences or equivalent with an academic focus or interest in environmental and/or social sustainability and/or communications.\n* Strong interest in environmental, social and economic sustainability\n* Strong interest in communication and campaigns\n* Interests in sport administration, administrative data and data analysis.\n* Fluency in English is essential (C1 to C2 level); any other language is an asset.\n* Strong English spoken and written communication skills.\n* Proficiency in Microsoft Office 365 tools including Excel, Teams, PowerPoint, Copilot and SharePoint; some graphic design, web design and social media skills an asset.\n* Basic understanding of and an interest in sport broadly, and athletics in particular, is an asset.\n* Effective time management and strong organizational skills, first experience in project management appreciated.\n* Ability to adapt priorities and outputs to changing circumstances in a fast-paced environment.\n* Strong organisational and analytical skills, ability to anticipate.\n* Structured, proactive approach with a continuous improvement mindset.\n* Curious mind, openness to diversity and multicultural environments, adaptability.\n* Impeccable ethics and personal integrity, respectfulness, and absolute discretion.\n* Excellent interpersonal and communication skills; team spirit, motivation, and engagement.\n* Ability to foster collaboration, capacity for pedagogy and maintain strong professional relationships internally and externally.\n* Ability to manage multiple priorities and deadlines while maintaining high-quality output in a in fast-paced, challenging environments.\n* High attention to details",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 13.3,
+"fp": "e35657a4b7f5c778",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.795,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.536
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [],
+"score": 36
 },
 {
 "id": "linkedin-4492693219",
@@ -1019,7 +1054,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.702
+"appris": 0.688
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1045,7 +1080,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.597
+"appris": 0.573
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1071,40 +1106,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.583
+"appris": 0.534
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
 "mots": [
 "logistique"
-],
-"score": 35
-},
-{
-"id": "linkedin-4498222293",
-"source": "linkedin",
-"title": "CHEF DE SECTEUR JUNIOR F/H",
-"company": "Brioche PASQUIER",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498222293",
-"description": "**Vous aimez la convivialité, la simplicité, l'innovation et, en plus de tout cela, vous êtes gourmand(e) ?**\nAlors n'attendez plus et rejoignez\n**Brioche Pasquier**\n!\n  \n  \nLeader sur le marché de la viennoiserie préemballée, Brioche Pasquier est une entreprise familiale reconnue pour son dynamisme, son esprit d'innovation et la proximité avec ses collaborateurs. En intégrant nos équipes, vous participerez à des projets concrets et développerez vos compétences au sein d'un environnement stimulant.\n  \n  \nDans le cadre de notre activité Brioche, nous recherchons un(e)\n**Chef de Secteur Junior en stage**\npour accompagner nos équipes sur le secteur\n**Mandelieu - Nice**\n**Stage à pourvoir à partir d'avril 2027**\n**Durée : 4 mois minimum**\nVous préparez une formation supérieure à dominante commerciale et recherchez un stage de fin d'études de 4 mois minimum (avril à juillet).\n  \n  \nUne première expérience en grande distribution ou dans le commerce est un plus, mais les profils débutants sont également les bienvenus.\n  \n  \n**Vous Êtes Reconnu(e) Pour**\n\n* Votre excellent relationnel\n* Votre sens du commerce et de la négociation\n* Votre esprit d'équipe\n* Votre autonomie et votre sens des responsabilités\n* Votre énergie et votre enthousiasme\n\nEt si les réveils matinaux ne vous font pas peur (surtout avec une brioche au petit-déjeuner !), alors cette opportunité est faite pour vous.\n  \n  \n**Ce que nous vous proposons**\n\n* Forfait repas : 18,43 € par jour\n* Véhicule de service\n* Téléphone professionnel\n* Accompagnement terrain par des managers expérimentés\n* Une expérience responsabilisante et formatrice au sein d'un groupe leader sur son marché\n\n**Notre Politique De Recrutement Met En Avant**\n\n* Des parcours d’intégration et de formations adaptés,\n* Des possibilités d’évolutions.\n* Notre système de management s’appuie sur l’autonomie et la responsabilité, dans un esprit de confiance et d’équipe.\n\n**Pourquoi rejoindre Brioche Pasquier ?**\n**Rejoindre Brioche Pasquier, C'est Intégrer**\n\n* Un groupe familial de près de 3 500 collaborateurs\n* 18 sites de production\n* 5 filiales européennes\n* Une entreprise en constante recherche d'amélioration et d'innovation\n* De réelles opportunités d'évolution professionnelle\n\nLa proximité, la confiance, la valorisation des compétences et l'esprit d'équipe sont au cœur de notre réussite.\n  \n  \n***Envie de relever le défi ? Rejoignez l'aventure Brioche Pasquier et contribuez au développement de nos marques sur le terrain !***",
-"date_posted": "2026-12-03",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "189a4c22eac0d52a",
-"first_seen": "2026-12-03T19:12:17+00:00",
-"parts": {
-"cv": 0.682,
-"domaine": 0.213,
-"titre": 0.0,
-"debut": 0.6,
-"duree": 1.0,
-"appris": 0.513
-},
-"duree_txt": "4 mois",
-"debut_txt": "avril",
-"mots": [
-"commerciale"
 ],
 "score": 35
 },
@@ -1127,144 +1134,12 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.589
+"appris": 0.546
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
 "score": 35
-},
-{
-"id": "indeed-c12707e84870f459",
-"source": "indeed",
-"title": "Stage Assistant Chef de produits - pharmaceutique (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=c12707e84870f459",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nChez Virbac, nous sommes convaincus que la santé animale, la santé humaine et l'environnement sont intimement liés. C'est l'essence même de l'approche « One Health ».\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'Élevage.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur les différentes gammes One Health et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Participer à la veille de l'actualité pharmaceutique et concurrentielle et faire de l'analyse marché.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "171645933be7a052",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.631,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.599
-},
-"duree_txt": "6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 35
-},
-{
-"id": "indeed-a31c090d5e9efe08",
-"source": "indeed",
-"title": "Stage Assistant(e) Chef de produits - Petcare / Anti-parasitaires (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=a31c090d5e9efe08",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux de Compagnie, Petcare et Anti-parasitaires. Votre mission portera sur différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) en exploitant notamment les outils d'intelligence artificielle du groupe ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation scientifique et/ou agroalimentaire (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint, la suite Google et des outils d'IA générative (Gemini), est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de fin février 2027**\n------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "112bd72d00e4c125",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.618,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.594
-},
-"duree_txt": "6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 35
-},
-{
-"id": "linkedin-4480120470",
-"source": "linkedin",
-"title": "Stage – Ingénieur Migration simulateur AOCS/SCAO sur plateforme GIT– (H/F)",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4480120470",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la\n**Direction Telecom**\n, vous intégrerez le\n**service AOCS**\n(Attitude And Orbit Control System) / Analyse de mission. Vous rejoindrez une équipe d’une trentaine de personnes (ingénieurs, alternants, thésards).\n  \n  \nDans le cadre du maintien en conditions opérationnelles des satellites Spacebus 4000 de Thales Alenia Space, les simulateurs AOCS/SCAO des différents clients de cette plateforme doivent être maintenus durant toute la durée de vie de ces satellites pouvant dépasser les 20 ans.\n  \n  \nCes simulateurs sont gérés en configuration. L’objectif de ce stage est de procéder à la mise en place d’un migration des simulateurs dans le système de gestion de configuration GIT afin de faciliter la maintenance de ces simulateurs.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\nLa mission du stagiaire s’inscrit dans une démarche rigoureuse en procédant par étape :\n  \n  \n\n* Identifier l’architecture du simulateur sous CLEARCASE actuellement\n* Récupérer les dernières versions gérées dans cette configuration\n* Proposer une mise en place d’architecture du même simulateur sous le système GIT\n* Proposer une méthodologie de récupération « automatique »\n* Exécuter une première migration avec une campagne de non-régression pour valider le maintien en condition du simulateur\n\nTout au long du processus, élaborer une fiche WIKI permettant une prise en main rapide et efficace de ces simulateurs par de nouveaux utilisateurs\n  \n  \n**Votre profil**\n**Stage – Ingénieur Migration simulateur AOCS/SCAO sur plateforme GIT– (H/F)**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde de\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+3/4**\nà dominante\n**Informatique, Gestion de configuration ou Informatique appliquée,**\nvous recherchez un\n**stage**\nd’une durée de\n**3 à 4 mois**\n?\n  \n  \n\n* Vous maîtrisez Python et/ou Matlab?\n* Vous êtes familier des environnements GIT et des Systèmes de gestion de configuration ?\n* Idéalement, vous avez des connaissances CLEARCASE ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n* Vous êtes force de proposition et aimez la prise d’initiative ?\n\n**Rigueur, bonne capacité d’analyse**\n,\n**autonomie**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**Spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "d82b7110f7ecff01",
-"first_seen": "2026-12-05T06:13:26+00:00",
-"parts": {
-"cv": 0.77,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.653
-},
-"duree_txt": "3 à 4 mois",
-"debut_txt": "",
-"mots": [],
-"score": 35
-},
-{
-"id": "linkedin-4389550185",
-"source": "linkedin",
-"title": "Stage Renfort Noël – Conseiller.e de Vente Parfum Beauté H/F - Cannes",
-"company": "CHANEL",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4389550185",
-"description": "",
-"date_posted": "2026-12-05",
-"contract": "",
-"distance_km": 26.1,
-"fp": "b483543eda94364b",
-"first_seen": "2026-12-05T17:58:08+00:00",
-"parts": {
-"cv": 0.39,
-"domaine": 0.33,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.302
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"vente"
-],
-"score": 34
-},
-{
-"id": "linkedin-4480526788",
-"source": "linkedin",
-"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4480526788",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "35637fff1eaba6ae",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.748,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.638
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 34
 },
 {
 "id": "linkedin-4494427640",
@@ -1285,38 +1160,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.671
+"appris": 0.664
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 34
-},
-{
-"id": "linkedin-4474765396",
-"source": "linkedin",
-"title": "STAGE PFE - Ingénieur étude de prix H/F",
-"company": "NGE - BTP",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4474765396",
-"description": "Participer à la construction et à la rénovation d'infrastructures au service des territoires. Rejoindre un Groupe en plein développement en France et à l'international (5 milliards d'euros de chiffre d'affaires). Intégrer une entreprise composée de près de 27 000 femmes et hommes réunis autour de 3 valeurs fortes : l'unité, la transparence et l'ambition. Accepter de vivre une expérience riche en rejoignant des équipes de passionnés.\n  \n  \nDans le cadre du développement de notre activité, nous recherchons un(e)\n**stagiaire Ingénieur étude de prix**\n(H/F) pour notre filiale\n**Guintoli**\n, spécialisée dans le\n**VRD/Terrassement**\n, basée à\n**Nice (06).**\nRattaché au Responsable du bureau d’études de prix, vous participerez aux études de prix dans son ensemble et plus particulièrement sur\n**l'intégration**\n**de l'IA dans les études de projet.**\n**Vos Missions Principales**\n\n* Répondre aux appels d’offres publics et privés,\n* Etablir le prix des consultations directes (sous-traitants, cotraitants, etc.) et du -matériel,\n* Rédiger les mémoires techniques,\n* Contribuer au bon fonctionnement de l’agence\n\nElève Ingénieur en dernière année d’école type ESTP, ESITC, INSA, ENSAM, ou bien option TP / Matériaux et vous avez un intérêt fort pour les sujets liés à l'étude de prix.\n  \n  \nDoté(e) d'un excellent relationnel, vous êtes organisé(e), disponible et possédez de réelles aptitudes et une forte appétence à collaborer en équipe et vous êtes force de proposition et savez vous montrer innovant, rejoignez nous.",
-"date_posted": "2026-12-05",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "798f63638484b8fd",
-"first_seen": "2026-12-05T17:58:08+00:00",
-"parts": {
-"cv": 0.885,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.718
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 34
+"score": 35
 },
 {
 "id": "indeed-651d6b14e2d028a2",
@@ -1337,12 +1186,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.778
+"appris": 0.767
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 34,
+"score": 35,
 "autres_sources": [
 {
 "source": "linkedin",
@@ -1369,7 +1218,165 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.744
+"appris": 0.74
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 35
+},
+{
+"id": "linkedin-4498222293",
+"source": "linkedin",
+"title": "CHEF DE SECTEUR JUNIOR F/H",
+"company": "Brioche PASQUIER",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498222293",
+"description": "**Vous aimez la convivialité, la simplicité, l'innovation et, en plus de tout cela, vous êtes gourmand(e) ?**\nAlors n'attendez plus et rejoignez\n**Brioche Pasquier**\n!\n  \n  \nLeader sur le marché de la viennoiserie préemballée, Brioche Pasquier est une entreprise familiale reconnue pour son dynamisme, son esprit d'innovation et la proximité avec ses collaborateurs. En intégrant nos équipes, vous participerez à des projets concrets et développerez vos compétences au sein d'un environnement stimulant.\n  \n  \nDans le cadre de notre activité Brioche, nous recherchons un(e)\n**Chef de Secteur Junior en stage**\npour accompagner nos équipes sur le secteur\n**Mandelieu - Nice**\n**Stage à pourvoir à partir d'avril 2027**\n**Durée : 4 mois minimum**\nVous préparez une formation supérieure à dominante commerciale et recherchez un stage de fin d'études de 4 mois minimum (avril à juillet).\n  \n  \nUne première expérience en grande distribution ou dans le commerce est un plus, mais les profils débutants sont également les bienvenus.\n  \n  \n**Vous Êtes Reconnu(e) Pour**\n\n* Votre excellent relationnel\n* Votre sens du commerce et de la négociation\n* Votre esprit d'équipe\n* Votre autonomie et votre sens des responsabilités\n* Votre énergie et votre enthousiasme\n\nEt si les réveils matinaux ne vous font pas peur (surtout avec une brioche au petit-déjeuner !), alors cette opportunité est faite pour vous.\n  \n  \n**Ce que nous vous proposons**\n\n* Forfait repas : 18,43 € par jour\n* Véhicule de service\n* Téléphone professionnel\n* Accompagnement terrain par des managers expérimentés\n* Une expérience responsabilisante et formatrice au sein d'un groupe leader sur son marché\n\n**Notre Politique De Recrutement Met En Avant**\n\n* Des parcours d’intégration et de formations adaptés,\n* Des possibilités d’évolutions.\n* Notre système de management s’appuie sur l’autonomie et la responsabilité, dans un esprit de confiance et d’équipe.\n\n**Pourquoi rejoindre Brioche Pasquier ?**\n**Rejoindre Brioche Pasquier, C'est Intégrer**\n\n* Un groupe familial de près de 3 500 collaborateurs\n* 18 sites de production\n* 5 filiales européennes\n* Une entreprise en constante recherche d'amélioration et d'innovation\n* De réelles opportunités d'évolution professionnelle\n\nLa proximité, la confiance, la valorisation des compétences et l'esprit d'équipe sont au cœur de notre réussite.\n  \n  \n***Envie de relever le défi ? Rejoignez l'aventure Brioche Pasquier et contribuez au développement de nos marques sur le terrain !***",
+"date_posted": "2026-12-03",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "189a4c22eac0d52a",
+"first_seen": "2026-12-03T19:12:17+00:00",
+"parts": {
+"cv": 0.682,
+"domaine": 0.213,
+"titre": 0.0,
+"debut": 0.6,
+"duree": 1.0,
+"appris": 0.478
+},
+"duree_txt": "4 mois",
+"debut_txt": "avril",
+"mots": [
+"commerciale"
+],
+"score": 34
+},
+{
+"id": "indeed-c12707e84870f459",
+"source": "indeed",
+"title": "Stage Assistant Chef de produits - pharmaceutique (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=c12707e84870f459",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nChez Virbac, nous sommes convaincus que la santé animale, la santé humaine et l'environnement sont intimement liés. C'est l'essence même de l'approche « One Health ».\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'Élevage.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur les différentes gammes One Health et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Participer à la veille de l'actualité pharmaceutique et concurrentielle et faire de l'analyse marché.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "171645933be7a052",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.631,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.557
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 34
+},
+{
+"id": "indeed-a31c090d5e9efe08",
+"source": "indeed",
+"title": "Stage Assistant(e) Chef de produits - Petcare / Anti-parasitaires (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=a31c090d5e9efe08",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux de Compagnie, Petcare et Anti-parasitaires. Votre mission portera sur différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) en exploitant notamment les outils d'intelligence artificielle du groupe ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation scientifique et/ou agroalimentaire (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint, la suite Google et des outils d'IA générative (Gemini), est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de fin février 2027**\n------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "112bd72d00e4c125",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.618,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.594
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 34
+},
+{
+"id": "linkedin-4480526788",
+"source": "linkedin",
+"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4480526788",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "35637fff1eaba6ae",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.748,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.61
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 34
+},
+{
+"id": "linkedin-4480120470",
+"source": "linkedin",
+"title": "Stage – Ingénieur Migration simulateur AOCS/SCAO sur plateforme GIT– (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4480120470",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la\n**Direction Telecom**\n, vous intégrerez le\n**service AOCS**\n(Attitude And Orbit Control System) / Analyse de mission. Vous rejoindrez une équipe d’une trentaine de personnes (ingénieurs, alternants, thésards).\n  \n  \nDans le cadre du maintien en conditions opérationnelles des satellites Spacebus 4000 de Thales Alenia Space, les simulateurs AOCS/SCAO des différents clients de cette plateforme doivent être maintenus durant toute la durée de vie de ces satellites pouvant dépasser les 20 ans.\n  \n  \nCes simulateurs sont gérés en configuration. L’objectif de ce stage est de procéder à la mise en place d’un migration des simulateurs dans le système de gestion de configuration GIT afin de faciliter la maintenance de ces simulateurs.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\nLa mission du stagiaire s’inscrit dans une démarche rigoureuse en procédant par étape :\n  \n  \n\n* Identifier l’architecture du simulateur sous CLEARCASE actuellement\n* Récupérer les dernières versions gérées dans cette configuration\n* Proposer une mise en place d’architecture du même simulateur sous le système GIT\n* Proposer une méthodologie de récupération « automatique »\n* Exécuter une première migration avec une campagne de non-régression pour valider le maintien en condition du simulateur\n\nTout au long du processus, élaborer une fiche WIKI permettant une prise en main rapide et efficace de ces simulateurs par de nouveaux utilisateurs\n  \n  \n**Votre profil**\n**Stage – Ingénieur Migration simulateur AOCS/SCAO sur plateforme GIT– (H/F)**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde de\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+3/4**\nà dominante\n**Informatique, Gestion de configuration ou Informatique appliquée,**\nvous recherchez un\n**stage**\nd’une durée de\n**3 à 4 mois**\n?\n  \n  \n\n* Vous maîtrisez Python et/ou Matlab?\n* Vous êtes familier des environnements GIT et des Systèmes de gestion de configuration ?\n* Idéalement, vous avez des connaissances CLEARCASE ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n* Vous êtes force de proposition et aimez la prise d’initiative ?\n\n**Rigueur, bonne capacité d’analyse**\n,\n**autonomie**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**Spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "d82b7110f7ecff01",
+"first_seen": "2026-12-05T06:13:26+00:00",
+"parts": {
+"cv": 0.77,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.611
+},
+"duree_txt": "3 à 4 mois",
+"debut_txt": "",
+"mots": [],
+"score": 34
+},
+{
+"id": "linkedin-4474765396",
+"source": "linkedin",
+"title": "STAGE PFE - Ingénieur étude de prix H/F",
+"company": "NGE - BTP",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4474765396",
+"description": "Participer à la construction et à la rénovation d'infrastructures au service des territoires. Rejoindre un Groupe en plein développement en France et à l'international (5 milliards d'euros de chiffre d'affaires). Intégrer une entreprise composée de près de 27 000 femmes et hommes réunis autour de 3 valeurs fortes : l'unité, la transparence et l'ambition. Accepter de vivre une expérience riche en rejoignant des équipes de passionnés.\n  \n  \nDans le cadre du développement de notre activité, nous recherchons un(e)\n**stagiaire Ingénieur étude de prix**\n(H/F) pour notre filiale\n**Guintoli**\n, spécialisée dans le\n**VRD/Terrassement**\n, basée à\n**Nice (06).**\nRattaché au Responsable du bureau d’études de prix, vous participerez aux études de prix dans son ensemble et plus particulièrement sur\n**l'intégration**\n**de l'IA dans les études de projet.**\n**Vos Missions Principales**\n\n* Répondre aux appels d’offres publics et privés,\n* Etablir le prix des consultations directes (sous-traitants, cotraitants, etc.) et du -matériel,\n* Rédiger les mémoires techniques,\n* Contribuer au bon fonctionnement de l’agence\n\nElève Ingénieur en dernière année d’école type ESTP, ESITC, INSA, ENSAM, ou bien option TP / Matériaux et vous avez un intérêt fort pour les sujets liés à l'étude de prix.\n  \n  \nDoté(e) d'un excellent relationnel, vous êtes organisé(e), disponible et possédez de réelles aptitudes et une forte appétence à collaborer en équipe et vous êtes force de proposition et savez vous montrer innovant, rejoignez nous.",
+"date_posted": "2026-12-05",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "798f63638484b8fd",
+"first_seen": "2026-12-05T17:58:08+00:00",
+"parts": {
+"cv": 0.885,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.7
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1377,29 +1384,31 @@
 "score": 34
 },
 {
-"id": "linkedin-4497505824",
+"id": "linkedin-4389550185",
 "source": "linkedin",
-"title": "INTERN - eLearning & Communication (6 months)",
-"company": "Amadeus",
-"location": "Villeneuve-Loubet, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497505824",
-"description": "**Job Title**\nINTERN - eLearning & Communication (6 months)\n  \n  \n**Job Description Summary**\nSupport the creation and delivery of engaging internal eLearning and communication initiatives that raise awareness of Diversity, Inclusion (D&I) and Wellbeing across global Amadeus workforce.\n  \n  \n**Job Description**\n**What about us?**\n***Amadeus. It’s how travel works better.***\nWe are a global team of 20,000+ people across 100+ locations. We make travel better for everyone, everywhere by fostering innovation, building partnerships, and acting responsibly toward people, places, and the planet.\n  \n  \n***Working with us in Nice, France.***\nOur Nice office is exceptionally multicultural, with more than 4,500 people and 90+ nationalities working together. We’ve created a collaborative work environment that supports innovative ways of working and promotes a healthy work-life balance.\n  \n  \n**What about your future mission?**\n***Role Overview***\nWe are looking for an\n**eLearning & Communication Trainee**\nto join for 6 month our Global Diversity, Inclusion & Wellbeing team. In this role, you will help bring Diversity, Inclusion & Wellbeing topics to life through\n**engaging digital learning & impactful communications**\n. You will gain hands-on experience in an international environment while contributing to initiatives that help build awareness and foster a more inclusive and supportive workplace.\n  \n  \n**Key Responsibilities**\n\n* Support the design and development of eLearning content, from researching and structuring information to creating engaging modules using digital authoring tools.\n* Contribute to the deployment and KPI follow-up of learning programs, helping us continuously improve the learner experience.\n* Support the creation and delivery of internal communications and content related to Diversity, Inclusion & Wellbeing.\n* Create clear, accessible and visually engaging materials, including presentations and digital content.\n* Support internal initiatives and events, contributing to their coordination with regional teams.\n\n**About The Ideal Candidate**\n\n* You are currently pursuing a Master’s degree (Master 2) in Learning & Development, Knowledge Management, Digital Communication, or a related field.\n* You have very good written and spoken English, with strong written communication skills.\n* You are comfortable using Microsoft 365 tools and enjoy creating professional and visually appealing content.\n* You have a strong interest in eLearning, digital communication, visual design and learner experience.\n* A first experience in eLearning, training, content creation, AI or digital communication would be appreciated.\n* Familiarity with an eLearning authoring tool, such as Easygenerator or Articulate, or other learning technologies is a plus.\n* You have a good eye for visual design, accessibility and user experience.\n* You are organized and detail-oriented, and care about delivering high-quality work.\n* You enjoy collaborating with others, are comfortable working in a multicultural environment and motivated to contribute to D&I and Wellbeing.\n\n**What You’ll Gain**\nThis traineeship is an opportunity to develop practical skills across\n**eLearning design, visual communication, digital channels, events coordination**\n, while gaining exposure to Diversity, Inclusion & Wellbeing in a large international organization.\n  \n  \n**Diversity & Inclusion**\nAmadeus aspires to be a leader in Diversity and Inclusion in the tech industry, enabling every employee to reach their full potential by fostering a culture of belonging and fair treatment, attracting the best talent from all backgrounds, and as a role model for an inclusive employee experience.\n  \n  \nAmadeus is an equal opportunity employer and committed to an accessible recruitment process. All qualified applicants will receive consideration for employment without regard to gender, race, ethnicity, sexual orientation, age, beliefs, disability or any other characteristics protected by law.\n  \n  \n**Be aware of recruitment scams**\nAmadeus Group never charges fees, requests payment, or asks for financial information during recruitment. All legitimate opportunities are communicated solely through official Amadeus channels, including our careers website. Any payment request or outreach via unofficial platforms (e.g., WhatsApp, Telegram) should be treated as fraudulent.",
-"date_posted": "2026-12-04",
-"contract": "internship",
-"distance_km": 12.6,
-"fp": "74f14eb6639b9885",
-"first_seen": "2026-12-04T12:19:19+00:00",
+"title": "Stage Renfort Noël – Conseiller.e de Vente Parfum Beauté H/F - Cannes",
+"company": "CHANEL",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4389550185",
+"description": "",
+"date_posted": "2026-12-05",
+"contract": "",
+"distance_km": 26.1,
+"fp": "b483543eda94364b",
+"first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.822,
-"domaine": 0.039,
-"titre": 0.0,
+"cv": 0.39,
+"domaine": 0.33,
+"titre": 0.6,
 "debut": 0.5,
-"duree": 1.0,
-"appris": 0.553
+"duree": 0.6,
+"appris": 0.276
 },
-"duree_txt": "6 mois",
+"duree_txt": "",
 "debut_txt": "",
-"mots": [],
+"mots": [
+"vente"
+],
 "score": 33
 },
 {
@@ -1421,7 +1430,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.657
+"appris": 0.643
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1429,28 +1438,28 @@
 "score": 33
 },
 {
-"id": "indeed-25b810b2c193799f",
-"source": "indeed",
-"title": "Stage Chef de produit Animaux d'élevage (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=25b810b2c193799f",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'élevage.\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur la gamme Micronutrition et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n* Participer à l'organisation d'évènements professionnels.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
+"id": "linkedin-4497505824",
+"source": "linkedin",
+"title": "INTERN - eLearning & Communication (6 months)",
+"company": "Amadeus",
+"location": "Villeneuve-Loubet, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4497505824",
+"description": "**Job Title**\nINTERN - eLearning & Communication (6 months)\n  \n  \n**Job Description Summary**\nSupport the creation and delivery of engaging internal eLearning and communication initiatives that raise awareness of Diversity, Inclusion (D&I) and Wellbeing across global Amadeus workforce.\n  \n  \n**Job Description**\n**What about us?**\n***Amadeus. It’s how travel works better.***\nWe are a global team of 20,000+ people across 100+ locations. We make travel better for everyone, everywhere by fostering innovation, building partnerships, and acting responsibly toward people, places, and the planet.\n  \n  \n***Working with us in Nice, France.***\nOur Nice office is exceptionally multicultural, with more than 4,500 people and 90+ nationalities working together. We’ve created a collaborative work environment that supports innovative ways of working and promotes a healthy work-life balance.\n  \n  \n**What about your future mission?**\n***Role Overview***\nWe are looking for an\n**eLearning & Communication Trainee**\nto join for 6 month our Global Diversity, Inclusion & Wellbeing team. In this role, you will help bring Diversity, Inclusion & Wellbeing topics to life through\n**engaging digital learning & impactful communications**\n. You will gain hands-on experience in an international environment while contributing to initiatives that help build awareness and foster a more inclusive and supportive workplace.\n  \n  \n**Key Responsibilities**\n\n* Support the design and development of eLearning content, from researching and structuring information to creating engaging modules using digital authoring tools.\n* Contribute to the deployment and KPI follow-up of learning programs, helping us continuously improve the learner experience.\n* Support the creation and delivery of internal communications and content related to Diversity, Inclusion & Wellbeing.\n* Create clear, accessible and visually engaging materials, including presentations and digital content.\n* Support internal initiatives and events, contributing to their coordination with regional teams.\n\n**About The Ideal Candidate**\n\n* You are currently pursuing a Master’s degree (Master 2) in Learning & Development, Knowledge Management, Digital Communication, or a related field.\n* You have very good written and spoken English, with strong written communication skills.\n* You are comfortable using Microsoft 365 tools and enjoy creating professional and visually appealing content.\n* You have a strong interest in eLearning, digital communication, visual design and learner experience.\n* A first experience in eLearning, training, content creation, AI or digital communication would be appreciated.\n* Familiarity with an eLearning authoring tool, such as Easygenerator or Articulate, or other learning technologies is a plus.\n* You have a good eye for visual design, accessibility and user experience.\n* You are organized and detail-oriented, and care about delivering high-quality work.\n* You enjoy collaborating with others, are comfortable working in a multicultural environment and motivated to contribute to D&I and Wellbeing.\n\n**What You’ll Gain**\nThis traineeship is an opportunity to develop practical skills across\n**eLearning design, visual communication, digital channels, events coordination**\n, while gaining exposure to Diversity, Inclusion & Wellbeing in a large international organization.\n  \n  \n**Diversity & Inclusion**\nAmadeus aspires to be a leader in Diversity and Inclusion in the tech industry, enabling every employee to reach their full potential by fostering a culture of belonging and fair treatment, attracting the best talent from all backgrounds, and as a role model for an inclusive employee experience.\n  \n  \nAmadeus is an equal opportunity employer and committed to an accessible recruitment process. All qualified applicants will receive consideration for employment without regard to gender, race, ethnicity, sexual orientation, age, beliefs, disability or any other characteristics protected by law.\n  \n  \n**Be aware of recruitment scams**\nAmadeus Group never charges fees, requests payment, or asks for financial information during recruitment. All legitimate opportunities are communicated solely through official Amadeus channels, including our careers website. Any payment request or outreach via unofficial platforms (e.g., WhatsApp, Telegram) should be treated as fraudulent.",
+"date_posted": "2026-12-04",
 "contract": "internship",
-"distance_km": 0.0,
-"fp": "9733057a5bd7c335",
-"first_seen": "2026-11-30T20:53:50+00:00",
+"distance_km": 12.6,
+"fp": "74f14eb6639b9885",
+"first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.45,
+"cv": 0.822,
 "domaine": 0.039,
 "titre": 0.0,
-"debut": 1.0,
+"debut": 0.5,
 "duree": 1.0,
-"appris": 0.571
+"appris": 0.492
 },
 "duree_txt": "6 mois",
-"debut_txt": "février",
+"debut_txt": "",
 "mots": [],
 "score": 32
 },
@@ -1473,7 +1482,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.618
+"appris": 0.575
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1499,7 +1508,7 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.238
+"appris": 0.234
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -1509,82 +1518,28 @@
 "score": 31
 },
 {
-"id": "linkedin-4489561433",
-"source": "linkedin",
-"title": "Stage de Vente - Nice Cap 3000",
-"company": "KARL LAGERFELD",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4489561433",
-"description": "",
-"date_posted": "2026-12-04",
-"contract": "",
+"id": "indeed-25b810b2c193799f",
+"source": "indeed",
+"title": "Stage Chef de produit Animaux d'élevage (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=25b810b2c193799f",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'élevage.\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur la gamme Micronutrition et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n* Participer à l'organisation d'évènements professionnels.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
 "distance_km": 0.0,
-"fp": "5a7090f387cee8c8",
-"first_seen": "2026-12-04T18:11:35+00:00",
-"parts": {
-"cv": 0.202,
-"domaine": 0.33,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.31
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"vente"
-],
-"score": 31
-},
-{
-"id": "linkedin-4492468314",
-"source": "linkedin",
-"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-"company": "Sopra Steria",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4492468314",
-"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
-"date_posted": "2026-11-30",
-"contract": "fulltime",
-"distance_km": 16.0,
-"fp": "919861fb95b1a9e5",
+"fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.675,
-"domaine": 0.0,
+"cv": 0.45,
+"domaine": 0.039,
 "titre": 0.0,
-"debut": 0.5,
+"debut": 1.0,
 "duree": 1.0,
-"appris": 0.582
+"appris": 0.52
 },
 "duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 31
-},
-{
-"id": "indeed-579e452ec04512a6",
-"source": "indeed",
-"title": "Offre de stage - Projets de digitalisation et création de contenus",
-"company": "Cozystay.in",
-"location": "Cannes, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=579e452ec04512a6",
-"description": "**Stage création de contenus & valorisation de logements – Cannes**\n\nTu suis une formation en communication, marketing digital, commerce ou tourisme (BUT, BTS, école de commerce…), et tu aimes filmer, monter et partager ?\n\nRejoins Cozystay, agence de location saisonnière à Cannes, et participe à la digitalisation de notre accueil voyageur avant le MIPIM, le plus gros événement de l'année à Cannes.  \nL'objectif : des arrivées autonomes, des problèmes réglés à distance et une base de données complète sur chaque logement.\n\n**Tes missions**  \n– Réaliser les inventaires des logements  \n– Tourner et monter des vidéos d'accès et des tutos  \n– Les mettre en ligne sur YouTube et les intégrer dans nos guides voyageurs (logiciels)  \n– Mener un projet personnel de vidéos courtes pour nos réseaux sociaux\n\n**Profil recherché**  \nÀ l'aise avec la vidéo, le smartphone et les logiciels de montage ; curieux(se), organisé(e) et autonome.\n\n**Infos pratiques**  \n– Début : idéalement janvier 2027  \n– Durée : 8 semaines minimum, 2 à 3 mois possibles  \n– Lieu : Cannes, accessibles à pied (permis non nécessaire)  \n– Matériel : ton smartphone, on te prête le reste  \n– Gratification : Selon la durée du stage.\n\n**Ce qu'on t'offre**  \n– Une expérience concrète : de vrais contenus publiés et utilisés par nos voyageurs  \n– Deux tutrices pour t'accompagner du premier au dernier jour  \n– Une embauche possible dans l'agence pour la saison estivale\n\nLieu du poste : En présentiel",
-"date_posted": "2026-11-27",
-"contract": "internship",
-"distance_km": 26.1,
-"fp": "87b261a262129c81",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.894,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 0.35,
-"appris": 0.597
-},
-"duree_txt": "2 à 3 mois",
-"debut_txt": "janvier",
+"debut_txt": "février",
 "mots": [],
 "score": 31
 },
@@ -1607,12 +1562,92 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.65
+"appris": 0.632
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 31
+},
+{
+"id": "linkedin-4489561433",
+"source": "linkedin",
+"title": "Stage de Vente - Nice Cap 3000",
+"company": "KARL LAGERFELD",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4489561433",
+"description": "",
+"date_posted": "2026-12-04",
+"contract": "",
+"distance_km": 0.0,
+"fp": "5a7090f387cee8c8",
+"first_seen": "2026-12-04T18:11:35+00:00",
+"parts": {
+"cv": 0.202,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.288
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"vente"
+],
+"score": 30
+},
+{
+"id": "linkedin-4492468314",
+"source": "linkedin",
+"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+"company": "Sopra Steria",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492468314",
+"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
+"date_posted": "2026-11-30",
+"contract": "fulltime",
+"distance_km": 16.0,
+"fp": "919861fb95b1a9e5",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.675,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.552
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 30
+},
+{
+"id": "indeed-579e452ec04512a6",
+"source": "indeed",
+"title": "Offre de stage - Projets de digitalisation et création de contenus",
+"company": "Cozystay.in",
+"location": "Cannes, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=579e452ec04512a6",
+"description": "**Stage création de contenus & valorisation de logements – Cannes**\n\nTu suis une formation en communication, marketing digital, commerce ou tourisme (BUT, BTS, école de commerce…), et tu aimes filmer, monter et partager ?\n\nRejoins Cozystay, agence de location saisonnière à Cannes, et participe à la digitalisation de notre accueil voyageur avant le MIPIM, le plus gros événement de l'année à Cannes.  \nL'objectif : des arrivées autonomes, des problèmes réglés à distance et une base de données complète sur chaque logement.\n\n**Tes missions**  \n– Réaliser les inventaires des logements  \n– Tourner et monter des vidéos d'accès et des tutos  \n– Les mettre en ligne sur YouTube et les intégrer dans nos guides voyageurs (logiciels)  \n– Mener un projet personnel de vidéos courtes pour nos réseaux sociaux\n\n**Profil recherché**  \nÀ l'aise avec la vidéo, le smartphone et les logiciels de montage ; curieux(se), organisé(e) et autonome.\n\n**Infos pratiques**  \n– Début : idéalement janvier 2027  \n– Durée : 8 semaines minimum, 2 à 3 mois possibles  \n– Lieu : Cannes, accessibles à pied (permis non nécessaire)  \n– Matériel : ton smartphone, on te prête le reste  \n– Gratification : Selon la durée du stage.\n\n**Ce qu'on t'offre**  \n– Une expérience concrète : de vrais contenus publiés et utilisés par nos voyageurs  \n– Deux tutrices pour t'accompagner du premier au dernier jour  \n– Une embauche possible dans l'agence pour la saison estivale\n\nLieu du poste : En présentiel",
+"date_posted": "2026-11-27",
+"contract": "internship",
+"distance_km": 26.1,
+"fp": "87b261a262129c81",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.894,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 0.35,
+"appris": 0.539
+},
+"duree_txt": "2 à 3 mois",
+"debut_txt": "janvier",
+"mots": [],
+"score": 30
 },
 {
 "id": "linkedin-4488139978",
@@ -1633,64 +1668,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.642
+"appris": 0.629
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 30
-},
-{
-"id": "indeed-f4fb11a3eaa99056",
-"source": "indeed",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "Caisse d'Epargne",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=f4fb11a3eaa99056",
-"description": "**Description de l'entreprise**\n-------------------------------\n\n**Vous être utile.** ***Ça vous dit quelque chose ?***\n\nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise **certifiée Great Place to Work.**\n\nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n\n**En aidant votre région à grandir, vous grandirez avec elle** !\n\nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n\nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n\nVous partagez nos défis, notre énergie et nos valeurs ?\n\n**Alors on vous voit bien chez nous.**\n\n**Poste et missions**\n---------------------\n\nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n\nVous participerez également à leurs côtés a :\n\n* Réaliser des études géomarketing\n\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\n**Profil et compétences requises**\n----------------------------------\n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\n  \n\n**Informations complémentaires sur le poste**\n---------------------------------------------\n\nNotre processus de recrutement :\n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n\nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "4ff3bdf30040c200",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.507,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.436
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 29
-},
-{
-"id": "linkedin-4493031967",
-"source": "linkedin",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493031967",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "93a1f7d84e8b8885",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.48,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.448
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 29
 },
 {
 "id": "linkedin-4487325113",
@@ -1711,7 +1694,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.551
+"appris": 0.507
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1737,7 +1720,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.524
+"appris": 0.508
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -1765,7 +1748,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.603
+"appris": 0.572
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1791,7 +1774,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.632
+"appris": 0.627
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1799,31 +1782,29 @@
 "score": 29
 },
 {
-"id": "linkedin-4488399091",
-"source": "linkedin",
-"title": "Conseiller.ère de vente - Stage",
-"company": "Calvin Klein",
-"location": "Cagnes-sur-Mer, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4488399091",
-"description": "",
-"date_posted": "2026-12-02",
-"contract": "",
-"distance_km": 10.4,
-"fp": "3b9f7638a123c27c",
-"first_seen": "2026-12-02T13:22:53+00:00",
+"id": "indeed-f4fb11a3eaa99056",
+"source": "indeed",
+"title": "Stage - Assistant Marketing - Nice",
+"company": "Caisse d'Epargne",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=f4fb11a3eaa99056",
+"description": "**Description de l'entreprise**\n-------------------------------\n\n**Vous être utile.** ***Ça vous dit quelque chose ?***\n\nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise **certifiée Great Place to Work.**\n\nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n\n**En aidant votre région à grandir, vous grandirez avec elle** !\n\nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n\nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n\nVous partagez nos défis, notre énergie et nos valeurs ?\n\n**Alors on vous voit bien chez nous.**\n\n**Poste et missions**\n---------------------\n\nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n\nVous participerez également à leurs côtés a :\n\n* Réaliser des études géomarketing\n\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\n**Profil et compétences requises**\n----------------------------------\n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\n  \n\n**Informations complémentaires sur le poste**\n---------------------------------------------\n\nNotre processus de recrutement :\n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n\nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "4ff3bdf30040c200",
+"first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.131,
-"domaine": 0.33,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.22
+"cv": 0.507,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.389
 },
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"vente"
-],
+"duree_txt": "4 à 6 mois",
+"debut_txt": "février",
+"mots": [],
 "score": 28
 },
 {
@@ -1845,13 +1826,39 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.361
+"appris": 0.357
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
+"score": 28
+},
+{
+"id": "linkedin-4493031967",
+"source": "linkedin",
+"title": "Stage - Assistant Marketing - Nice",
+"company": "CAISSE D'EPARGNE COTE D'AZUR",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4493031967",
+"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "93a1f7d84e8b8885",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.48,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.403
+},
+"duree_txt": "4 à 6 mois",
+"debut_txt": "février",
+"mots": [],
 "score": 28
 },
 {
@@ -1873,7 +1880,113 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.557
+"appris": 0.523
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 28
+},
+{
+"id": "linkedin-4488399091",
+"source": "linkedin",
+"title": "Conseiller.ère de vente - Stage",
+"company": "Calvin Klein",
+"location": "Cagnes-sur-Mer, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4488399091",
+"description": "",
+"date_posted": "2026-12-02",
+"contract": "",
+"distance_km": 10.4,
+"fp": "3b9f7638a123c27c",
+"first_seen": "2026-12-02T13:22:53+00:00",
+"parts": {
+"cv": 0.131,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.214
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"vente"
+],
+"score": 27
+},
+{
+"id": "indeed-f4a49c4688d961aa",
+"source": "indeed",
+"title": "Stage Assistant(e) Chef de produits - médicaments (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=f4a49c4688d961aa",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à des chefs de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des médicaments pour Animaux de Compagnie (notamment de médecine interne, médecine spécialisée et vaccins). Votre mission portera sur ces différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation marketing et/ou ingénieur agronome/biologie/pharmaceutique (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint et la suite Google, est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "272522dc9a6e78f7",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.559,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.529
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "linkedin-4499227909",
+"source": "linkedin",
+"title": "Stage - Chargé(e) de CRM et Projets Marketing",
+"company": "TRAINSWEATEAT",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4499227909",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 0.0,
+"fp": "123b4defa66f20e4",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.663,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.52
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "linkedin-4464306037",
+"source": "linkedin",
+"title": "STAGE - IA pour la science des materiaux dans le contexte de la Sustainability (F/H)",
+"company": "Dassault Systèmes",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4464306037",
+"description": "",
+"date_posted": "2026-12-02",
+"contract": "",
+"distance_km": 21.8,
+"fp": "69079a920b529e6b",
+"first_seen": "2026-12-02T19:14:56+00:00",
+"parts": {
+"cv": 0.521,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.583
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1899,7 +2012,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.276
+"appris": 0.256
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -1927,7 +2040,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.466
+"appris": 0.406
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1953,90 +2066,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.527
+"appris": 0.46
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
 "mots": [],
 "score": 27
-},
-{
-"id": "indeed-f4a49c4688d961aa",
-"source": "indeed",
-"title": "Stage Assistant(e) Chef de produits - médicaments (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=f4a49c4688d961aa",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à des chefs de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des médicaments pour Animaux de Compagnie (notamment de médecine interne, médecine spécialisée et vaccins). Votre mission portera sur ces différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation marketing et/ou ingénieur agronome/biologie/pharmaceutique (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint et la suite Google, est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "272522dc9a6e78f7",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.559,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.561
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 27
-},
-{
-"id": "linkedin-4499227909",
-"source": "linkedin",
-"title": "Stage - Chargé(e) de CRM et Projets Marketing",
-"company": "TRAINSWEATEAT",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4499227909",
-"description": "",
-"date_posted": "2026-12-07",
-"contract": "",
-"distance_km": 0.0,
-"fp": "123b4defa66f20e4",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.663,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.547
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 27
-},
-{
-"id": "linkedin-4464306037",
-"source": "linkedin",
-"title": "STAGE - IA pour la science des materiaux dans le contexte de la Sustainability (F/H)",
-"company": "Dassault Systèmes",
-"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4464306037",
-"description": "",
-"date_posted": "2026-12-02",
-"contract": "",
-"distance_km": 21.8,
-"fp": "69079a920b529e6b",
-"first_seen": "2026-12-02T19:14:56+00:00",
-"parts": {
-"cv": 0.521,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.611
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 26
 },
 {
 "id": "linkedin-4495598983",
@@ -2057,64 +2092,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.533
+"appris": 0.507
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 26
-},
-{
-"id": "indeed-2ad974126d93b642",
-"source": "indeed",
-"title": "Stage 6 mois - Guest Relation F&H",
-"company": "Canopy by Hilton Cannes",
-"location": "Cannes, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=2ad974126d93b642",
-"description": "Pourquoi nous choisir ?\n\nRejoindre le **Canopy by Hilton Cannes**, c’est intégrer bien plus qu’un hôtel lifestyle haut de gamme ! Premier Canopy by Hilton à Cannes, notre établissement met l’accent sur l’authenticité locale, l’expérience client et surtout, sur l’art de recevoir.\n\nAvec ses 141 chambres, suites et appartements, ses restaurants, son rooftop de 400 m², ses piscines, son fitness, son spa et ses espaces événementiels, le Canopy est un véritable lieu de vie au cœur de Cannes.\n\nDans notre établissement, chaque détail compte pour faire vivre à nos clients une expérience unique et personnalisée. La satisfaction client est au cœur de nos priorités et nous accordons une attention particulière à la qualité de l'accueil et au suivi de chaque séjour.\n\nAfin de renforcer notre équipe, nous recherchons notre futur(e) **Stagiaire Guest Relations pour une durée de 6 mois**.\n\nCe qui vous attend…\n\nEn collaboration étroite avec les équipes de réception et les différents services de l'hôtel, vous participerez activement à la qualité de l'expérience client, de la préparation du séjour jusqu'au départ.\n\n**Vos missions principales :**\n\n* Accompagner les clients tout au long de leur séjour\n* Assurer un suivi personnalisé de la clientèle, notamment des clients VIP et fidèles\n* Préparer les arrivées particulières et veiller aux attentions personnalisées en chambre\n* Recueillir les retours clients et assurer le suivi de leurs demandes et éventuelles réclamations\n* Anticiper les besoins des clients et proposer des solutions adaptées à leurs attentes\n* Participer à la coordination entre les différents services de l'hôtel afin de garantir une expérience fluide\n* Contribuer à la fidélisation de la clientèle et à l'amélioration continue de la satisfaction client\n* Participer au suivi des avis clients et à la valorisation de l'expérience de nos clients\n\nVous serez un véritable ambassadeur de l'expérience Canopy, avec pour objectif de transformer chaque séjour en un souvenir mémorable.\n\n**Vous faites partie de notre équipe si vous…**\n\nAimez le contact humain et avez un véritable sens de l'hospitalité !\n\nÊtes souriant(e), avenant(e) et avez une excellente présentation.\n\nAimez échanger avec une clientèle internationale et maîtrisez l'anglais.\n\nÊtes à l'écoute, diplomate et savez faire preuve d'empathie.\n\nAvez le sens du détail et aimez anticiper les besoins des clients.\n\nÊtes réactif(ve), organisé(e) et savez gérer les priorités.\n\nAimez travailler en équipe et collaborer avec différents services.\n\nÊtes curieux(se), créatif(ve) et avez toujours une idée pour améliorer l'expérience client !\n\nEt parce que le cadre compte aussi…\n\nVous évoluerez dans un environnement lifestyle haut de gamme, au sein d'une équipe dynamique et bienveillante, où la relation client occupe une place centrale.\n\nCe stage vous permettra de découvrir les coulisses de l'hôtellerie haut de gamme, de développer votre sens du service et de participer concrètement à la création d'expériences personnalisées pour une clientèle internationale.\n\nEt parce que le cadre compte aussi, vous apprendrez dans un lieu inspirant, entre mer et rooftop, au cœur de Cannes !\n\nVos avantages\n\n* **Stage de 6 mois**\n* Tarifs préférentiels dans les établissements et restaurants de notre groupe hôtelier\n* Tarifs avantageux dans les établissements de la chaîne Hilton\n* Participation au transport\n* Possibilité d'abonnement parking à tarif préférentiel\n* Salle de pause rénovée avec aperçu mer\n* Une équipe dynamique et une ambiance de travail conviviale\n\n**Vous aimez recevoir, créer du lien et faire de chaque séjour une expérience unique ?**\n\nAlors, préparez votre plus beau sourire et rejoignez l'équipe du Canopy by Hilton Cannes pour 6 mois d'aventure !\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-07",
-"contract": "internship",
-"distance_km": 26.1,
-"fp": "9b6eaeba94ae7c89",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.369,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.465
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 25
-},
-{
-"id": "linkedin-4479820991",
-"source": "linkedin",
-"title": "Stage Chargé de recrutement et communication H/F",
-"company": "SOFTEAM",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4479820991",
-"description": "",
-"date_posted": "2026-12-03",
-"contract": "",
-"distance_km": 0.0,
-"fp": "6b4d4bcc2caedb37",
-"first_seen": "2026-12-03T13:29:42+00:00",
-"parts": {
-"cv": 0.528,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.549
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 25
 },
 {
 "id": "linkedin-4495807222",
@@ -2135,7 +2118,33 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.569
+"appris": 0.543
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4479820991",
+"source": "linkedin",
+"title": "Stage Chargé de recrutement et communication H/F",
+"company": "SOFTEAM",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4479820991",
+"description": "",
+"date_posted": "2026-12-03",
+"contract": "",
+"distance_km": 0.0,
+"fp": "6b4d4bcc2caedb37",
+"first_seen": "2026-12-03T13:29:42+00:00",
+"parts": {
+"cv": 0.528,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.519
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2161,7 +2170,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.52
+"appris": 0.488
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2187,7 +2196,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.534
+"appris": 0.513
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2213,38 +2222,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.563
+"appris": 0.535
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 25
-},
-{
-"id": "linkedin-4417861065",
-"source": "linkedin",
-"title": "STAGE LONG - Boutique Assistant - Cannes, Novembre 2026",
-"company": "Cartier",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4417861065",
-"description": "",
-"date_posted": "2026-12-05",
-"contract": "",
-"distance_km": 26.1,
-"fp": "f05824646b00a0c5",
-"first_seen": "2026-12-05T22:58:06+00:00",
-"parts": {
-"cv": 0.873,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.1,
-"duree": 0.6,
-"appris": 0.421
-},
-"duree_txt": "",
-"debut_txt": "novembre",
-"mots": [],
-"score": 24
 },
 {
 "id": "indeed-4f505204ca1963e3",
@@ -2265,7 +2248,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.545
+"appris": 0.503
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2291,7 +2274,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.555
+"appris": 0.528
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2317,12 +2300,90 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.536
+"appris": 0.52
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 24
+},
+{
+"id": "linkedin-4494629465",
+"source": "linkedin",
+"title": "STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H",
+"company": "STMicroelectronics France",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494629465",
+"description": "",
+"date_posted": "2026-11-25",
+"contract": "",
+"distance_km": 16.0,
+"fp": "68aa3fe65baf991e",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.292,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.57
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 24
+},
+{
+"id": "indeed-2ad974126d93b642",
+"source": "indeed",
+"title": "Stage 6 mois - Guest Relation F&H",
+"company": "Canopy by Hilton Cannes",
+"location": "Cannes, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=2ad974126d93b642",
+"description": "Pourquoi nous choisir ?\n\nRejoindre le **Canopy by Hilton Cannes**, c’est intégrer bien plus qu’un hôtel lifestyle haut de gamme ! Premier Canopy by Hilton à Cannes, notre établissement met l’accent sur l’authenticité locale, l’expérience client et surtout, sur l’art de recevoir.\n\nAvec ses 141 chambres, suites et appartements, ses restaurants, son rooftop de 400 m², ses piscines, son fitness, son spa et ses espaces événementiels, le Canopy est un véritable lieu de vie au cœur de Cannes.\n\nDans notre établissement, chaque détail compte pour faire vivre à nos clients une expérience unique et personnalisée. La satisfaction client est au cœur de nos priorités et nous accordons une attention particulière à la qualité de l'accueil et au suivi de chaque séjour.\n\nAfin de renforcer notre équipe, nous recherchons notre futur(e) **Stagiaire Guest Relations pour une durée de 6 mois**.\n\nCe qui vous attend…\n\nEn collaboration étroite avec les équipes de réception et les différents services de l'hôtel, vous participerez activement à la qualité de l'expérience client, de la préparation du séjour jusqu'au départ.\n\n**Vos missions principales :**\n\n* Accompagner les clients tout au long de leur séjour\n* Assurer un suivi personnalisé de la clientèle, notamment des clients VIP et fidèles\n* Préparer les arrivées particulières et veiller aux attentions personnalisées en chambre\n* Recueillir les retours clients et assurer le suivi de leurs demandes et éventuelles réclamations\n* Anticiper les besoins des clients et proposer des solutions adaptées à leurs attentes\n* Participer à la coordination entre les différents services de l'hôtel afin de garantir une expérience fluide\n* Contribuer à la fidélisation de la clientèle et à l'amélioration continue de la satisfaction client\n* Participer au suivi des avis clients et à la valorisation de l'expérience de nos clients\n\nVous serez un véritable ambassadeur de l'expérience Canopy, avec pour objectif de transformer chaque séjour en un souvenir mémorable.\n\n**Vous faites partie de notre équipe si vous…**\n\nAimez le contact humain et avez un véritable sens de l'hospitalité !\n\nÊtes souriant(e), avenant(e) et avez une excellente présentation.\n\nAimez échanger avec une clientèle internationale et maîtrisez l'anglais.\n\nÊtes à l'écoute, diplomate et savez faire preuve d'empathie.\n\nAvez le sens du détail et aimez anticiper les besoins des clients.\n\nÊtes réactif(ve), organisé(e) et savez gérer les priorités.\n\nAimez travailler en équipe et collaborer avec différents services.\n\nÊtes curieux(se), créatif(ve) et avez toujours une idée pour améliorer l'expérience client !\n\nEt parce que le cadre compte aussi…\n\nVous évoluerez dans un environnement lifestyle haut de gamme, au sein d'une équipe dynamique et bienveillante, où la relation client occupe une place centrale.\n\nCe stage vous permettra de découvrir les coulisses de l'hôtellerie haut de gamme, de développer votre sens du service et de participer concrètement à la création d'expériences personnalisées pour une clientèle internationale.\n\nEt parce que le cadre compte aussi, vous apprendrez dans un lieu inspirant, entre mer et rooftop, au cœur de Cannes !\n\nVos avantages\n\n* **Stage de 6 mois**\n* Tarifs préférentiels dans les établissements et restaurants de notre groupe hôtelier\n* Tarifs avantageux dans les établissements de la chaîne Hilton\n* Participation au transport\n* Possibilité d'abonnement parking à tarif préférentiel\n* Salle de pause rénovée avec aperçu mer\n* Une équipe dynamique et une ambiance de travail conviviale\n\n**Vous aimez recevoir, créer du lien et faire de chaque séjour une expérience unique ?**\n\nAlors, préparez votre plus beau sourire et rejoignez l'équipe du Canopy by Hilton Cannes pour 6 mois d'aventure !\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-07",
+"contract": "internship",
+"distance_km": 26.1,
+"fp": "9b6eaeba94ae7c89",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.369,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.327
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 23
+},
+{
+"id": "linkedin-4417861065",
+"source": "linkedin",
+"title": "STAGE LONG - Boutique Assistant - Cannes, Novembre 2026",
+"company": "Cartier",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4417861065",
+"description": "",
+"date_posted": "2026-12-05",
+"contract": "",
+"distance_km": 26.1,
+"fp": "f05824646b00a0c5",
+"first_seen": "2026-12-05T22:58:06+00:00",
+"parts": {
+"cv": 0.873,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.1,
+"duree": 0.6,
+"appris": 0.374
+},
+"duree_txt": "",
+"debut_txt": "novembre",
+"mots": [],
+"score": 23
 },
 {
 "id": "linkedin-4496366298",
@@ -2343,7 +2404,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.518
+"appris": 0.493
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2369,7 +2430,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.556
+"appris": 0.529
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2395,33 +2456,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.519
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4494629465",
-"source": "linkedin",
-"title": "STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H",
-"company": "STMicroelectronics France",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494629465",
-"description": "",
-"date_posted": "2026-11-25",
-"contract": "",
-"distance_km": 16.0,
-"fp": "68aa3fe65baf991e",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.292,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.584
+"appris": 0.476
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2447,7 +2482,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.525
+"appris": 0.498
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2473,7 +2508,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.439
+"appris": 0.394
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2499,7 +2534,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.637
+"appris": 0.61
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2525,7 +2560,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.648
+"appris": 0.603
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2551,7 +2586,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.58
+"appris": 0.555
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2577,7 +2612,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.518
+"appris": 0.488
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2603,7 +2638,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.534
+"appris": 0.51
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2629,7 +2664,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.635
+"appris": 0.607
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2655,7 +2690,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.417
+"appris": 0.388
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2681,33 +2716,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.495
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 21
-},
-{
-"id": "linkedin-4497545448",
-"source": "linkedin",
-"title": "STAGE DE SECONDE RANDO entre 2 et 3 semaines",
-"company": "DECATHLON FRANCE",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497545448",
-"description": "",
-"date_posted": "2026-12-04",
-"contract": "",
-"distance_km": 0.0,
-"fp": "5f0f7df8bb39f50a",
-"first_seen": "2026-12-04T18:11:35+00:00",
-"parts": {
-"cv": 0.376,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.43
+"appris": 0.471
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2733,7 +2742,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.617
+"appris": 0.585
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2759,7 +2768,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.629
+"appris": 0.589
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2785,7 +2794,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.526
+"appris": 0.498
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2793,51 +2802,25 @@
 "score": 21
 },
 {
-"id": "linkedin-4496793684",
+"id": "linkedin-4497545448",
 "source": "linkedin",
-"title": "Stagiaire -  Assistant(e) Commercial(e)",
-"company": "Le Domaine du Mas de Pierre",
-"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496793684",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 11.6,
-"fp": "601bfee628c328a5",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.384,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.349
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 20
-},
-{
-"id": "linkedin-4496624589",
-"source": "linkedin",
-"title": "Stagiaire Campus Junior",
-"company": "EF",
+"title": "STAGE DE SECONDE RANDO entre 2 et 3 semaines",
+"company": "DECATHLON FRANCE",
 "location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496624589",
+"url": "https://www.linkedin.com/jobs/view/4497545448",
 "description": "",
-"date_posted": "2026-12-01",
+"date_posted": "2026-12-04",
 "contract": "",
 "distance_km": 0.0,
-"fp": "eed5659c1790e7af",
-"first_seen": "2026-12-01T19:01:41+00:00",
+"fp": "5f0f7df8bb39f50a",
+"first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.233,
+"cv": 0.376,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.45
+"appris": 0.377
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2863,7 +2846,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.589
+"appris": 0.546
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2889,12 +2872,64 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.586
+"appris": 0.551
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 20
+},
+{
+"id": "linkedin-4495078819",
+"source": "linkedin",
+"title": "Stage Ingénieur Scripting API auto-generation H/F",
+"company": "Arteris",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4495078819",
+"description": "",
+"date_posted": "2026-11-27",
+"contract": "",
+"distance_km": 16.0,
+"fp": "959a045c78e47bd4",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.109,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.486
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4496793684",
+"source": "linkedin",
+"title": "Stagiaire -  Assistant(e) Commercial(e)",
+"company": "Le Domaine du Mas de Pierre",
+"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496793684",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 11.6,
+"fp": "601bfee628c328a5",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.384,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.33
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
 },
 {
 "id": "linkedin-4496685036",
@@ -2915,7 +2950,33 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.406
+"appris": 0.369
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
+},
+{
+"id": "linkedin-4496624589",
+"source": "linkedin",
+"title": "Stagiaire Campus Junior",
+"company": "EF",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496624589",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "eed5659c1790e7af",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.233,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.413
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2941,7 +3002,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.445
+"appris": 0.414
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2967,7 +3028,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.548
+"appris": 0.512
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2994,33 +3055,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.382
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4495078819",
-"source": "linkedin",
-"title": "Stage Ingénieur Scripting API auto-generation H/F",
-"company": "Arteris",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4495078819",
-"description": "",
-"date_posted": "2026-11-27",
-"contract": "",
-"distance_km": 16.0,
-"fp": "959a045c78e47bd4",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.109,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.506
+"appris": 0.357
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3046,7 +3081,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.443
+"appris": 0.411
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3072,7 +3107,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.495
+"appris": 0.458
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3098,7 +3133,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.41
+"appris": 0.361
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3124,7 +3159,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.384
+"appris": 0.321
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3150,7 +3185,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.479
+"appris": 0.441
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3176,12 +3211,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.25
+"appris": 0.22
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 16
+"score": 15
 }
 ],
 "ignored": {
@@ -3421,12 +3456,12 @@
 "at": "2026-12-07T18:19"
 }
 },
-"updated": "2026-12-07T20:34:33+00:00",
+"updated": "2026-12-07T20:35:53+00:00",
 "apprentissage": {
-"n_avis": 12,
+"n_avis": 13,
 "n_pos": 5,
-"n_neg": 7,
-"poids_appris": 0.2,
+"n_neg": 8,
+"poids_appris": 0.22,
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
