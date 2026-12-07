@@ -121,35 +121,6 @@
 "score": 68
 },
 {
-"id": "linkedin-4485784358",
-"source": "linkedin",
-"title": "Stage Prévisionniste / Demand Planner H/F",
-"company": "Olyos Group",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4485784358",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 24.6,
-"fp": "8d72a74044a85e9b",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.573,
-"domaine": 0.865,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.56
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"demand planner",
-"prévisionniste"
-],
-"score": 67
-},
-{
 "id": "indeed-95e9ba7669f0c337",
 "source": "indeed",
 "title": "Stage Supply Planning (H/F)",
@@ -516,12 +487,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.443,
+"cv": 0.449,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.361
+"appris": 0.362
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1476,32 +1447,6 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.545
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 32
-},
-{
-"id": "linkedin-4497505824",
-"source": "linkedin",
-"title": "INTERN - eLearning & Communication (6 months)",
-"company": "Amadeus",
-"location": "Villeneuve-Loubet, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497505824",
-"description": "**Job Title**\nINTERN - eLearning & Communication (6 months)\n  \n  \n**Job Description Summary**\nSupport the creation and delivery of engaging internal eLearning and communication initiatives that raise awareness of Diversity, Inclusion (D&I) and Wellbeing across global Amadeus workforce.\n  \n  \n**Job Description**\n**What about us?**\n***Amadeus. It’s how travel works better.***\nWe are a global team of 20,000+ people across 100+ locations. We make travel better for everyone, everywhere by fostering innovation, building partnerships, and acting responsibly toward people, places, and the planet.\n  \n  \n***Working with us in Nice, France.***\nOur Nice office is exceptionally multicultural, with more than 4,500 people and 90+ nationalities working together. We’ve created a collaborative work environment that supports innovative ways of working and promotes a healthy work-life balance.\n  \n  \n**What about your future mission?**\n***Role Overview***\nWe are looking for an\n**eLearning & Communication Trainee**\nto join for 6 month our Global Diversity, Inclusion & Wellbeing team. In this role, you will help bring Diversity, Inclusion & Wellbeing topics to life through\n**engaging digital learning & impactful communications**\n. You will gain hands-on experience in an international environment while contributing to initiatives that help build awareness and foster a more inclusive and supportive workplace.\n  \n  \n**Key Responsibilities**\n\n* Support the design and development of eLearning content, from researching and structuring information to creating engaging modules using digital authoring tools.\n* Contribute to the deployment and KPI follow-up of learning programs, helping us continuously improve the learner experience.\n* Support the creation and delivery of internal communications and content related to Diversity, Inclusion & Wellbeing.\n* Create clear, accessible and visually engaging materials, including presentations and digital content.\n* Support internal initiatives and events, contributing to their coordination with regional teams.\n\n**About The Ideal Candidate**\n\n* You are currently pursuing a Master’s degree (Master 2) in Learning & Development, Knowledge Management, Digital Communication, or a related field.\n* You have very good written and spoken English, with strong written communication skills.\n* You are comfortable using Microsoft 365 tools and enjoy creating professional and visually appealing content.\n* You have a strong interest in eLearning, digital communication, visual design and learner experience.\n* A first experience in eLearning, training, content creation, AI or digital communication would be appreciated.\n* Familiarity with an eLearning authoring tool, such as Easygenerator or Articulate, or other learning technologies is a plus.\n* You have a good eye for visual design, accessibility and user experience.\n* You are organized and detail-oriented, and care about delivering high-quality work.\n* You enjoy collaborating with others, are comfortable working in a multicultural environment and motivated to contribute to D&I and Wellbeing.\n\n**What You’ll Gain**\nThis traineeship is an opportunity to develop practical skills across\n**eLearning design, visual communication, digital channels, events coordination**\n, while gaining exposure to Diversity, Inclusion & Wellbeing in a large international organization.\n  \n  \n**Diversity & Inclusion**\nAmadeus aspires to be a leader in Diversity and Inclusion in the tech industry, enabling every employee to reach their full potential by fostering a culture of belonging and fair treatment, attracting the best talent from all backgrounds, and as a role model for an inclusive employee experience.\n  \n  \nAmadeus is an equal opportunity employer and committed to an accessible recruitment process. All qualified applicants will receive consideration for employment without regard to gender, race, ethnicity, sexual orientation, age, beliefs, disability or any other characteristics protected by law.\n  \n  \n**Be aware of recruitment scams**\nAmadeus Group never charges fees, requests payment, or asks for financial information during recruitment. All legitimate opportunities are communicated solely through official Amadeus channels, including our careers website. Any payment request or outreach via unofficial platforms (e.g., WhatsApp, Telegram) should be treated as fraudulent.",
-"date_posted": "2026-12-04",
-"contract": "internship",
-"distance_km": 12.6,
-"fp": "74f14eb6639b9885",
-"first_seen": "2026-12-04T12:19:19+00:00",
-"parts": {
-"cv": 0.822,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
 "appris": 0.456
 },
 "duree_txt": "6 mois",
@@ -1551,10 +1496,10 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.45,
-"domaine": 0.039,
+"cv": 0.675,
+"domaine": 0.0,
 "titre": 0.0,
-"debut": 1.0,
+"debut": 0.5,
 "duree": 1.0,
 "appris": 0.545
 },
@@ -1853,32 +1798,6 @@
 "mots": [
 "vente"
 ],
-"score": 28
-},
-{
-"id": "linkedin-4493031967",
-"source": "linkedin",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493031967",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "93a1f7d84e8b8885",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.48,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.403
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
 "score": 28
 },
 {
@@ -2346,64 +2265,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.57
+"appris": 0.556
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 24
-},
-{
-"id": "indeed-2ad974126d93b642",
-"source": "indeed",
-"title": "Stage 6 mois - Guest Relation F&H",
-"company": "Canopy by Hilton Cannes",
-"location": "Cannes, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=2ad974126d93b642",
-"description": "Pourquoi nous choisir ?\n\nRejoindre le **Canopy by Hilton Cannes**, c’est intégrer bien plus qu’un hôtel lifestyle haut de gamme ! Premier Canopy by Hilton à Cannes, notre établissement met l’accent sur l’authenticité locale, l’expérience client et surtout, sur l’art de recevoir.\n\nAvec ses 141 chambres, suites et appartements, ses restaurants, son rooftop de 400 m², ses piscines, son fitness, son spa et ses espaces événementiels, le Canopy est un véritable lieu de vie au cœur de Cannes.\n\nDans notre établissement, chaque détail compte pour faire vivre à nos clients une expérience unique et personnalisée. La satisfaction client est au cœur de nos priorités et nous accordons une attention particulière à la qualité de l'accueil et au suivi de chaque séjour.\n\nAfin de renforcer notre équipe, nous recherchons notre futur(e) **Stagiaire Guest Relations pour une durée de 6 mois**.\n\nCe qui vous attend…\n\nEn collaboration étroite avec les équipes de réception et les différents services de l'hôtel, vous participerez activement à la qualité de l'expérience client, de la préparation du séjour jusqu'au départ.\n\n**Vos missions principales :**\n\n* Accompagner les clients tout au long de leur séjour\n* Assurer un suivi personnalisé de la clientèle, notamment des clients VIP et fidèles\n* Préparer les arrivées particulières et veiller aux attentions personnalisées en chambre\n* Recueillir les retours clients et assurer le suivi de leurs demandes et éventuelles réclamations\n* Anticiper les besoins des clients et proposer des solutions adaptées à leurs attentes\n* Participer à la coordination entre les différents services de l'hôtel afin de garantir une expérience fluide\n* Contribuer à la fidélisation de la clientèle et à l'amélioration continue de la satisfaction client\n* Participer au suivi des avis clients et à la valorisation de l'expérience de nos clients\n\nVous serez un véritable ambassadeur de l'expérience Canopy, avec pour objectif de transformer chaque séjour en un souvenir mémorable.\n\n**Vous faites partie de notre équipe si vous…**\n\nAimez le contact humain et avez un véritable sens de l'hospitalité !\n\nÊtes souriant(e), avenant(e) et avez une excellente présentation.\n\nAimez échanger avec une clientèle internationale et maîtrisez l'anglais.\n\nÊtes à l'écoute, diplomate et savez faire preuve d'empathie.\n\nAvez le sens du détail et aimez anticiper les besoins des clients.\n\nÊtes réactif(ve), organisé(e) et savez gérer les priorités.\n\nAimez travailler en équipe et collaborer avec différents services.\n\nÊtes curieux(se), créatif(ve) et avez toujours une idée pour améliorer l'expérience client !\n\nEt parce que le cadre compte aussi…\n\nVous évoluerez dans un environnement lifestyle haut de gamme, au sein d'une équipe dynamique et bienveillante, où la relation client occupe une place centrale.\n\nCe stage vous permettra de découvrir les coulisses de l'hôtellerie haut de gamme, de développer votre sens du service et de participer concrètement à la création d'expériences personnalisées pour une clientèle internationale.\n\nEt parce que le cadre compte aussi, vous apprendrez dans un lieu inspirant, entre mer et rooftop, au cœur de Cannes !\n\nVos avantages\n\n* **Stage de 6 mois**\n* Tarifs préférentiels dans les établissements et restaurants de notre groupe hôtelier\n* Tarifs avantageux dans les établissements de la chaîne Hilton\n* Participation au transport\n* Possibilité d'abonnement parking à tarif préférentiel\n* Salle de pause rénovée avec aperçu mer\n* Une équipe dynamique et une ambiance de travail conviviale\n\n**Vous aimez recevoir, créer du lien et faire de chaque séjour une expérience unique ?**\n\nAlors, préparez votre plus beau sourire et rejoignez l'équipe du Canopy by Hilton Cannes pour 6 mois d'aventure !\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-07",
-"contract": "internship",
-"distance_km": 26.1,
-"fp": "9b6eaeba94ae7c89",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.369,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.327
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4417861065",
-"source": "linkedin",
-"title": "STAGE LONG - Boutique Assistant - Cannes, Novembre 2026",
-"company": "Cartier",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4417861065",
-"description": "",
-"date_posted": "2026-12-05",
-"contract": "",
-"distance_km": 26.1,
-"fp": "f05824646b00a0c5",
-"first_seen": "2026-12-05T22:58:06+00:00",
-"parts": {
-"cv": 0.873,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.1,
-"duree": 0.6,
-"appris": 0.374
-},
-"duree_txt": "",
-"debut_txt": "novembre",
-"mots": [],
-"score": 23
 },
 {
 "id": "linkedin-4496366298",
@@ -2432,25 +2299,25 @@
 "score": 24
 },
 {
-"id": "linkedin-4494629465",
+"id": "linkedin-4499428010",
 "source": "linkedin",
-"title": "STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H",
-"company": "STMicroelectronics France",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494629465",
+"title": "Stagiaire Coordination Opérationnelle APOC H/F",
+"company": "Aéroports de la Côte d'Azur",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499428010",
 "description": "",
-"date_posted": "2026-11-25",
+"date_posted": "2026-12-07",
 "contract": "",
-"distance_km": 16.0,
-"fp": "68aa3fe65baf991e",
-"first_seen": "2026-11-30T21:28:44+00:00",
+"distance_km": 0.0,
+"fp": "ae3602c63d6922cb",
+"first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.292,
+"cv": 0.443,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.556
+"appris": 0.473
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2939,7 +2806,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.233,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3521,40 +3388,40 @@
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-07T18:15"
+"at": "2026-12-07T23:20"
 },
 "Linkedin": {
 "ok": true,
-"message": "57 offres",
-"n": 57,
-"at": "2026-12-07T18:17"
+"message": "48 offres",
+"n": 48,
+"at": "2026-12-07T23:21"
 },
 "Indeed": {
 "ok": true,
 "message": "15 offres",
 "n": 15,
-"at": "2026-12-07T18:18"
+"at": "2026-12-07T23:22"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-07T18:18"
+"at": "2026-12-07T23:22"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-07T18:19"
+"at": "2026-12-07T23:23"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-07T18:19"
+"at": "2026-12-07T23:23"
 }
 },
-"updated": "2026-12-07T20:36:58+00:00",
+"updated": "2026-12-07T23:19:45+00:00",
 "apprentissage": {
 "n_avis": 14,
 "n_pos": 5,
@@ -3563,6 +3430,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-07T18:15:19+00:00",
-"last_added": 0
+"last_collect": "2026-12-07T23:19:45+00:00",
+"last_added": 1
 }
