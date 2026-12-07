@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.576
+"appris": 0.41
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -29,7 +29,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 79
+"score": 76
 },
 {
 "id": "indeed-501a1cefad48afd1",
@@ -50,7 +50,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.564
+"appris": 0.487
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -59,7 +59,7 @@
 "développement commercial",
 "commercial"
 ],
-"score": 78
+"score": 76
 },
 {
 "id": "linkedin-4482103218",
@@ -80,14 +80,14 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.556
+"appris": 0.491
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [
 "commercial"
 ],
-"score": 74
+"score": 72
 },
 {
 "id": "linkedin-4489087743",
@@ -108,41 +108,12 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.396
+"appris": 0.329
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "sales"
-],
-"score": 71
-},
-{
-"id": "linkedin-4485784358",
-"source": "linkedin",
-"title": "Stage Prévisionniste / Demand Planner H/F",
-"company": "Olyos Group",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4485784358",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 24.6,
-"fp": "8d72a74044a85e9b",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.573,
-"domaine": 0.865,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.614
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"demand planner",
-"prévisionniste"
 ],
 "score": 69
 },
@@ -166,7 +137,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.747
+"appris": 0.726
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -176,6 +147,35 @@
 "approvisionnements"
 ],
 "score": 68
+},
+{
+"id": "linkedin-4485784358",
+"source": "linkedin",
+"title": "Stage Prévisionniste / Demand Planner H/F",
+"company": "Olyos Group",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4485784358",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 24.6,
+"fp": "8d72a74044a85e9b",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.573,
+"domaine": 0.865,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.533
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"demand planner",
+"prévisionniste"
+],
+"score": 67
 },
 {
 "id": "indeed-95e9ba7669f0c337",
@@ -196,7 +196,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.745
+"appris": 0.721
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -232,7 +232,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.694
+"appris": 0.656
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -261,7 +261,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.521
+"appris": 0.475
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -269,7 +269,7 @@
 "commercial",
 "commerciale"
 ],
-"score": 56
+"score": 55
 },
 {
 "id": "hellowork-84186048",
@@ -290,7 +290,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.627
+"appris": 0.601
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -319,7 +319,7 @@
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.419
+"appris": 0.375
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -327,7 +327,7 @@
 "operations",
 "opérations"
 ],
-"score": 53
+"score": 52
 },
 {
 "id": "linkedin-4485786317",
@@ -348,7 +348,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.528
+"appris": 0.483
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -357,35 +357,6 @@
 "opérations"
 ],
 "score": 51
-},
-{
-"id": "indeed-55935db99473d069",
-"source": "indeed",
-"title": "Stage - Assistant directeur des opérations F/H",
-"company": "Sheraton Nice",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=55935db99473d069",
-"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Description du poste**\n------------------------\n\n**Sheraton Nice**\n\n**Envie d’un stage où chaque journée est différente et où vous serez au cœur de l’action ?**\n\nRejoignez notre équipe et plongez dans les coulisses de l’hôtellerie haut de gamme en assistant notre Direction dans la gestion quotidienne de l’hôtel !\n\nVos missions :\n\nÊtre le bras droit de la Direction et assurer un suivi efficace des dossiers administratifs.  \nCoordonner les projets et veiller à ce que tout roule comme sur des roulettes.  \nParticiper aux reportings et à l’analyse des performances de l’hôtel.  \nContribuer à la satisfaction client en apportant un service irréprochable.\n\nVotre profil :\n\n✔ Étudiant(e) en **hôtellerie**, **management** ou administration.  \n✔ **Organisé**(e), **réactif**(ve) et doté(e) d’un excellent **sens du relationnel**.  \n✔ À l’aise avec les outils bureautiques et les nouvelles technologies.  \n✔ **Bilingue anglais/français** (et si vous avez une autre langue dans votre poche, c’est encore mieux !).  \n✔ Curieux(se) et toujours partant(e) pour apprendre et relever de nouveaux défis.\n\nConditions du stage :\n\n* **Durée :** 6 mois\n* **Rémunération :** selon la législation en vigueur.\n* **Horaires :** flexibles, en fonction des besoins de l’hôtel.\n\nCe que nous vous offrons :\n\n* Un stage formateur et stimulant, au sein d’un hôtel de renommée internationale.\n* Une équipe dynamique et bienveillante, prête à partager son savoir-faire.\n* Une immersion dans l’univers de l’hôtellerie de luxe.\n* Une expérience enrichissante pour booster votre CV.\n\n  \n\n**Prêt(e) à embarquer dans l’aventure Sheraton Nice ?** Envoyez-nous votre candidature et venez vivre une expérience unique avec nous !",
-"date_posted": "2026-12-01",
-"contract": "fulltime",
-"distance_km": 0.0,
-"fp": "4907b4d1c32878f0",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.443,
-"domaine": 0.568,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.459
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [
-"operations",
-"opérations"
-],
-"score": 49
 },
 {
 "id": "hellowork-84260001",
@@ -406,7 +377,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.623
+"appris": 0.599
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -434,7 +405,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.641
+"appris": 0.633
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -442,6 +413,35 @@
 "logistique"
 ],
 "score": 49
+},
+{
+"id": "indeed-55935db99473d069",
+"source": "indeed",
+"title": "Stage - Assistant directeur des opérations F/H",
+"company": "Sheraton Nice",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=55935db99473d069",
+"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Description du poste**\n------------------------\n\n**Sheraton Nice**\n\n**Envie d’un stage où chaque journée est différente et où vous serez au cœur de l’action ?**\n\nRejoignez notre équipe et plongez dans les coulisses de l’hôtellerie haut de gamme en assistant notre Direction dans la gestion quotidienne de l’hôtel !\n\nVos missions :\n\nÊtre le bras droit de la Direction et assurer un suivi efficace des dossiers administratifs.  \nCoordonner les projets et veiller à ce que tout roule comme sur des roulettes.  \nParticiper aux reportings et à l’analyse des performances de l’hôtel.  \nContribuer à la satisfaction client en apportant un service irréprochable.\n\nVotre profil :\n\n✔ Étudiant(e) en **hôtellerie**, **management** ou administration.  \n✔ **Organisé**(e), **réactif**(ve) et doté(e) d’un excellent **sens du relationnel**.  \n✔ À l’aise avec les outils bureautiques et les nouvelles technologies.  \n✔ **Bilingue anglais/français** (et si vous avez une autre langue dans votre poche, c’est encore mieux !).  \n✔ Curieux(se) et toujours partant(e) pour apprendre et relever de nouveaux défis.\n\nConditions du stage :\n\n* **Durée :** 6 mois\n* **Rémunération :** selon la législation en vigueur.\n* **Horaires :** flexibles, en fonction des besoins de l’hôtel.\n\nCe que nous vous offrons :\n\n* Un stage formateur et stimulant, au sein d’un hôtel de renommée internationale.\n* Une équipe dynamique et bienveillante, prête à partager son savoir-faire.\n* Une immersion dans l’univers de l’hôtellerie de luxe.\n* Une expérience enrichissante pour booster votre CV.\n\n  \n\n**Prêt(e) à embarquer dans l’aventure Sheraton Nice ?** Envoyez-nous votre candidature et venez vivre une expérience unique avec nous !",
+"date_posted": "2026-12-01",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "4907b4d1c32878f0",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.443,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.4
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 48
 },
 {
 "id": "linkedin-4497522884",
@@ -462,7 +462,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.507
+"appris": 0.438
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -471,7 +471,7 @@
 "sourcing",
 "international"
 ],
-"score": 49
+"score": 48
 },
 {
 "id": "indeed-79c1a1437d9f6845",
@@ -492,7 +492,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.535
+"appris": 0.488
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -521,7 +521,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.466
+"appris": 0.439
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -550,7 +550,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.46
+"appris": 0.465
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -582,7 +582,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.633
+"appris": 0.64
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -590,36 +590,7 @@
 "adv",
 "export"
 ],
-"score": 40
-},
-{
-"id": "linkedin-4487021917",
-"source": "linkedin",
-"title": "Stage – Technicien – Data Analyst et Amélioration Continue – (H/F)",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4487021917",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la\n**Direction**\n**OPS-F**\n, vous intégrerez le\n**Competence Center**\n**Industry,**\ncomposé d’une équipe de 130 personnes\n**.**\nDans le cadre de vos missions, vous serez en charge de\n**participer à divers chantiers d’amélioration continue dans nos entités industrielles**\n: l’élaboration de la documentation de production, la planification des activités à long/moyen/court terme, la gestion magasin, les approvisionnements et la mesure de performance des différentes activités.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Fournir des tableaux de bord informatisés, constitués en allant chercher des données dans différents outils, bases de données, fichiers variés. Ceci afin que les personnes en charge d’activités puissent se concentrer sur l’exploitation des indicateurs ainsi agrégés, et accélérer/ faciliter la prise de décision.\n* Le travail à mener ira de la phase consistant à capter le besoin de l’utilisateur final, jusqu’à la mise en production des tableaux de bord, en passant par l’analyse et conception de la solution, qui s’appuiera sur des outils informatiques de type Dataiku et Microsoft PowerBI.\n\nLe travail se fera au sein d’une petite équipe, nécessitant de travailler de façon concertée et organisée autour de jalons à tenir\n**.**\n**Votre profil**\n**Stage – Technicien – Data Analyst et Amélioration Continue – (H/F)**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+2/3**\nà dominante\n**Informatique ou Mathématique,**\navec éventuellement une spécialisation en\n**analyse de données,**\nvous recherchez un\n**stage**\nd’une durée de\n**4 mois ?**\n\n* Vous avez des connaissances générales en Informatique ou Génie Industriel ?\n* Vous avez des compétences significatives en Programmation Python, Flux de données, Bases de Données, Data management ?\n* Vous avez un fort intérêt pour l’amélioration d’une entité industrielle et la construction d’outils informatiques en support à des équipes de non-informaticiens ?\n* Votre niveau d’anglais vous permet de lire, comprendre, échanger et rédiger avec des termes techniques ?\n\nVous savez faire preuve de\n**rigueur**\n, d’une bonne\n**capacité d’analyse**\net de\n**synthèse**\n?\n  \n  \nVous êtes\n**force de proposition**\n, doté d’un\n**bon relationnel**\net vous avez une bonne\n**communication**\n?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-11-25",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "8159d3aa1f1a7b08",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.914,
-"domaine": 0.405,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.531
-},
-"duree_txt": "4 mois",
-"debut_txt": "",
-"mots": [
-"approvisionnements",
-"flux"
-],
-"score": 40
+"score": 41
 },
 {
 "id": "linkedin-4497859969",
@@ -640,13 +611,42 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.637
+"appris": 0.646
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "adv",
 "export"
+],
+"score": 41
+},
+{
+"id": "linkedin-4487021917",
+"source": "linkedin",
+"title": "Stage – Technicien – Data Analyst et Amélioration Continue – (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4487021917",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la\n**Direction**\n**OPS-F**\n, vous intégrerez le\n**Competence Center**\n**Industry,**\ncomposé d’une équipe de 130 personnes\n**.**\nDans le cadre de vos missions, vous serez en charge de\n**participer à divers chantiers d’amélioration continue dans nos entités industrielles**\n: l’élaboration de la documentation de production, la planification des activités à long/moyen/court terme, la gestion magasin, les approvisionnements et la mesure de performance des différentes activités.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Fournir des tableaux de bord informatisés, constitués en allant chercher des données dans différents outils, bases de données, fichiers variés. Ceci afin que les personnes en charge d’activités puissent se concentrer sur l’exploitation des indicateurs ainsi agrégés, et accélérer/ faciliter la prise de décision.\n* Le travail à mener ira de la phase consistant à capter le besoin de l’utilisateur final, jusqu’à la mise en production des tableaux de bord, en passant par l’analyse et conception de la solution, qui s’appuiera sur des outils informatiques de type Dataiku et Microsoft PowerBI.\n\nLe travail se fera au sein d’une petite équipe, nécessitant de travailler de façon concertée et organisée autour de jalons à tenir\n**.**\n**Votre profil**\n**Stage – Technicien – Data Analyst et Amélioration Continue – (H/F)**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+2/3**\nà dominante\n**Informatique ou Mathématique,**\navec éventuellement une spécialisation en\n**analyse de données,**\nvous recherchez un\n**stage**\nd’une durée de\n**4 mois ?**\n\n* Vous avez des connaissances générales en Informatique ou Génie Industriel ?\n* Vous avez des compétences significatives en Programmation Python, Flux de données, Bases de Données, Data management ?\n* Vous avez un fort intérêt pour l’amélioration d’une entité industrielle et la construction d’outils informatiques en support à des équipes de non-informaticiens ?\n* Votre niveau d’anglais vous permet de lire, comprendre, échanger et rédiger avec des termes techniques ?\n\nVous savez faire preuve de\n**rigueur**\n, d’une bonne\n**capacité d’analyse**\net de\n**synthèse**\n?\n  \n  \nVous êtes\n**force de proposition**\n, doté d’un\n**bon relationnel**\net vous avez une bonne\n**communication**\n?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-11-25",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "8159d3aa1f1a7b08",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.914,
+"domaine": 0.405,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.504
+},
+"duree_txt": "4 mois",
+"debut_txt": "",
+"mots": [
+"approvisionnements",
+"flux"
 ],
 "score": 40
 },
@@ -669,7 +669,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.636
+"appris": 0.647
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -697,14 +697,14 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.639
+"appris": 0.65
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "commerciale"
 ],
-"score": 38
+"score": 39
 },
 {
 "id": "linkedin-4447420897",
@@ -725,7 +725,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.338
+"appris": 0.327
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -753,7 +753,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.452
+"appris": 0.421
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -786,7 +786,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.48
+"appris": 0.451
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -821,7 +821,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.508
+"appris": 0.501
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -847,7 +847,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.618
+"appris": 0.622
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -855,34 +855,6 @@
 "planification"
 ],
 "score": 35
-},
-{
-"id": "linkedin-4486055933",
-"source": "linkedin",
-"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486055933",
-"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "c889be5c25c62cf9",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.565,
-"domaine": 0.274,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.439
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
-],
-"score": 34
 },
 {
 "id": "linkedin-4486071605",
@@ -903,7 +875,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.5
+"appris": 0.486
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -931,7 +903,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.307
+"appris": 0.299
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -939,6 +911,34 @@
 "vente"
 ],
 "score": 34
+},
+{
+"id": "linkedin-4486055933",
+"source": "linkedin",
+"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486055933",
+"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "c889be5c25c62cf9",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.565,
+"domaine": 0.274,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.414
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"trade"
+],
+"score": 33
 },
 {
 "id": "linkedin-4488828619",
@@ -959,7 +959,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.385
+"appris": 0.374
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -989,7 +989,7 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.355
+"appris": 0.332
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -1017,7 +1017,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.414
+"appris": 0.401
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -1043,7 +1043,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.457
+"appris": 0.449
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1069,7 +1069,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.454
+"appris": 0.432
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -1097,7 +1097,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.409
+"appris": 0.412
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1125,7 +1125,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.493
+"appris": 0.495
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1157,7 +1157,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.429
+"appris": 0.425
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1183,7 +1183,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.462
+"appris": 0.466
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1209,7 +1209,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.458
+"appris": 0.457
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1235,7 +1235,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.337
+"appris": 0.34
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1263,7 +1263,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.471
+"appris": 0.481
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1289,7 +1289,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.476
+"appris": 0.461
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1315,7 +1315,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.471
+"appris": 0.461
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1341,7 +1341,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.262
+"appris": 0.265
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1369,12 +1369,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.383
+"appris": 0.387
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 28
+"score": 29
 },
 {
 "id": "linkedin-4494427640",
@@ -1395,12 +1395,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.44
+"appris": 0.451
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 28
+"score": 29
 },
 {
 "id": "indeed-25b810b2c193799f",
@@ -1421,12 +1421,12 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.444
+"appris": 0.458
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
 "mots": [],
-"score": 28
+"score": 29
 },
 {
 "id": "indeed-03c4c5fed49706fc",
@@ -1447,7 +1447,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.459
+"appris": 0.465
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1473,12 +1473,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.443
+"appris": 0.459
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 27
+"score": 28
 },
 {
 "id": "indeed-f4fb11a3eaa99056",
@@ -1499,7 +1499,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.349
+"appris": 0.331
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1525,7 +1525,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.327
+"appris": 0.345
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -1553,7 +1553,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.356
+"appris": 0.342
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1579,7 +1579,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.447
+"appris": 0.455
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1605,7 +1605,59 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.472
+"appris": 0.477
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "linkedin-4492468314",
+"source": "linkedin",
+"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+"company": "Sopra Steria",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492468314",
+"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
+"date_posted": "2026-11-30",
+"contract": "fulltime",
+"distance_km": 16.0,
+"fp": "919861fb95b1a9e5",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.675,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.428
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "linkedin-4498098912",
+"source": "linkedin",
+"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
+"company": "Fayat Énergie Services Grands Projets",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498098912",
+"description": "La Division FAYAT ÉNERGIE SERVICES, acteur majeur de la transition énergétique et digitale est la division énergie et digitale du Groupe FAYAT, et accompagne depuis plus de 30 ans les entreprises, territoires, villes et industries dans leur transition énergétique et numérique.Elle propose des solutions complètes de conception, d'installation et d'exploitation dans les domaines du génie électrique, du génie thermique, des solutions digitales et de l'automatisme.Avec 5 000 collaborateurs répartis sur plus de 100 sites en France, FAYAT ÉNERGIE SERVICES s'appuie sur la proximité, la réactivité et une expertise reconnue pour répondre aux besoins des marchés tertiaire, infrastructures d'énergie, industriel, environnemental et du transport.\n  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.Comment anticiper les risques financiers ? Comment optimiser la rentabilité d'un projet ? Comment transformer les données en décisions stratégiques ?C'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES Grands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec les responsables d'affaires et les équipes opérationnelles, tu découvriras comment se pilote la performance économique d'un projet, de son lancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n- Participer au suivi financier des projets : budgets, dépenses engagées, chiffre d'affaires et marges.- Analyser les écarts entre les prévisions et les résultats réels.- Suivre l'avancement des affaires et leur rentabilité.- Identifier les risques financiers et les opportunités d'optimisation.\n  \nPiloter et anticiper les résultats du projet\n  \n- Contribuer à l'élaboration et à l'actualisation des budgets d'affaires.- Participer aux revues d'affaires avec les équipes opérationnelles.- Construire et suivre les indicateurs clés : coûts, marges, avancement et prévisions à terminaison.- Accompagner les responsables d'affaires dans l'analyse de leurs résultats et l'anticipation des dérives.\n  \nOptimiser le pilotage financier des projets\n  \n- Participer à l'amélioration des tableaux de bord de suivi des affaires.- Contribuer à la fiabilisation des données financières et opérationnelles.- Proposer des solutions pour simplifier et automatiser les outils de reporting.- Identifier des pistes d'amélioration pour renforcer la maîtrise des coûts et la rentabilité des projets.\n  \n  \n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de master universitaire, tu te spécialises en finance, contrôle de gestion, audit ou management de la performance.Tu possèdes un esprit analytique, tu apprécies les problématiques complexes et tu souhaites évoluer dans un environnement où la finance est directement connectée aux enjeux opérationnels.\n  \n  \n  \nPourquoi nous rejoindre ?- Un tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en intégrant notre parcours Ingénieur débutant (5 000 collaborateurs - 962MEUR de CA)- Une vision 360° du métier de chef de projet- Une montée en compétences rapide, encadrée par un tuteur expérimenté- La découverte des différentes phases de pilotage d'un chantier avec de multiples acteurs- Un tremplin vers un CDI dans la Division\n  \n  \n  \n  \n  \nRef 31873644",
+"date_posted": "2026-12-07",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "c37a0c0e3333e415",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.932,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.435
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1631,65 +1683,13 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.256
+"appris": 0.243
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
 "mots": [
 "approvisionnement"
 ],
-"score": 26
-},
-{
-"id": "linkedin-4492468314",
-"source": "linkedin",
-"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-"company": "Sopra Steria",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4492468314",
-"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
-"date_posted": "2026-11-30",
-"contract": "fulltime",
-"distance_km": 16.0,
-"fp": "919861fb95b1a9e5",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.675,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.429
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 26
-},
-{
-"id": "linkedin-4498098912",
-"source": "linkedin",
-"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
-"company": "Fayat Énergie Services Grands Projets",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498098912",
-"description": "La Division FAYAT ÉNERGIE SERVICES, acteur majeur de la transition énergétique et digitale est la division énergie et digitale du Groupe FAYAT, et accompagne depuis plus de 30 ans les entreprises, territoires, villes et industries dans leur transition énergétique et numérique.Elle propose des solutions complètes de conception, d'installation et d'exploitation dans les domaines du génie électrique, du génie thermique, des solutions digitales et de l'automatisme.Avec 5 000 collaborateurs répartis sur plus de 100 sites en France, FAYAT ÉNERGIE SERVICES s'appuie sur la proximité, la réactivité et une expertise reconnue pour répondre aux besoins des marchés tertiaire, infrastructures d'énergie, industriel, environnemental et du transport.\n  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.Comment anticiper les risques financiers ? Comment optimiser la rentabilité d'un projet ? Comment transformer les données en décisions stratégiques ?C'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES Grands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec les responsables d'affaires et les équipes opérationnelles, tu découvriras comment se pilote la performance économique d'un projet, de son lancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n- Participer au suivi financier des projets : budgets, dépenses engagées, chiffre d'affaires et marges.- Analyser les écarts entre les prévisions et les résultats réels.- Suivre l'avancement des affaires et leur rentabilité.- Identifier les risques financiers et les opportunités d'optimisation.\n  \nPiloter et anticiper les résultats du projet\n  \n- Contribuer à l'élaboration et à l'actualisation des budgets d'affaires.- Participer aux revues d'affaires avec les équipes opérationnelles.- Construire et suivre les indicateurs clés : coûts, marges, avancement et prévisions à terminaison.- Accompagner les responsables d'affaires dans l'analyse de leurs résultats et l'anticipation des dérives.\n  \nOptimiser le pilotage financier des projets\n  \n- Participer à l'amélioration des tableaux de bord de suivi des affaires.- Contribuer à la fiabilisation des données financières et opérationnelles.- Proposer des solutions pour simplifier et automatiser les outils de reporting.- Identifier des pistes d'amélioration pour renforcer la maîtrise des coûts et la rentabilité des projets.\n  \n  \n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de master universitaire, tu te spécialises en finance, contrôle de gestion, audit ou management de la performance.Tu possèdes un esprit analytique, tu apprécies les problématiques complexes et tu souhaites évoluer dans un environnement où la finance est directement connectée aux enjeux opérationnels.\n  \n  \n  \nPourquoi nous rejoindre ?- Un tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en intégrant notre parcours Ingénieur débutant (5 000 collaborateurs - 962MEUR de CA)- Une vision 360° du métier de chef de projet- Une montée en compétences rapide, encadrée par un tuteur expérimenté- La découverte des différentes phases de pilotage d'un chantier avec de multiples acteurs- Un tremplin vers un CDI dans la Division\n  \n  \n  \n  \n  \nRef 31873644",
-"date_posted": "2026-12-07",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "c37a0c0e3333e415",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.932,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.423
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
 "score": 26
 },
 {
@@ -1711,7 +1711,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.33
+"appris": 0.35
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -1737,7 +1737,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.389
+"appris": 0.392
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1763,7 +1763,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.422
+"appris": 0.414
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1789,7 +1789,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.371
+"appris": 0.374
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -1822,7 +1822,7 @@
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 24
+"score": 25
 },
 {
 "id": "linkedin-4488139978",
@@ -1843,7 +1843,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.436
+"appris": 0.438
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1869,9 +1869,35 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.36
+"appris": 0.355
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 24
+},
+{
+"id": "linkedin-4478785968",
+"source": "linkedin",
+"title": "STAGE -  Ingénieur Développement logiciel F/H",
+"company": "Thales",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4478785968",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 21.8,
+"fp": "88b7f092d3148cf8",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.688,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.431
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 24
@@ -1895,7 +1921,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.334
+"appris": 0.346
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1921,35 +1947,9 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.386
+"appris": 0.39
 },
 "duree_txt": "1 à 4 mois",
-"debut_txt": "",
-"mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4478785968",
-"source": "linkedin",
-"title": "STAGE -  Ingénieur Développement logiciel F/H",
-"company": "Thales",
-"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4478785968",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 21.8,
-"fp": "88b7f092d3148cf8",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.688,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.428
-},
-"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 23
@@ -1973,38 +1973,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.4
+"appris": 0.41
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
-},
-{
-"id": "linkedin-4499227909",
-"source": "linkedin",
-"title": "Stage - Chargé(e) de CRM et Projets Marketing",
-"company": "TRAINSWEATEAT",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4499227909",
-"description": "",
-"date_posted": "2026-12-07",
-"contract": "",
-"distance_km": 0.0,
-"fp": "123b4defa66f20e4",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.663,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.368
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 22
+"score": 23
 },
 {
 "id": "indeed-2ad974126d93b642",
@@ -2025,9 +1999,35 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.364
+"appris": 0.379
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 23
+},
+{
+"id": "linkedin-4499227909",
+"source": "linkedin",
+"title": "Stage - Chargé(e) de CRM et Projets Marketing",
+"company": "TRAINSWEATEAT",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4499227909",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 0.0,
+"fp": "123b4defa66f20e4",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.663,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.362
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 22
@@ -2051,12 +2051,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.382
+"appris": 0.373
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 22
 },
 {
 "id": "linkedin-4464306037",
@@ -2077,7 +2077,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.405
+"appris": 0.415
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2103,7 +2103,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.396
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2129,7 +2129,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.359
+"appris": 0.354
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2155,12 +2155,12 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.269
+"appris": 0.27
 },
 "duree_txt": "",
 "debut_txt": "novembre",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "linkedin-4495807222",
@@ -2181,12 +2181,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.39
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "linkedin-4494449971",
@@ -2207,12 +2207,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.383
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "linkedin-4495548256",
@@ -2233,7 +2233,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.372
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2259,12 +2259,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.398
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 20
 },
 {
 "id": "linkedin-4496366298",
@@ -2285,12 +2285,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.381
+"appris": 0.39
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 20
 },
 {
 "id": "linkedin-4481247328",
@@ -2311,38 +2311,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.381
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4488757842",
-"source": "linkedin",
-"title": "Stage Finance (H/F)",
-"company": "Four Seasons",
-"location": "Saint-Jean-Cap-Ferrat, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4488757842",
-"description": "**About Four Seasons**\nFour Seasons is powered by our people. We are a collective of individuals who crave to become better, to push ourselves to new heights and to treat each other as we wish to be treated in return. Our team members around the world create amazing experiences for our guests, residents, and partners through a commitment to luxury with genuine heart. We know that the best way to enable our people to deliver these exceptional guest experiences is through a world-class employee experience and company culture.\n  \n  \nAt Four Seasons, we believe in recognizing a familiar face, welcoming a new one and treating everyone we meet the way we would want to be treated ourselves. Whether you work with us, stay with us, live with us or discover with us, we believe our purpose is to create impressions that will stay with you for a lifetime. It comes from our belief that life is richer when we truly connect to the people and the world around us.\n  \n  \n**About the location:**\nTimeless elegance and iconic glamour on the Côte d'Azur. With a guestbook signed by everyone from Elizabeth Taylor to Winston Churchill and an enviable perch overlooking the Mediterranean Sea, the palatial spread of the Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel has been the epitome of Côte d’Azur chic for more than a century. Today, sumptuous rooms with views from Nice to Monaco, Michelin-starred Provençal and Mediterranean cuisine and a lively pool club keep this landmark hotel at the forefront of Riviera life.\n  \n  \nDans le cadre de notre développement, nous recherchons un(e) Stagiaire Finance (H/F) motivé(e), rigoureux(se) et passionné(e) par l’univers de l’hôtellerie de luxe.\n  \n  \nVous êtes à la recherche d’un stage de fin d’études et avez déjà acquis une première expérience en finance, comptabilité ou contrôle de gestion, idéalement dans le secteur de l’hôtellerie. Vous souhaitez découvrir le fonctionnement financier d’un Palace de renommée internationale et évoluer au sein du groupe Four Seasons.\n  \n  \n**Votre Rôle**\nAu sein du département Finance, vous accompagnerez l’équipe dans ses activités quotidiennes et participerez activement au suivi financier de l’établissement. Votre polyvalence, votre sens de l’organisation et votre esprit d’analyse vous permettront d’intervenir sur plusieurs domaines clés.\n  \n  \n**Vos Missions**\nPôles Comptabilités Fournisseurs\n  \n  \n\n* La saisie et règlement des factures.\n* Le classement et archivage des pièces comptables.\n* La participation active aux clôtures mensuelles.\n* Le rapprochement des factures fournisseurs avec les bons de commande et les bon de livraison.\n* La saisie des factures fournisseurs dans le logiciel comptable suivant la nature de la charge.\n\nPôle Comptabilité Générale\n  \n  \n\n* La saisie des pièces de caisse.\n* La gestion des notes de frais.\n* La réconciliation des encaissements en cartes de crédit.\n* Les rapprochements bancaires.\n* Le suivi et traitements des offerts et voids Pôle Income Audit.\n* La liaison avec les services opérationnels pour le suivi des comptes clients et les encaissements.\n* La garantie du bon suivi des encours clients.\n\nPôle Income Audit\n  \n  \n\n* La liaison avec les services opérationnels pour le suivi des comptes clients et les encaissements.\n* La garantie du bon suivi des encours clients.\n\n**Profil Recherché**\n\n* Étudiant(e) en école de commerce ou de management hôtelier.\n* Connaissance de l’hôtellerie de luxe\n* Autonomie, Rigueur, précision, organisation et attention aux détails\n* Capacités d'analyse et de rédaction\n* Excellente Maîtrise du Pack Office notamment Excel\n* Maîtrise du français et de l’anglais (écrit et oral)\n\nVotre motivation, votre enthousiasme et votre sens de l’excellence feront toute la différence !\n  \n  \nRejoignez l’équipe prestigieuse du Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, et découvrez une carrière où le luxe rime avec excellence.\n  \n  \nEn tant que membre de notre famille Four Seasons, vous bénéficiez de nombreux avantages :\n  \n  \n🎓\n**Évolution de carrière :**\nProfitez des opportunités d’évolution au sein de l’un des plus grands groupes hôteliers au monde.\n  \n  \n🌟\n**Nuitées découvertes :**\nVivez l'expérience unique de nuitées gratuites ou de tarifs préférentiels dans les établissements du groupe (sous condition d’ancienneté).\n  \n  \n**🏘 Possibilité de logement :**\nSimplifiez votre quotidien avec un logement à proximité de votre lieu de travail (disponible selon profil et type de contrat).\n  \n  \n🩹\n**Mutuelle d'entreprise à 100% :**\nRestez serein avec une couverture santé complète, entièrement prise en charge par l'entreprise, lors de votre contrat.\n  \n  \n💰\n**13ème mois & primes :**\nBénéficiez d’un 13ème mois sous conditions d'ancienneté., ainsi que de primes d'intéressement, de participation et de cooptation.\n  \n  \n👔\n**Uniforme fourni et entretenu :**\nConcentrez-vous sur votre travail, nous nous occupons de votre uniforme.\n  \n  \n🚗\n**Stationnement gratuit :**\nGarez-vous facilement à proximité de l'hôtel.\n  \n  \n🍽️\n**Repas de qualité :**\nSavourez des repas gourmands dans notre restaurant du personnel.\n  \n  \nRejoindre le Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, c'est bien plus qu'un simple emploi. C'est intégrer une maison d'excellence, où chaque détail compte, et où votre bien-être est notre priorité.\n  \n  \nÀ bientôt parmi nous !",
-"date_posted": "2026-11-29",
-"contract": "fulltime",
-"distance_km": 5.5,
-"fp": "49d09f8cd703f58e",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.314,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.382
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
+"score": 20
 },
 {
 "id": "linkedin-4483198388",
@@ -2363,7 +2337,33 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.386
+"appris": 0.396
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4488757842",
+"source": "linkedin",
+"title": "Stage Finance (H/F)",
+"company": "Four Seasons",
+"location": "Saint-Jean-Cap-Ferrat, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4488757842",
+"description": "**About Four Seasons**\nFour Seasons is powered by our people. We are a collective of individuals who crave to become better, to push ourselves to new heights and to treat each other as we wish to be treated in return. Our team members around the world create amazing experiences for our guests, residents, and partners through a commitment to luxury with genuine heart. We know that the best way to enable our people to deliver these exceptional guest experiences is through a world-class employee experience and company culture.\n  \n  \nAt Four Seasons, we believe in recognizing a familiar face, welcoming a new one and treating everyone we meet the way we would want to be treated ourselves. Whether you work with us, stay with us, live with us or discover with us, we believe our purpose is to create impressions that will stay with you for a lifetime. It comes from our belief that life is richer when we truly connect to the people and the world around us.\n  \n  \n**About the location:**\nTimeless elegance and iconic glamour on the Côte d'Azur. With a guestbook signed by everyone from Elizabeth Taylor to Winston Churchill and an enviable perch overlooking the Mediterranean Sea, the palatial spread of the Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel has been the epitome of Côte d’Azur chic for more than a century. Today, sumptuous rooms with views from Nice to Monaco, Michelin-starred Provençal and Mediterranean cuisine and a lively pool club keep this landmark hotel at the forefront of Riviera life.\n  \n  \nDans le cadre de notre développement, nous recherchons un(e) Stagiaire Finance (H/F) motivé(e), rigoureux(se) et passionné(e) par l’univers de l’hôtellerie de luxe.\n  \n  \nVous êtes à la recherche d’un stage de fin d’études et avez déjà acquis une première expérience en finance, comptabilité ou contrôle de gestion, idéalement dans le secteur de l’hôtellerie. Vous souhaitez découvrir le fonctionnement financier d’un Palace de renommée internationale et évoluer au sein du groupe Four Seasons.\n  \n  \n**Votre Rôle**\nAu sein du département Finance, vous accompagnerez l’équipe dans ses activités quotidiennes et participerez activement au suivi financier de l’établissement. Votre polyvalence, votre sens de l’organisation et votre esprit d’analyse vous permettront d’intervenir sur plusieurs domaines clés.\n  \n  \n**Vos Missions**\nPôles Comptabilités Fournisseurs\n  \n  \n\n* La saisie et règlement des factures.\n* Le classement et archivage des pièces comptables.\n* La participation active aux clôtures mensuelles.\n* Le rapprochement des factures fournisseurs avec les bons de commande et les bon de livraison.\n* La saisie des factures fournisseurs dans le logiciel comptable suivant la nature de la charge.\n\nPôle Comptabilité Générale\n  \n  \n\n* La saisie des pièces de caisse.\n* La gestion des notes de frais.\n* La réconciliation des encaissements en cartes de crédit.\n* Les rapprochements bancaires.\n* Le suivi et traitements des offerts et voids Pôle Income Audit.\n* La liaison avec les services opérationnels pour le suivi des comptes clients et les encaissements.\n* La garantie du bon suivi des encours clients.\n\nPôle Income Audit\n  \n  \n\n* La liaison avec les services opérationnels pour le suivi des comptes clients et les encaissements.\n* La garantie du bon suivi des encours clients.\n\n**Profil Recherché**\n\n* Étudiant(e) en école de commerce ou de management hôtelier.\n* Connaissance de l’hôtellerie de luxe\n* Autonomie, Rigueur, précision, organisation et attention aux détails\n* Capacités d'analyse et de rédaction\n* Excellente Maîtrise du Pack Office notamment Excel\n* Maîtrise du français et de l’anglais (écrit et oral)\n\nVotre motivation, votre enthousiasme et votre sens de l’excellence feront toute la différence !\n  \n  \nRejoignez l’équipe prestigieuse du Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, et découvrez une carrière où le luxe rime avec excellence.\n  \n  \nEn tant que membre de notre famille Four Seasons, vous bénéficiez de nombreux avantages :\n  \n  \n🎓\n**Évolution de carrière :**\nProfitez des opportunités d’évolution au sein de l’un des plus grands groupes hôteliers au monde.\n  \n  \n🌟\n**Nuitées découvertes :**\nVivez l'expérience unique de nuitées gratuites ou de tarifs préférentiels dans les établissements du groupe (sous condition d’ancienneté).\n  \n  \n**🏘 Possibilité de logement :**\nSimplifiez votre quotidien avec un logement à proximité de votre lieu de travail (disponible selon profil et type de contrat).\n  \n  \n🩹\n**Mutuelle d'entreprise à 100% :**\nRestez serein avec une couverture santé complète, entièrement prise en charge par l'entreprise, lors de votre contrat.\n  \n  \n💰\n**13ème mois & primes :**\nBénéficiez d’un 13ème mois sous conditions d'ancienneté., ainsi que de primes d'intéressement, de participation et de cooptation.\n  \n  \n👔\n**Uniforme fourni et entretenu :**\nConcentrez-vous sur votre travail, nous nous occupons de votre uniforme.\n  \n  \n🚗\n**Stationnement gratuit :**\nGarez-vous facilement à proximité de l'hôtel.\n  \n  \n🍽️\n**Repas de qualité :**\nSavourez des repas gourmands dans notre restaurant du personnel.\n  \n  \nRejoindre le Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel, c'est bien plus qu'un simple emploi. C'est intégrer une maison d'excellence, où chaque détail compte, et où votre bien-être est notre priorité.\n  \n  \nÀ bientôt parmi nous !",
+"date_posted": "2026-11-29",
+"contract": "fulltime",
+"distance_km": 5.5,
+"fp": "49d09f8cd703f58e",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.314,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.383
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2389,7 +2389,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.322
+"appris": 0.317
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2415,12 +2415,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.396
+"appris": 0.428
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 18
+"score": 19
 },
 {
 "id": "linkedin-4494629465",
@@ -2441,12 +2441,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.437
+"appris": 0.468
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 18
+"score": 19
 },
 {
 "id": "linkedin-4495599373",
@@ -2467,7 +2467,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.367
+"appris": 0.371
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2493,7 +2493,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.383
+"appris": 0.38
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2519,7 +2519,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.323
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2545,38 +2545,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.295
+"appris": 0.34
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
-},
-{
-"id": "linkedin-4496793684",
-"source": "linkedin",
-"title": "Stagiaire -  Assistant(e) Commercial(e)",
-"company": "Le Domaine du Mas de Pierre",
-"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496793684",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 11.6,
-"fp": "601bfee628c328a5",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.384,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.271
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "linkedin-4496722126",
@@ -2597,12 +2571,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.38
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "linkedin-4479645491",
@@ -2623,12 +2597,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.391
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "linkedin-4479647352",
@@ -2649,12 +2623,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.425
+"appris": 0.45
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "hellowork-83675345",
@@ -2675,12 +2649,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.505
+"appris": 0.549
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 18
 },
 {
 "id": "hellowork-85271490",
@@ -2701,7 +2675,85 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.5
+"appris": 0.551
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
+},
+{
+"id": "hellowork-85527221",
+"source": "hellowork",
+"title": "Stage - Développeur Fullstack H/F",
+"company": "AIR FRANCE",
+"location": "Valbonne - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85527221.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 21.8,
+"fp": "9bd697c3839faf59",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.071,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.572
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
+},
+{
+"id": "hellowork-85697637",
+"source": "hellowork",
+"title": "Stage 2027 - Assistant Chargé de Formation H/F",
+"company": "CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85697637.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "5a2a4d937c971ae4",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.082,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.537
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
+},
+{
+"id": "linkedin-4496793684",
+"source": "linkedin",
+"title": "Stagiaire -  Assistant(e) Commercial(e)",
+"company": "Le Domaine du Mas de Pierre",
+"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496793684",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 11.6,
+"fp": "601bfee628c328a5",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.384,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.272
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2727,64 +2779,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.31
+"appris": 0.319
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 16
-},
-{
-"id": "hellowork-85527221",
-"source": "hellowork",
-"title": "Stage - Développeur Fullstack H/F",
-"company": "AIR FRANCE",
-"location": "Valbonne - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85527221.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 21.8,
-"fp": "9bd697c3839faf59",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.071,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.52
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4495523738",
-"source": "linkedin",
-"title": "Stagiaire -  Agent(e) de Réservation.",
-"company": "Le Domaine du Mas de Pierre",
-"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4495523738",
-"description": "",
-"date_posted": "2026-11-26",
-"contract": "",
-"distance_km": 11.6,
-"fp": "ead6f4c8fa9f2523",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.268,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.278
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
+"score": 17
 },
 {
 "id": "linkedin-4496624589",
@@ -2805,7 +2805,137 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.332
+"appris": 0.355
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "linkedin-4473344907",
+"source": "linkedin",
+"title": "Stage: Ingénieur Logiciel Cloud / Agentic AI F/H",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4473344907",
+"description": "",
+"date_posted": "2026-12-05",
+"contract": "",
+"distance_km": 24.6,
+"fp": "845d1634fcdee1ba",
+"first_seen": "2026-12-05T22:58:06+00:00",
+"parts": {
+"cv": 0.174,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.423
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "hellowork-85650834",
+"source": "hellowork",
+"title": "Stage Pfe - Ingénieur Travaux H/F",
+"company": "Groupe NGE",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85650834.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "872cfa79d769cb83",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.012,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.555
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "hellowork-85722965",
+"source": "hellowork",
+"title": "Ingénieur en Topographie Stage H/F",
+"company": "SOCOTEC",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85722965.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "133f2fc1bc3d2be6",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.0,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.543
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "hellowork-85736848",
+"source": "hellowork",
+"title": "Stage - Assistant Ingénieur Scrum Master H/F",
+"company": "Schneider Electric",
+"location": "Carros - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85736848.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 11.4,
+"fp": "de0a0544eb30081f",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.018,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.536
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
+},
+{
+"id": "linkedin-4495523738",
+"source": "linkedin",
+"title": "Stagiaire -  Agent(e) de Réservation.",
+"company": "Le Domaine du Mas de Pierre",
+"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4495523738",
+"description": "",
+"date_posted": "2026-11-26",
+"contract": "",
+"distance_km": 11.6,
+"fp": "ead6f4c8fa9f2523",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.268,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.302
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2831,59 +2961,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.369
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "hellowork-85697637",
-"source": "hellowork",
-"title": "Stage 2027 - Assistant Chargé de Formation H/F",
-"company": "CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85697637.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "5a2a4d937c971ae4",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.082,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.493
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4473344907",
-"source": "linkedin",
-"title": "Stage: Ingénieur Logiciel Cloud / Agentic AI F/H",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4473344907",
-"description": "",
-"date_posted": "2026-12-05",
-"contract": "",
-"distance_km": 24.6,
-"fp": "845d1634fcdee1ba",
-"first_seen": "2026-12-05T22:58:06+00:00",
-"parts": {
-"cv": 0.174,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.41
+"appris": 0.372
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2909,64 +2987,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.409
+"appris": 0.423
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 15
-},
-{
-"id": "hellowork-85650834",
-"source": "hellowork",
-"title": "Stage Pfe - Ingénieur Travaux H/F",
-"company": "Groupe NGE",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85650834.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "872cfa79d769cb83",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.012,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.504
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
-},
-{
-"id": "linkedin-4489466239",
-"source": "linkedin",
-"title": "Stage Boutique Noël",
-"company": "Guerlain",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4489466239",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 0.0,
-"fp": "c347eae7395bf63f",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.247,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.208
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
+"score": 16
 },
 {
 "id": "linkedin-4478477642",
@@ -2987,7 +3013,86 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.324
+"appris": 0.352
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
+"id": "hellowork-84284252",
+"source": "hellowork",
+"title": "Stagiaire Chef de Secteur - Nice 06 H/F",
+"company": "Lactalis",
+"location": "06 - Recrutement par Lactalis",
+"url": "https://www.hellowork.com/fr-fr/emplois/84284252.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": null,
+"fp": "9ba90e228ef03a17",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.042,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.468
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
+"id": "hellowork-85944825",
+"source": "hellowork",
+"title": "Stage - Assistant Ingénieur d'Affaires H/F",
+"company": "Bassetti",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85944825.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "064ce834f3c4f534",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.025,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.502
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16,
+"autres_sources": []
+},
+{
+"id": "linkedin-4489466239",
+"source": "linkedin",
+"title": "Stage Boutique Noël",
+"company": "Guerlain",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4489466239",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 0.0,
+"fp": "c347eae7395bf63f",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.247,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.214
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3013,7 +3118,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.321
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3039,112 +3144,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.296
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
-},
-{
-"id": "hellowork-84284252",
-"source": "hellowork",
-"title": "Stagiaire Chef de Secteur - Nice 06 H/F",
-"company": "Lactalis",
-"location": "06 - Recrutement par Lactalis",
-"url": "https://www.hellowork.com/fr-fr/emplois/84284252.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "9ba90e228ef03a17",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.042,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.409
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
-},
-{
-"id": "hellowork-85944825",
-"source": "hellowork",
-"title": "Stage - Assistant Ingénieur d'Affaires H/F",
-"company": "Bassetti",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85944825.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "064ce834f3c4f534",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.025,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.462
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15,
-"autres_sources": []
-},
-{
-"id": "hellowork-85722965",
-"source": "hellowork",
-"title": "Ingénieur en Topographie Stage H/F",
-"company": "SOCOTEC",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85722965.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "133f2fc1bc3d2be6",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.0,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.479
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
-},
-{
-"id": "hellowork-85736848",
-"source": "hellowork",
-"title": "Stage - Assistant Ingénieur Scrum Master H/F",
-"company": "Schneider Electric",
-"location": "Carros - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85736848.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 11.4,
-"fp": "de0a0544eb30081f",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.018,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.491
+"appris": 0.3
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3170,12 +3170,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.393
+"appris": 0.433
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 14
+"score": 15
 }
 ],
 "ignored": {
@@ -3409,12 +3409,12 @@
 "at": "2026-12-07T12:23"
 }
 },
-"updated": "2026-12-07T12:18:35+00:00",
+"updated": "2026-12-07T14:41:46+00:00",
 "apprentissage": {
-"n_avis": 8,
+"n_avis": 9,
 "n_pos": 3,
-"n_neg": 5,
-"poids_appris": 0.13,
+"n_neg": 6,
+"poids_appris": 0.15,
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
