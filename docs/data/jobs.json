@@ -14,12 +14,12 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.647,
+"cv": 0.638,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.577
+"appris": 0.576
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -45,12 +45,12 @@
 "fp": "9e3f20de47eac1c0",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.928,
+"cv": 0.922,
 "domaine": 0.79,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.565
+"appris": 0.564
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -75,7 +75,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.718,
+"cv": 0.712,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -103,7 +103,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.707,
+"cv": 0.702,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -131,12 +131,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.58,
+"cv": 0.573,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.615
+"appris": 0.614
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -161,7 +161,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.314,
+"cv": 0.305,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -191,7 +191,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.366,
+"cv": 0.355,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -205,7 +205,7 @@
 "supply planning",
 "planning"
 ],
-"score": 68,
+"score": 67,
 "autres_sources": [
 {
 "source": "hellowork",
@@ -227,7 +227,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.144,
+"cv": 0.14,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -256,7 +256,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.331,
+"cv": 0.322,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -285,12 +285,12 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.092,
+"cv": 0.089,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.626
+"appris": 0.627
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -314,7 +314,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.49,
+"cv": 0.487,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -343,12 +343,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.789,
+"cv": 0.781,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.529
+"appris": 0.528
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -372,41 +372,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.451,
+"cv": 0.443,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
 "appris": 0.459
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [
-"operations",
-"opérations"
-],
-"score": 49
-},
-{
-"id": "indeed-79c1a1437d9f6845",
-"source": "indeed",
-"title": "Stage - Assistant(e) Opérations Marina",
-"company": "Yacht Club de Monaco",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=79c1a1437d9f6845",
-"description": "L’Assistant(e) Opérations Marina assistera l’équipe de la YCM Marina dans la gestion quotidienne des réservations, le suivi administratif des escales, l’accueil des clients et la coordination des opérations portuaires afin de garantir un niveau de service conforme aux standards du YCM.  \n  \nDurée : 6 mois  \n  \n**Missions principales :**  \n\n* Traitement des demandes d’amarrage\n* Mise à jour des plannings et suivi des disponibilités\n* Préparation des dossiers d’arrivée et de départ des yachts\n* Mise à jour des dossiers clients et des bases de données\n* Assistance au suivi de la facturation et des paiements\n* Classement et archivage des documents administratifs\n* Accueil des membres, capitaines et représentants de yachts\n* Accueil des membres, capitaines et représentants de yachts\n* Coordination avec les différents services du Club\n\n  \n**Profil Recherché :**  \n\n* Bac+2 à bac+5 en administration, gestion, commerce, tourisme, hôtellerie ou secteur maritime\n* Excellente maîtrise du français et de l’anglais\n* Italien apprécié\n* Maîtrise du Pack Office (Word, Excel, Outlook, PowerPoint)\n* Organisation, polyvalence, esprit d’équipe\n* Discrétion et confidentialité\n* Capacité à travailler dans un environnement international exigeant",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 13.3,
-"fp": "00af93ca2e598be1",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.359,
-"domaine": 0.568,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -430,7 +401,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.064,
+"cv": 0.062,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -458,12 +429,12 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.05,
+"cv": 0.048,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.64
+"appris": 0.641
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -486,7 +457,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.673,
+"cv": 0.669,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -503,6 +474,35 @@
 "score": 49
 },
 {
+"id": "indeed-79c1a1437d9f6845",
+"source": "indeed",
+"title": "Stage - Assistant(e) Opérations Marina",
+"company": "Yacht Club de Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=79c1a1437d9f6845",
+"description": "L’Assistant(e) Opérations Marina assistera l’équipe de la YCM Marina dans la gestion quotidienne des réservations, le suivi administratif des escales, l’accueil des clients et la coordination des opérations portuaires afin de garantir un niveau de service conforme aux standards du YCM.  \n  \nDurée : 6 mois  \n  \n**Missions principales :**  \n\n* Traitement des demandes d’amarrage\n* Mise à jour des plannings et suivi des disponibilités\n* Préparation des dossiers d’arrivée et de départ des yachts\n* Mise à jour des dossiers clients et des bases de données\n* Assistance au suivi de la facturation et des paiements\n* Classement et archivage des documents administratifs\n* Accueil des membres, capitaines et représentants de yachts\n* Accueil des membres, capitaines et représentants de yachts\n* Coordination avec les différents services du Club\n\n  \n**Profil Recherché :**  \n\n* Bac+2 à bac+5 en administration, gestion, commerce, tourisme, hôtellerie ou secteur maritime\n* Excellente maîtrise du français et de l’anglais\n* Italien apprécié\n* Maîtrise du Pack Office (Word, Excel, Outlook, PowerPoint)\n* Organisation, polyvalence, esprit d’équipe\n* Discrétion et confidentialité\n* Capacité à travailler dans un environnement international exigeant",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 13.3,
+"fp": "00af93ca2e598be1",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.348,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.535
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 48
+},
+{
 "id": "linkedin-4455796373",
 "source": "linkedin",
 "title": "Operations Intern - Région Sud - Start Date 2027",
@@ -516,7 +516,7 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.339,
+"cv": 0.329,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -545,12 +545,12 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.839,
+"cv": 0.83,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.461
+"appris": 0.46
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -577,7 +577,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.655,
+"cv": 0.646,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -606,7 +606,7 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.919,
+"cv": 0.914,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -635,12 +635,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.619,
+"cv": 0.611,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.638
+"appris": 0.637
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -664,7 +664,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.7,
+"cv": 0.695,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -692,7 +692,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.664,
+"cv": 0.654,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -720,7 +720,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.54,
+"cv": 0.535,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -748,7 +748,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.372,
+"cv": 0.361,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -781,12 +781,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.733,
+"cv": 0.727,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.481
+"appris": 0.48
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -816,12 +816,12 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.876,
+"cv": 0.866,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.509
+"appris": 0.508
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -842,12 +842,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.218,
+"cv": 0.212,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.617
+"appris": 0.618
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -870,7 +870,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.571,
+"cv": 0.565,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -898,7 +898,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.609,
+"cv": 0.602,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -926,7 +926,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.39,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -954,7 +954,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.726,
+"cv": 0.721,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -984,7 +984,7 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.199,
+"cv": 0.194,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
@@ -1012,12 +1012,12 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.795,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.415
+"appris": 0.414
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -1038,12 +1038,12 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.814,
+"cv": 0.806,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.458
+"appris": 0.457
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1064,7 +1064,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.763,
+"cv": 0.756,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1092,12 +1092,12 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.686,
+"cv": 0.682,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.41
+"appris": 0.409
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1125,7 +1125,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.494
+"appris": 0.493
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1152,12 +1152,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.747,
+"cv": 0.741,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.43
+"appris": 0.429
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1178,7 +1178,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.639,
+"cv": 0.631,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1204,7 +1204,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.626,
+"cv": 0.618,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1230,7 +1230,7 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.208,
+"cv": 0.202,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1258,12 +1258,12 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.859,
+"cv": 0.849,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.472
+"appris": 0.471
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1284,7 +1284,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.755,
+"cv": 0.748,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1310,7 +1310,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.778,
+"cv": 0.77,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1336,12 +1336,12 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.135,
+"cv": 0.131,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.261
+"appris": 0.262
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1364,17 +1364,17 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.831,
+"cv": 0.822,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.384
+"appris": 0.383
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 29
+"score": 28
 },
 {
 "id": "linkedin-4494427640",
@@ -1390,12 +1390,12 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.867,
+"cv": 0.857,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.441
+"appris": 0.44
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1416,7 +1416,7 @@
 "fp": "9733057a5bd7c335",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.458,
+"cv": 0.45,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1442,7 +1442,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.588,
+"cv": 0.581,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1468,12 +1468,12 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.796,
+"cv": 0.788,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.444
+"appris": 0.443
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1494,7 +1494,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.511,
+"cv": 0.507,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1520,12 +1520,12 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.247,
+"cv": 0.24,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.326
+"appris": 0.327
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -1548,7 +1548,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.483,
+"cv": 0.48,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1574,12 +1574,38 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.896,
+"cv": 0.885,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.448
+"appris": 0.447
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "indeed-651d6b14e2d028a2",
+"source": "indeed",
+"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
+"company": "FAYAT",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=651d6b14e2d028a2",
+"description": "Mission  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.\n  \n  \nComment anticiper les risques financiers ? Comment optimiser la rentabilité\n  \nd'un projet ? Comment transformer les données en décisions stratégiques ?\n  \nC'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES\n  \nGrands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec\n  \nles responsables d'affaires et les équipes opérationnelles, tu découvriras\n  \ncomment se pilote la performance économique du projet Haliotis 2, de son\n  \nlancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n  \nParticiper au suivi financier des projets : budgets, dépenses engagées,\n  \nchiffre d'affaires et marges.\n  \nAnalyser les écarts entre les prévisions et les résultats réels.\n  \nSuivre l'avancement des affaires et leur rentabilité.\n  \nIdentifier les risques financiers et les opportunités d'optimisation.\n  \n  \nPiloter et anticiper les résultats du projet\n  \n  \nContribuer à l'élaboration et à l'actualisation des budgets d'affaires.\n  \nParticiper aux revues d'affaires avec les équipes opérationnelles.\n  \nConstruire et suivre les indicateurs clés : coûts, marges, avancement et\n  \nprévisions à terminaison.\n  \nAccompagner les responsables d'affaires dans l'analyse de leurs résultats\n  \net l'anticipation des dérives.\n  \n  \nOptimiser le pilotage financier des projets\n  \n  \nParticiper à l'amélioration des tableaux de bord de suivi des affaires.\n  \nContribuer à la fiabilisation des données financières et opérationnelles.\n  \nProposer des solutions pour simplifier et automatiser les outils de\n  \nreporting.\n  \nIdentifier des pistes d'amélioration pour renforcer la maîtrise des coûts\n  \net la rentabilité des projets.  \n  \n  \n  \n  \nProfil recherché\n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de\n  \nmaster universitaire, tu te spécialises en finance, contrôle de gestion,\n  \naudit ou management de la performance.\n  \nTu possèdes un esprit analytique, tu apprécies les problématiques complexes\n  \net tu souhaites évoluer dans un environnement où la finance est directement\n  \nconnectée aux enjeux opérationnels.  \n  \n  \n  \nPourquoi nous rejoindre ?\n  \nUn tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en\n  \nintégrant notre parcours Ingénieur débutant (5 000 collaborateurs 962M€ de\n  \nCA)\n  \nUne vision 360° du métier de chef de projet\n  \nUne montée en compétences rapide, encadrée par un tuteur expérimenté\n  \nLa découverte des différentes phases de pilotage d'un chantier avec de\n  \nmultiples acteurs\n  \nUn tremplin vers un CDI dans la Division",
+"date_posted": "2026-12-07",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "fd916287a029fef2",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.907,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.472
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1600,7 +1626,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.603,
+"cv": 0.596,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -1628,7 +1654,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.675,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1636,6 +1662,32 @@
 "appris": 0.429
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4498098912",
+"source": "linkedin",
+"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
+"company": "Fayat Énergie Services Grands Projets",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498098912",
+"description": "La Division FAYAT ÉNERGIE SERVICES, acteur majeur de la transition énergétique et digitale est la division énergie et digitale du Groupe FAYAT, et accompagne depuis plus de 30 ans les entreprises, territoires, villes et industries dans leur transition énergétique et numérique.Elle propose des solutions complètes de conception, d'installation et d'exploitation dans les domaines du génie électrique, du génie thermique, des solutions digitales et de l'automatisme.Avec 5 000 collaborateurs répartis sur plus de 100 sites en France, FAYAT ÉNERGIE SERVICES s'appuie sur la proximité, la réactivité et une expertise reconnue pour répondre aux besoins des marchés tertiaire, infrastructures d'énergie, industriel, environnemental et du transport.\n  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.Comment anticiper les risques financiers ? Comment optimiser la rentabilité d'un projet ? Comment transformer les données en décisions stratégiques ?C'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES Grands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec les responsables d'affaires et les équipes opérationnelles, tu découvriras comment se pilote la performance économique d'un projet, de son lancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n- Participer au suivi financier des projets : budgets, dépenses engagées, chiffre d'affaires et marges.- Analyser les écarts entre les prévisions et les résultats réels.- Suivre l'avancement des affaires et leur rentabilité.- Identifier les risques financiers et les opportunités d'optimisation.\n  \nPiloter et anticiper les résultats du projet\n  \n- Contribuer à l'élaboration et à l'actualisation des budgets d'affaires.- Participer aux revues d'affaires avec les équipes opérationnelles.- Construire et suivre les indicateurs clés : coûts, marges, avancement et prévisions à terminaison.- Accompagner les responsables d'affaires dans l'analyse de leurs résultats et l'anticipation des dérives.\n  \nOptimiser le pilotage financier des projets\n  \n- Participer à l'amélioration des tableaux de bord de suivi des affaires.- Contribuer à la fiabilisation des données financières et opérationnelles.- Proposer des solutions pour simplifier et automatiser les outils de reporting.- Identifier des pistes d'amélioration pour renforcer la maîtrise des coûts et la rentabilité des projets.\n  \n  \n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de master universitaire, tu te spécialises en finance, contrôle de gestion, audit ou management de la performance.Tu possèdes un esprit analytique, tu apprécies les problématiques complexes et tu souhaites évoluer dans un environnement où la finance est directement connectée aux enjeux opérationnels.\n  \n  \n  \nPourquoi nous rejoindre ?- Un tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en intégrant notre parcours Ingénieur débutant (5 000 collaborateurs - 962MEUR de CA)- Une vision 360° du métier de chef de projet- Une montée en compétences rapide, encadrée par un tuteur expérimenté- La découverte des différentes phases de pilotage d'un chantier avec de multiples acteurs- Un tremplin vers un CDI dans la Division\n  \n  \n  \n  \n  \nRef 31873644",
+"date_posted": "2026-12-07",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "c37a0c0e3333e415",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.932,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.423
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 26
@@ -1654,12 +1706,12 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.905,
+"cv": 0.894,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.331
+"appris": 0.33
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -1680,7 +1732,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.852,
+"cv": 0.842,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1706,12 +1758,12 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.824,
+"cv": 0.815,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.423
+"appris": 0.422
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1732,12 +1784,12 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.633,
+"cv": 0.624,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.372
+"appris": 0.371
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -1760,7 +1812,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.504,
+"cv": 0.5,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1770,7 +1822,7 @@
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 25
+"score": 24
 },
 {
 "id": "linkedin-4488139978",
@@ -1786,7 +1838,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.74,
+"cv": 0.734,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1812,7 +1864,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.548,
+"cv": 0.543,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1838,12 +1890,12 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.764,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.335
+"appris": 0.334
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1864,7 +1916,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.466,
+"cv": 0.457,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1890,7 +1942,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.693,
+"cv": 0.688,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1916,7 +1968,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.565,
+"cv": 0.559,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1924,6 +1976,58 @@
 "appris": 0.4
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "linkedin-4499227909",
+"source": "linkedin",
+"title": "Stage - Chargé(e) de CRM et Projets Marketing",
+"company": "TRAINSWEATEAT",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4499227909",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 0.0,
+"fp": "123b4defa66f20e4",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.663,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.368
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "indeed-2ad974126d93b642",
+"source": "indeed",
+"title": "Stage 6 mois - Guest Relation F&H",
+"company": "Canopy by Hilton Cannes",
+"location": "Cannes, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=2ad974126d93b642",
+"description": "Pourquoi nous choisir ?\n\nRejoindre le **Canopy by Hilton Cannes**, c’est intégrer bien plus qu’un hôtel lifestyle haut de gamme ! Premier Canopy by Hilton à Cannes, notre établissement met l’accent sur l’authenticité locale, l’expérience client et surtout, sur l’art de recevoir.\n\nAvec ses 141 chambres, suites et appartements, ses restaurants, son rooftop de 400 m², ses piscines, son fitness, son spa et ses espaces événementiels, le Canopy est un véritable lieu de vie au cœur de Cannes.\n\nDans notre établissement, chaque détail compte pour faire vivre à nos clients une expérience unique et personnalisée. La satisfaction client est au cœur de nos priorités et nous accordons une attention particulière à la qualité de l'accueil et au suivi de chaque séjour.\n\nAfin de renforcer notre équipe, nous recherchons notre futur(e) **Stagiaire Guest Relations pour une durée de 6 mois**.\n\nCe qui vous attend…\n\nEn collaboration étroite avec les équipes de réception et les différents services de l'hôtel, vous participerez activement à la qualité de l'expérience client, de la préparation du séjour jusqu'au départ.\n\n**Vos missions principales :**\n\n* Accompagner les clients tout au long de leur séjour\n* Assurer un suivi personnalisé de la clientèle, notamment des clients VIP et fidèles\n* Préparer les arrivées particulières et veiller aux attentions personnalisées en chambre\n* Recueillir les retours clients et assurer le suivi de leurs demandes et éventuelles réclamations\n* Anticiper les besoins des clients et proposer des solutions adaptées à leurs attentes\n* Participer à la coordination entre les différents services de l'hôtel afin de garantir une expérience fluide\n* Contribuer à la fidélisation de la clientèle et à l'amélioration continue de la satisfaction client\n* Participer au suivi des avis clients et à la valorisation de l'expérience de nos clients\n\nVous serez un véritable ambassadeur de l'expérience Canopy, avec pour objectif de transformer chaque séjour en un souvenir mémorable.\n\n**Vous faites partie de notre équipe si vous…**\n\nAimez le contact humain et avez un véritable sens de l'hospitalité !\n\nÊtes souriant(e), avenant(e) et avez une excellente présentation.\n\nAimez échanger avec une clientèle internationale et maîtrisez l'anglais.\n\nÊtes à l'écoute, diplomate et savez faire preuve d'empathie.\n\nAvez le sens du détail et aimez anticiper les besoins des clients.\n\nÊtes réactif(ve), organisé(e) et savez gérer les priorités.\n\nAimez travailler en équipe et collaborer avec différents services.\n\nÊtes curieux(se), créatif(ve) et avez toujours une idée pour améliorer l'expérience client !\n\nEt parce que le cadre compte aussi…\n\nVous évoluerez dans un environnement lifestyle haut de gamme, au sein d'une équipe dynamique et bienveillante, où la relation client occupe une place centrale.\n\nCe stage vous permettra de découvrir les coulisses de l'hôtellerie haut de gamme, de développer votre sens du service et de participer concrètement à la création d'expériences personnalisées pour une clientèle internationale.\n\nEt parce que le cadre compte aussi, vous apprendrez dans un lieu inspirant, entre mer et rooftop, au cœur de Cannes !\n\nVos avantages\n\n* **Stage de 6 mois**\n* Tarifs préférentiels dans les établissements et restaurants de notre groupe hôtelier\n* Tarifs avantageux dans les établissements de la chaîne Hilton\n* Participation au transport\n* Possibilité d'abonnement parking à tarif préférentiel\n* Salle de pause rénovée avec aperçu mer\n* Une équipe dynamique et une ambiance de travail conviviale\n\n**Vous aimez recevoir, créer du lien et faire de chaque séjour une expérience unique ?**\n\nAlors, préparez votre plus beau sourire et rejoignez l'équipe du Canopy by Hilton Cannes pour 6 mois d'aventure !\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-07",
+"contract": "internship",
+"distance_km": 26.1,
+"fp": "9b6eaeba94ae7c89",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.369,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.364
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 22
@@ -1942,7 +2046,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.596,
+"cv": 0.589,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1968,7 +2072,7 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.526,
+"cv": 0.521,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1994,7 +2098,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2020,7 +2124,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.551,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2046,17 +2150,17 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.884,
+"cv": 0.873,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.27
+"appris": 0.269
 },
 "duree_txt": "",
 "debut_txt": "novembre",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "linkedin-4495807222",
@@ -2072,7 +2176,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.518,
+"cv": 0.513,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2098,7 +2202,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.497,
+"cv": 0.494,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2124,7 +2228,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.471,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2150,12 +2254,12 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.443,
+"cv": 0.436,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.377
+"appris": 0.378
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2176,7 +2280,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.426,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2202,7 +2306,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.418,
+"cv": 0.411,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2228,7 +2332,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.324,
+"cv": 0.314,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2254,12 +2358,38 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.426,
+"cv": 0.419,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.386
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
+},
+{
+"id": "linkedin-4499243610",
+"source": "linkedin",
+"title": "Stage - Assistant(e) Chef de Projet Événementiel",
+"company": "Mondello Hospitality Events",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499243610",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 26.1,
+"fp": "4bcd208191f63344",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.465,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.322
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2280,12 +2410,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.345,
+"cv": 0.335,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.395
+"appris": 0.396
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2306,7 +2436,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.3,
+"cv": 0.292,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2332,12 +2462,12 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.341,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.366
+"appris": 0.367
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2358,7 +2488,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.307,
+"cv": 0.298,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2384,7 +2514,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.408,
+"cv": 0.401,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2410,7 +2540,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.382,
+"cv": 0.376,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2436,7 +2566,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.39,
+"cv": 0.384,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2462,7 +2592,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.284,
+"cv": 0.276,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2488,7 +2618,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.261,
+"cv": 0.253,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2514,12 +2644,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.232,
+"cv": 0.225,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.424
+"appris": 0.425
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2540,12 +2670,12 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.101,
+"cv": 0.098,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.504
+"appris": 0.505
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2566,12 +2696,12 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.12,
+"cv": 0.116,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.499
+"appris": 0.5
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2592,7 +2722,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.285,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2602,7 +2732,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
 },
 {
 "id": "hellowork-85527221",
@@ -2618,12 +2748,12 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.074,
+"cv": 0.071,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.519
+"appris": 0.52
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2644,7 +2774,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.276,
+"cv": 0.268,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2670,12 +2800,12 @@
 "fp": "eed5659c1790e7af",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.24,
+"cv": 0.233,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.331
+"appris": 0.332
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2696,12 +2826,12 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.191,
+"cv": 0.186,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.368
+"appris": 0.369
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2722,12 +2852,12 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.085,
+"cv": 0.082,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.492
+"appris": 0.493
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2748,12 +2878,12 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.179,
+"cv": 0.174,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.409
+"appris": 0.41
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2774,12 +2904,12 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.113,
+"cv": 0.109,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.408
+"appris": 0.409
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2800,12 +2930,12 @@
 "fp": "872cfa79d769cb83",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.013,
+"cv": 0.012,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.503
+"appris": 0.504
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2826,12 +2956,12 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.254,
+"cv": 0.247,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.207
+"appris": 0.208
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2852,7 +2982,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.162,
+"cv": 0.157,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2878,12 +3008,12 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.151,
+"cv": 0.147,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.32
+"appris": 0.321
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2904,7 +3034,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.173,
+"cv": 0.168,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2930,12 +3060,12 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.044,
+"cv": 0.042,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.408
+"appris": 0.409
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2956,12 +3086,12 @@
 "fp": "064ce834f3c4f534",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.026,
+"cv": 0.025,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.461
+"appris": 0.462
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2988,7 +3118,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.478
+"appris": 0.479
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3009,12 +3139,12 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.019,
+"cv": 0.018,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.49
+"appris": 0.491
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3040,7 +3170,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.392
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3235,47 +3365,51 @@
 "linkedin-4496072020": "2026-12-05",
 "linkedin-4483194862": "2026-12-05",
 "linkedin-4496183197": "2026-12-06",
-"linkedin-4498003293": "2026-12-06"
+"linkedin-4498003293": "2026-12-06",
+"linkedin-4496444930": "2026-12-07",
+"linkedin-4497553523": "2026-12-07",
+"linkedin-4498096191": "2026-12-07",
+"indeed-20511323b6ba21c7": "2026-12-07"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-07T06:33"
+"at": "2026-12-07T12:19"
 },
 "Linkedin": {
 "ok": true,
-"message": "69 offres",
-"n": 69,
-"at": "2026-12-07T06:36"
+"message": "80 offres",
+"n": 80,
+"at": "2026-12-07T12:21"
 },
 "Indeed": {
 "ok": true,
-"message": "12 offres",
-"n": 12,
-"at": "2026-12-07T06:36"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-07T12:22"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-07T06:37"
+"at": "2026-12-07T12:22"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-07T06:38"
+"at": "2026-12-07T12:23"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-07T06:38"
+"at": "2026-12-07T12:23"
 }
 },
-"updated": "2026-12-07T06:33:30+00:00",
+"updated": "2026-12-07T12:18:35+00:00",
 "apprentissage": {
 "n_avis": 8,
 "n_pos": 3,
@@ -3284,6 +3418,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-07T06:33:30+00:00",
-"last_added": 0
+"last_collect": "2026-12-07T12:18:35+00:00",
+"last_added": 5
 }
