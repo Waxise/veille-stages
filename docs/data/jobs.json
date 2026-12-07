@@ -1530,7 +1530,13 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 28
+"score": 28,
+"autres_sources": [
+{
+"source": "linkedin",
+"url": "https://www.linkedin.com/jobs/view/4496467196"
+}
+]
 },
 {
 "id": "indeed-f4fb11a3eaa99056",
@@ -1551,7 +1557,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.328
+"appris": 0.327
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -3369,47 +3375,53 @@
 "linkedin-4496444930": "2026-12-07",
 "linkedin-4497553523": "2026-12-07",
 "linkedin-4498096191": "2026-12-07",
-"indeed-20511323b6ba21c7": "2026-12-07"
+"indeed-20511323b6ba21c7": "2026-12-07",
+"linkedin-4496489875": "2026-12-07",
+"linkedin-4496475462": "2026-12-07",
+"linkedin-4497625407": "2026-12-07",
+"linkedin-4477483382": "2026-12-07",
+"linkedin-4497038884": "2026-12-07",
+"linkedin-4496467196": "2026-12-07"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-07T12:19"
+"at": "2026-12-07T18:15"
 },
 "Linkedin": {
 "ok": true,
-"message": "80 offres",
-"n": 80,
-"at": "2026-12-07T12:21"
+"message": "57 offres",
+"n": 57,
+"at": "2026-12-07T18:17"
 },
 "Indeed": {
 "ok": true,
-"message": "13 offres",
-"n": 13,
-"at": "2026-12-07T12:22"
+"message": "15 offres",
+"n": 15,
+"at": "2026-12-07T18:18"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-07T12:22"
+"at": "2026-12-07T18:18"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-07T12:23"
+"at": "2026-12-07T18:19"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-07T12:23"
+"at": "2026-12-07T18:19"
 }
 },
-"updated": "2026-12-07T17:59:56+00:00",
+"updated": "2026-12-07T18:15:19+00:00",
 "apprentissage": {
 "n_avis": 10,
 "n_pos": 3,
@@ -3418,6 +3430,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-07T12:18:35+00:00",
-"last_added": 5
+"last_collect": "2026-12-07T18:15:19+00:00",
+"last_added": 0
 }
