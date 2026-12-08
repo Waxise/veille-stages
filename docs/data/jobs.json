@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.529
+"appris": 0.558
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -49,7 +49,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.386
+"appris": 0.399
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -80,14 +80,14 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.462
+"appris": 0.507
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [
 "commercial"
 ],
-"score": 69
+"score": 70
 },
 {
 "id": "hellowork-84220546",
@@ -109,7 +109,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.71
+"appris": 0.718
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -139,7 +139,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.718
+"appris": 0.73
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -175,7 +175,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.581
+"appris": 0.604
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -204,14 +204,14 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.289
+"appris": 0.288
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "sales"
 ],
-"score": 65
+"score": 64
 },
 {
 "id": "hellowork-82661204",
@@ -232,7 +232,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.621
+"appris": 0.623
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -261,7 +261,7 @@
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.582
+"appris": 0.585
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -298,7 +298,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.394
+"appris": 0.41
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -327,7 +327,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.55
+"appris": 0.532
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -356,7 +356,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.59
+"appris": 0.598
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -385,7 +385,7 @@
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.327
+"appris": 0.33
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -414,7 +414,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.5
+"appris": 0.482
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -444,7 +444,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.592
+"appris": 0.582
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -472,7 +472,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.552
+"appris": 0.533
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -500,7 +500,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.445
+"appris": 0.437
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -529,7 +529,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.363
+"appris": 0.364
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -558,7 +558,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.591
+"appris": 0.605
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -590,7 +590,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.659
+"appris": 0.658
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -619,7 +619,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.671
+"appris": 0.673
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -648,7 +648,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.671
+"appris": 0.669
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -677,7 +677,35 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.692
+"appris": 0.691
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 43
+},
+{
+"id": "linkedin-4496726825",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496726825",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "58f34303b5c1fb4f",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.655,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.687
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -705,7 +733,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.423
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -713,35 +741,7 @@
 "operations",
 "opérations"
 ],
-"score": 42
-},
-{
-"id": "linkedin-4496726825",
-"source": "linkedin",
-"title": "Stage Finance Business Partner H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496726825",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "58f34303b5c1fb4f",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.655,
-"domaine": 0.302,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.69
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"commerciale"
-],
-"score": 42
+"score": 41
 },
 {
 "id": "linkedin-4478151481",
@@ -762,7 +762,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.66
+"appris": 0.634
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -788,7 +788,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.646
+"appris": 0.627
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -816,7 +816,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.601
+"appris": 0.577
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -844,7 +844,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.673
+"appris": 0.653
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -876,7 +876,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.672
+"appris": 0.646
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -910,7 +910,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.5
+"appris": 0.489
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -945,7 +945,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.673
+"appris": 0.658
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -971,14 +971,14 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.32
+"appris": 0.33
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
-"score": 36
+"score": 37
 },
 {
 "id": "francetravail-8823312",
@@ -999,7 +999,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.39
+"appris": 0.389
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1010,60 +1010,6 @@
 "approvisionnement",
 "approvisionneur",
 "commercial"
-],
-"score": 36
-},
-{
-"id": "indeed-6a88b51c581aaa20",
-"source": "indeed",
-"title": "Stage 6 mois Assistant(e) en communication développement durable / 6 months Sustainability Communications Internship",
-"company": "World Athletics",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=6a88b51c581aaa20",
-"description": "**Join us at World Athletics!**\n\n**We are the world’s oldest, and most universal, sport.‍ ️‍ ️**\n\n**World Athletics** is the global governing body for the sport of athletics, encompassing track, field, road, trail and cross‑country events. We work with 6 continental areas and 214 national member federations, guiding and growing the sport globally.\n\nWe organise leading international competitions, including the World Athletics Championships, the World Athletics Series (WAS) events, and the one‑day meeting circuits such as the Wanda Diamond League, Continental Tour, World Indoor Tour and Road Race Label events.\n\n**Headquartered in Monaco**, World Athletics employs 120 staff members from 32 nationalities. Under the presidency of Lord Sebastian Coe, the organisation has undergone significant modernisation and reform, strengthening the sport at all levels.\n\nOur vision is clear: “***To use the power and accessibility of athletics and our athletes to create a healthier and fitter world***.” We strive to grow athletics from playgrounds and parks all the way to the Olympic podium.\n\nOur values: **Respect, Integrity, Leadership, Commitment, Innovation and Excellence.**\n\nAre you passionate about athletics and interested in sports communication, sustainability, and administration?\n\nWould you like to gain first-hand experience within an international sports governing body and contribute to the communication of sustainability initiatives across athletics?\n\nJoin the Special Projects & Sustainability team at World Athletics for a unique internship opportunity!\n\nLearning in a truly international environment, you will assist with implementation of the Sustainability team’s 2027 communications plan and campaigns, with a focus on upgrading and maintaining the Athletics for a Better World Standard’s English language best practice section on the World Athletics website and promotion of the World Athletics Athlete Refugee Team.\n\nImplemented in 2024, the Athletics for a Better World Standard is globally recognised as a best-in-class example in international sport, therefore the intern will ensure that their duties are carried out in a way that reflect World Athletics’ core values: integrity, inclusivity, innovation, and the advancement of athletics globally.\n\nIf you are eager to contribute to the growth of athletics worldwide and gain valuable experience in the field of sustainability and sport, we would love to hear from you.\n\n* Structured 6-month internship program with clear learning objectives\n* Hands-on experience within an international department\n* Mentoring and guidance from experienced professionals\n* Paid internship.\n\n**6 months full time (start 1st March 2027).** Student must be registered in a school/university with an internship agreement in France or Monaco, being less than 26 years old (no alternance possible).\n\n*World Athletics is an equal opportunity employer and positively encourages applications from suitably qualified and eligible candidates regardless of sex, ethnicity, disability, age, sexual orientation, gender identity, religion and belief.*\n\n* Regular communication with event organisers to collect, collate, organise and summarise best practice examples from events.\n* Writing articles for publication on the World Athletics website.\n* Helping produce promotional content and assets as needed for events and campaigns.\n* Assistance with campaign impact analysis.\n* Assistance with promotions and campaigns around the World Athletics Athlete Refugee Team (ART).\n* Maintaining an athletics sustainability register of external communications and coverage.\n* Regularly attend meetings, prepare meeting notes, minutes and reports.\n* Draft, edit, and revise internal and external documents, presentations, and other material.\n* Work with other World Athletics departments to continue to build a broader organisational communications approach to sustainability.\n\n* Master II (bac+5) in Communication, Social Sciences or equivalent with an academic focus or interest in environmental and/or social sustainability and/or communications.\n* Strong interest in environmental, social and economic sustainability\n* Strong interest in communication and campaigns\n* Interests in sport administration, administrative data and data analysis.\n* Fluency in English is essential (C1 to C2 level); any other language is an asset.\n* Strong English spoken and written communication skills.\n* Proficiency in Microsoft Office 365 tools including Excel, Teams, PowerPoint, Copilot and SharePoint; some graphic design, web design and social media skills an asset.\n* Basic understanding of and an interest in sport broadly, and athletics in particular, is an asset.\n* Effective time management and strong organizational skills, first experience in project management appreciated.\n* Ability to adapt priorities and outputs to changing circumstances in a fast-paced environment.\n* Strong organisational and analytical skills, ability to anticipate.\n* Structured, proactive approach with a continuous improvement mindset.\n* Curious mind, openness to diversity and multicultural environments, adaptability.\n* Impeccable ethics and personal integrity, respectfulness, and absolute discretion.\n* Excellent interpersonal and communication skills; team spirit, motivation, and engagement.\n* Ability to foster collaboration, capacity for pedagogy and maintain strong professional relationships internally and externally.\n* Ability to manage multiple priorities and deadlines while maintaining high-quality output in a in fast-paced, challenging environments.\n* High attention to details",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 13.3,
-"fp": "e35657a4b7f5c778",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.795,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.521
-},
-"duree_txt": "6 mois",
-"debut_txt": "mars",
-"mots": [],
-"score": 36
-},
-{
-"id": "linkedin-4486055933",
-"source": "linkedin",
-"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486055933",
-"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "c889be5c25c62cf9",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.57,
-"domaine": 0.274,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.494
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
 ],
 "score": 36
 },
@@ -1098,32 +1044,6 @@
 "autres_sources": []
 },
 {
-"id": "indeed-fe68aec2222f1a5b",
-"source": "indeed",
-"title": "Stage Assistant Chef de Produit Opérationnel H/F",
-"company": "Hellowork",
-"location": "Valbonne, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=fe68aec2222f1a5b",
-"description": "Description\n\nLeader mondial, le Groupe LPG est une entreprise française qui conçoit, depuis 1986, et commercialise aujourd'hui dans plus de 100 pays, auprès des professionnels de la santé, de la beauté et du grand public, des solutions non- agressives et non-invasives de remodelage corporel, de rajeunissement du visage et de physiothérapie.\n  \n  \nLes soins endermologie® sont au coeur de l'efficacité des produits phares du Groupe LPG®, et notamment le CELLU M6 Infinity®, qui réactive les, cellules grâce à un massage mécanique, pour des applications thérapeutiques (cicatrices, drainage lymphatique, oedèmes, brûlures...) et esthétiques (remodelage corporel, cellulite, fermeté, rides...).\n  \n  \nHUBER 360® EVOLUTION permet, quant à lui, d'offrir aux patients une rééducation fonctionnelle globale et ludique.\n\nPoste\n\nAfin d'accompagner l'équipe Marketing dans le suivi de ses projets opérationnels et de communication, nous recherchons un(e) Stagiaire Assistant(e) Chef de Produit Opérationnel au sein du service Marketing.\n  \n  \nVotre mission :\n  \nCo-rattaché(e) à notre Responsable Marketing Stratégique & Communication, votre rôle principal sera de l'accompagner au quotidien ainsi que l'équipe qui lui est rattachée. Vous serez amené(e) à travailler sur des sujets de développement aussi bien qu'opérationnels :\n  \n\n* Veille économique et technologique pour être informé(e) des nouveautés et des tendances des marchés\n\n(esthétique et médical).\n  \n\n* Aide au suivi des développements produits en collaborant avec l'ensemble des services internes (R&D, bureau\n\nd'études, industriel...).\n  \n\n* Mise en place et analyse d'enquêtes de satisfaction clients.\n* Participation à l'élaboration des outils d'aide à la vente (argumentaires, plaquettes...) et communication auprès de la force commerciale.\n* Participation à l'élaboration des supports de communication clients (PLV, tutoriels, vidéos, diaporamas...) en coordination avec les graphistes.\n* Création de contenus, interviews et montages vidéo pour les réseaux sociaux du Groupe, en français et en anglais.\n\n  \nLa liste des missions n'est pas exhaustive et a vocation à s'adapter en fonction des actualités et des projets en cours.\n  \n  \nMarketing direct (marchés beauté et santé)\n  \n\n* Élaboration d'enquêtes.\n* Mise à jour de l'Extranet clients et communication des outils auprès des équipes terrain.\n* Déclinaison des actions de marketing direct sur différents formats (WhatsApp, emailing, SMS...).\n* Soutien aux commerciaux via la création et la mise à disposition de supports de vente, d'outils et l'envoi de documents.\n* Création de contenus visuels, interviews et vidéos pour les réseaux sociaux.\n* Mise en page de documents marketing selon la charte graphique.\n* Veille de marché et veille concurrentielle.\n\n  \nCommunication (marchés beauté, santé et spa)\n  \n\n* Coordination des vitrophanies clients.\n* Rédaction d'articles pour la page ENDERMOMAG du site du Groupe.\n* Suivi et relation avec les clients en matière de conseil marketing et communication.\n* Aide au déploiement de la stratégie RP : relecture de dossiers de presse, mise en cure de journalistes et\n\ncoordination d'événements RP.\n  \n\n* Aide au déploiement de la stratégie d'influence BEAUTÉ & SANTÉ : coordination des tournages et des projets en lien avec les agences.\n\nProfil\n\nVous êtes étudiant(e) en école de commerce ou en formation supérieure équivalente et justifiez idéalement d'une première expérience en marketing produit que vous souhaitez approfondir.\n  \n  \nRigoureux(se), organisé(e), autonome, vous savez également être force de proposition et gérer la complexité.\n  \n  \nVous avez le goût du travail en équipe et êtes doté(e) d'une bonne capacité d'analyse et de synthèse.\n  \n  \nVous avez une attirance pour nos secteurs d'activité de la santé et du bien-être, ainsi que pour les hautes technologies.\n  \n  \nVotre anglais est courant (écrit et oral) et vous maîtrisez le Pack Office.\n  \n  \nVous recherchez une structure à taille humaine et un environnement réactif et\n  \nresponsabilisant, ce stage est fait pour vous.\n  \n  \nCompétences clés :\n  \n\n* Anglais courant (écrit et oral)\n* Maîtrise du Pack Office\n* Rigueur, organisation, autonomie\n* Force de proposition\n* Capacité d'analyse et de synthèse\n* Goût du travail en équipe\n\n  \nFormation :\n  \nBac +4 / Bac +5 - École de commerce ou formation supérieure équivalente.\n  \n  \nModalités de stage :\n  \n\n* Durée du stage : 6 mois\n* Gratification : 950 € bruts par mois\n* Dates : à partir de janvier 2027\n* Lieu de stage : Sophia Antipolis (06)\n\nMot clés: Chef de projet, Graphiste, Chargé de communication",
-"date_posted": "2026-11-28",
-"contract": "internship",
-"distance_km": 21.8,
-"fp": "85e91c7ce8da98c2",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.805,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.568
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [],
-"score": 36
-},
-{
 "id": "indeed-651d6b14e2d028a2",
 "source": "indeed",
 "title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
@@ -1142,7 +1062,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.761
+"appris": 0.754
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1174,7 +1094,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.507
+"appris": 0.491
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1185,31 +1105,109 @@
 "score": 36
 },
 {
-"id": "indeed-83c396507ba677c3",
-"source": "indeed",
-"title": "Stage - Assistant(e) Administratif(ve) & Coordination - LBCA",
-"company": "Yacht Club de Monaco",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=83c396507ba677c3",
-"description": "Le/la stagiaire participera au fonctionnement quotidien de l’Academy et à la coordination de ses différentes activités.  \n  \nIl/elle apportera un véritable soutien opérationnel dans la gestion administrative des formations, le suivi des participants, la coordination des intervenants, la logistique et l’organisation des événements.  \n  \nDurée : 5 à 6 mois  \n  \n**Missions principales :**  \n\n* Suivi des inscriptions et des dossiers des participants\n* Gestion et mise à jour des plannings de formation\n* Préparation des documents administratifs : convocations, attestations, certificats, licences et dossiers de formation\n* Suivi des paiements, factures et éléments administratifs associés\n* Accueillir et accompagner les participants et formateurs au sein de l’Academy\n* Coordonner les salles, équipements pédagogiques et besoins liés aux différentes sessions\n* Participer à l’organisation des événements de La Belle Classe Academy, notamment le Superyacht Chef Competition\n* Assurer le suivi administratif et logistique des événements\n\n  \n**Profil recherché :**  \n\n* Bac+3 à bac+5 : École de commerce, Administration / Gestion, Événementiel, Management du sport ou du nautisme ou formation équivalente\n* Une première expérience en administration, hospitality, événementiel ou relation client est fortement appréciée\n* Une sensibilité pour l’univers du yachting et du nautisme constitue un véritable atout\n* Très bonne maîtrise de Microsoft 365 : Outlook, Word, Excel et PowerPoint\n* Excellentes capacités d’organisation et de gestion des priorités\n* Capacité à gérer plusieurs dossiers simultanément\n* Autonomie et esprit d’initiative\n* Capacité à travailler en équipe et à coordonner différents interlocuteurs",
-"date_posted": "2026-11-24",
+"id": "linkedin-4498098912",
+"source": "linkedin",
+"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
+"company": "Fayat Énergie Services Grands Projets",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498098912",
+"description": "La Division FAYAT ÉNERGIE SERVICES, acteur majeur de la transition énergétique et digitale est la division énergie et digitale du Groupe FAYAT, et accompagne depuis plus de 30 ans les entreprises, territoires, villes et industries dans leur transition énergétique et numérique.Elle propose des solutions complètes de conception, d'installation et d'exploitation dans les domaines du génie électrique, du génie thermique, des solutions digitales et de l'automatisme.Avec 5 000 collaborateurs répartis sur plus de 100 sites en France, FAYAT ÉNERGIE SERVICES s'appuie sur la proximité, la réactivité et une expertise reconnue pour répondre aux besoins des marchés tertiaire, infrastructures d'énergie, industriel, environnemental et du transport.\n  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.Comment anticiper les risques financiers ? Comment optimiser la rentabilité d'un projet ? Comment transformer les données en décisions stratégiques ?C'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES Grands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec les responsables d'affaires et les équipes opérationnelles, tu découvriras comment se pilote la performance économique d'un projet, de son lancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n- Participer au suivi financier des projets : budgets, dépenses engagées, chiffre d'affaires et marges.- Analyser les écarts entre les prévisions et les résultats réels.- Suivre l'avancement des affaires et leur rentabilité.- Identifier les risques financiers et les opportunités d'optimisation.\n  \nPiloter et anticiper les résultats du projet\n  \n- Contribuer à l'élaboration et à l'actualisation des budgets d'affaires.- Participer aux revues d'affaires avec les équipes opérationnelles.- Construire et suivre les indicateurs clés : coûts, marges, avancement et prévisions à terminaison.- Accompagner les responsables d'affaires dans l'analyse de leurs résultats et l'anticipation des dérives.\n  \nOptimiser le pilotage financier des projets\n  \n- Participer à l'amélioration des tableaux de bord de suivi des affaires.- Contribuer à la fiabilisation des données financières et opérationnelles.- Proposer des solutions pour simplifier et automatiser les outils de reporting.- Identifier des pistes d'amélioration pour renforcer la maîtrise des coûts et la rentabilité des projets.\n  \n  \n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de master universitaire, tu te spécialises en finance, contrôle de gestion, audit ou management de la performance.Tu possèdes un esprit analytique, tu apprécies les problématiques complexes et tu souhaites évoluer dans un environnement où la finance est directement connectée aux enjeux opérationnels.\n  \n  \n  \nPourquoi nous rejoindre ?- Un tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en intégrant notre parcours Ingénieur débutant (5 000 collaborateurs - 962MEUR de CA)- Une vision 360° du métier de chef de projet- Une montée en compétences rapide, encadrée par un tuteur expérimenté- La découverte des différentes phases de pilotage d'un chantier avec de multiples acteurs- Un tremplin vers un CDI dans la Division\n  \n  \n  \n  \n  \nRef 31873644",
+"date_posted": "2026-12-07",
 "contract": "internship",
-"distance_km": 13.3,
-"fp": "be6d9bd5abea5cbd",
-"first_seen": "2026-11-30T21:28:44+00:00",
+"distance_km": 0.0,
+"fp": "c37a0c0e3333e415",
+"first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.752,
-"domaine": 0.181,
+"cv": 0.932,
+"domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
-"duree": 1.0,
-"appris": 0.516
+"duree": 0.6,
+"appris": 0.72
 },
-"duree_txt": "5 à 6 mois",
+"duree_txt": "",
 "debut_txt": "",
+"mots": [],
+"score": 36
+},
+{
+"id": "indeed-6a88b51c581aaa20",
+"source": "indeed",
+"title": "Stage 6 mois Assistant(e) en communication développement durable / 6 months Sustainability Communications Internship",
+"company": "World Athletics",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=6a88b51c581aaa20",
+"description": "**Join us at World Athletics!**\n\n**We are the world’s oldest, and most universal, sport.‍ ️‍ ️**\n\n**World Athletics** is the global governing body for the sport of athletics, encompassing track, field, road, trail and cross‑country events. We work with 6 continental areas and 214 national member federations, guiding and growing the sport globally.\n\nWe organise leading international competitions, including the World Athletics Championships, the World Athletics Series (WAS) events, and the one‑day meeting circuits such as the Wanda Diamond League, Continental Tour, World Indoor Tour and Road Race Label events.\n\n**Headquartered in Monaco**, World Athletics employs 120 staff members from 32 nationalities. Under the presidency of Lord Sebastian Coe, the organisation has undergone significant modernisation and reform, strengthening the sport at all levels.\n\nOur vision is clear: “***To use the power and accessibility of athletics and our athletes to create a healthier and fitter world***.” We strive to grow athletics from playgrounds and parks all the way to the Olympic podium.\n\nOur values: **Respect, Integrity, Leadership, Commitment, Innovation and Excellence.**\n\nAre you passionate about athletics and interested in sports communication, sustainability, and administration?\n\nWould you like to gain first-hand experience within an international sports governing body and contribute to the communication of sustainability initiatives across athletics?\n\nJoin the Special Projects & Sustainability team at World Athletics for a unique internship opportunity!\n\nLearning in a truly international environment, you will assist with implementation of the Sustainability team’s 2027 communications plan and campaigns, with a focus on upgrading and maintaining the Athletics for a Better World Standard’s English language best practice section on the World Athletics website and promotion of the World Athletics Athlete Refugee Team.\n\nImplemented in 2024, the Athletics for a Better World Standard is globally recognised as a best-in-class example in international sport, therefore the intern will ensure that their duties are carried out in a way that reflect World Athletics’ core values: integrity, inclusivity, innovation, and the advancement of athletics globally.\n\nIf you are eager to contribute to the growth of athletics worldwide and gain valuable experience in the field of sustainability and sport, we would love to hear from you.\n\n* Structured 6-month internship program with clear learning objectives\n* Hands-on experience within an international department\n* Mentoring and guidance from experienced professionals\n* Paid internship.\n\n**6 months full time (start 1st March 2027).** Student must be registered in a school/university with an internship agreement in France or Monaco, being less than 26 years old (no alternance possible).\n\n*World Athletics is an equal opportunity employer and positively encourages applications from suitably qualified and eligible candidates regardless of sex, ethnicity, disability, age, sexual orientation, gender identity, religion and belief.*\n\n* Regular communication with event organisers to collect, collate, organise and summarise best practice examples from events.\n* Writing articles for publication on the World Athletics website.\n* Helping produce promotional content and assets as needed for events and campaigns.\n* Assistance with campaign impact analysis.\n* Assistance with promotions and campaigns around the World Athletics Athlete Refugee Team (ART).\n* Maintaining an athletics sustainability register of external communications and coverage.\n* Regularly attend meetings, prepare meeting notes, minutes and reports.\n* Draft, edit, and revise internal and external documents, presentations, and other material.\n* Work with other World Athletics departments to continue to build a broader organisational communications approach to sustainability.\n\n* Master II (bac+5) in Communication, Social Sciences or equivalent with an academic focus or interest in environmental and/or social sustainability and/or communications.\n* Strong interest in environmental, social and economic sustainability\n* Strong interest in communication and campaigns\n* Interests in sport administration, administrative data and data analysis.\n* Fluency in English is essential (C1 to C2 level); any other language is an asset.\n* Strong English spoken and written communication skills.\n* Proficiency in Microsoft Office 365 tools including Excel, Teams, PowerPoint, Copilot and SharePoint; some graphic design, web design and social media skills an asset.\n* Basic understanding of and an interest in sport broadly, and athletics in particular, is an asset.\n* Effective time management and strong organizational skills, first experience in project management appreciated.\n* Ability to adapt priorities and outputs to changing circumstances in a fast-paced environment.\n* Strong organisational and analytical skills, ability to anticipate.\n* Structured, proactive approach with a continuous improvement mindset.\n* Curious mind, openness to diversity and multicultural environments, adaptability.\n* Impeccable ethics and personal integrity, respectfulness, and absolute discretion.\n* Excellent interpersonal and communication skills; team spirit, motivation, and engagement.\n* Ability to foster collaboration, capacity for pedagogy and maintain strong professional relationships internally and externally.\n* Ability to manage multiple priorities and deadlines while maintaining high-quality output in a in fast-paced, challenging environments.\n* High attention to details",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 13.3,
+"fp": "e35657a4b7f5c778",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.795,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.482
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [],
+"score": 35
+},
+{
+"id": "linkedin-4486055933",
+"source": "linkedin",
+"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486055933",
+"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "c889be5c25c62cf9",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.57,
+"domaine": 0.274,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.429
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
 "mots": [
-"logistique"
+"trade"
 ],
+"score": 35
+},
+{
+"id": "indeed-fe68aec2222f1a5b",
+"source": "indeed",
+"title": "Stage Assistant Chef de Produit Opérationnel H/F",
+"company": "Hellowork",
+"location": "Valbonne, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=fe68aec2222f1a5b",
+"description": "Description\n\nLeader mondial, le Groupe LPG est une entreprise française qui conçoit, depuis 1986, et commercialise aujourd'hui dans plus de 100 pays, auprès des professionnels de la santé, de la beauté et du grand public, des solutions non- agressives et non-invasives de remodelage corporel, de rajeunissement du visage et de physiothérapie.\n  \n  \nLes soins endermologie® sont au coeur de l'efficacité des produits phares du Groupe LPG®, et notamment le CELLU M6 Infinity®, qui réactive les, cellules grâce à un massage mécanique, pour des applications thérapeutiques (cicatrices, drainage lymphatique, oedèmes, brûlures...) et esthétiques (remodelage corporel, cellulite, fermeté, rides...).\n  \n  \nHUBER 360® EVOLUTION permet, quant à lui, d'offrir aux patients une rééducation fonctionnelle globale et ludique.\n\nPoste\n\nAfin d'accompagner l'équipe Marketing dans le suivi de ses projets opérationnels et de communication, nous recherchons un(e) Stagiaire Assistant(e) Chef de Produit Opérationnel au sein du service Marketing.\n  \n  \nVotre mission :\n  \nCo-rattaché(e) à notre Responsable Marketing Stratégique & Communication, votre rôle principal sera de l'accompagner au quotidien ainsi que l'équipe qui lui est rattachée. Vous serez amené(e) à travailler sur des sujets de développement aussi bien qu'opérationnels :\n  \n\n* Veille économique et technologique pour être informé(e) des nouveautés et des tendances des marchés\n\n(esthétique et médical).\n  \n\n* Aide au suivi des développements produits en collaborant avec l'ensemble des services internes (R&D, bureau\n\nd'études, industriel...).\n  \n\n* Mise en place et analyse d'enquêtes de satisfaction clients.\n* Participation à l'élaboration des outils d'aide à la vente (argumentaires, plaquettes...) et communication auprès de la force commerciale.\n* Participation à l'élaboration des supports de communication clients (PLV, tutoriels, vidéos, diaporamas...) en coordination avec les graphistes.\n* Création de contenus, interviews et montages vidéo pour les réseaux sociaux du Groupe, en français et en anglais.\n\n  \nLa liste des missions n'est pas exhaustive et a vocation à s'adapter en fonction des actualités et des projets en cours.\n  \n  \nMarketing direct (marchés beauté et santé)\n  \n\n* Élaboration d'enquêtes.\n* Mise à jour de l'Extranet clients et communication des outils auprès des équipes terrain.\n* Déclinaison des actions de marketing direct sur différents formats (WhatsApp, emailing, SMS...).\n* Soutien aux commerciaux via la création et la mise à disposition de supports de vente, d'outils et l'envoi de documents.\n* Création de contenus visuels, interviews et vidéos pour les réseaux sociaux.\n* Mise en page de documents marketing selon la charte graphique.\n* Veille de marché et veille concurrentielle.\n\n  \nCommunication (marchés beauté, santé et spa)\n  \n\n* Coordination des vitrophanies clients.\n* Rédaction d'articles pour la page ENDERMOMAG du site du Groupe.\n* Suivi et relation avec les clients en matière de conseil marketing et communication.\n* Aide au déploiement de la stratégie RP : relecture de dossiers de presse, mise en cure de journalistes et\n\ncoordination d'événements RP.\n  \n\n* Aide au déploiement de la stratégie d'influence BEAUTÉ & SANTÉ : coordination des tournages et des projets en lien avec les agences.\n\nProfil\n\nVous êtes étudiant(e) en école de commerce ou en formation supérieure équivalente et justifiez idéalement d'une première expérience en marketing produit que vous souhaitez approfondir.\n  \n  \nRigoureux(se), organisé(e), autonome, vous savez également être force de proposition et gérer la complexité.\n  \n  \nVous avez le goût du travail en équipe et êtes doté(e) d'une bonne capacité d'analyse et de synthèse.\n  \n  \nVous avez une attirance pour nos secteurs d'activité de la santé et du bien-être, ainsi que pour les hautes technologies.\n  \n  \nVotre anglais est courant (écrit et oral) et vous maîtrisez le Pack Office.\n  \n  \nVous recherchez une structure à taille humaine et un environnement réactif et\n  \nresponsabilisant, ce stage est fait pour vous.\n  \n  \nCompétences clés :\n  \n\n* Anglais courant (écrit et oral)\n* Maîtrise du Pack Office\n* Rigueur, organisation, autonomie\n* Force de proposition\n* Capacité d'analyse et de synthèse\n* Goût du travail en équipe\n\n  \nFormation :\n  \nBac +4 / Bac +5 - École de commerce ou formation supérieure équivalente.\n  \n  \nModalités de stage :\n  \n\n* Durée du stage : 6 mois\n* Gratification : 950 € bruts par mois\n* Dates : à partir de janvier 2027\n* Lieu de stage : Sophia Antipolis (06)\n\nMot clés: Chef de projet, Graphiste, Chargé de communication",
+"date_posted": "2026-11-28",
+"contract": "internship",
+"distance_km": 21.8,
+"fp": "85e91c7ce8da98c2",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.805,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.54
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [],
 "score": 35
 },
 {
@@ -1231,7 +1229,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.536
+"appris": 0.509
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1257,33 +1255,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.572
-},
-"duree_txt": "6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 35
-},
-{
-"id": "indeed-a31c090d5e9efe08",
-"source": "indeed",
-"title": "Stage Assistant(e) Chef de produits - Petcare / Anti-parasitaires (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=a31c090d5e9efe08",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux de Compagnie, Petcare et Anti-parasitaires. Votre mission portera sur différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) en exploitant notamment les outils d'intelligence artificielle du groupe ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation scientifique et/ou agroalimentaire (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint, la suite Google et des outils d'IA générative (Gemini), est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de fin février 2027**\n------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "112bd72d00e4c125",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.62,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.566
+"appris": 0.538
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1309,7 +1281,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.605
+"appris": 0.589
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1335,35 +1307,9 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.603
+"appris": 0.581
 },
 "duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 35
-},
-{
-"id": "linkedin-4494427640",
-"source": "linkedin",
-"title": "Stagiaire Chef(fe) de Projet – & Innovation IA F/H",
-"company": "VINCI Energies",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494427640",
-"description": "Axians recrute un(e) stagiaire de fin études Chef(fe) de Projet – & Innovation IA\n  \n  \nRattaché(e) au Responsable d'affaires, vous interviendrez sur 4 axes majeurs :\n  \n  \n\n* Planification : encadrement et pilotage des équipes terrain, optimisation de l'ordonnancement et coordination des interventions.\n* Opérations : gestion de projet de A à Z, de la phase de conception à la réalisation, en garantissant le respect des engagements contractuels, des délais et de la qualité.\n* Développement et performance : suivi des KPI, optimisation des outils de pilotage et amélioration continue de la performance opérationnelle et financière.\n* Innovation et Intelligence Artificielle : analyse des modes de fonctionnement existants, identification des opportunités d'intégration de l'IA et déploiement de solutions permettant de simplifier les processus et de faciliter le quotidien des équipes.\n\nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n\n* Étudier les Cahiers des Clauses Techniques Particulières (CCTP) et les contrats associés à l'activité.\n* Participer à l'élaboration et à l'optimisation de l'ordonnancement des déploiements.\n* Contribuer à la planification des interventions et au pilotage des travaux.\n* Participer au suivi des projets et assurer le reporting auprès des chefs de projets et des responsables d'affaires.\n* Analyser les indicateurs de performance (KPI) et proposer des actions correctives.\n* Étudier et proposer des pistes d'amélioration fonctionnelle portant sur la qualité, les délais et l'organisation.\n* Identifier et proposer des leviers d'amélioration de la rentabilité des activités.\n* Réaliser un état des lieux des modes de travail et des processus existants afin d'identifier les tâches chronophages, répétitives ou à faible valeur ajoutée.\n* Identifier les opportunités d'utilisation de l'Intelligence Artificielle pour automatiser certaines tâches, fiabiliser les données et optimiser les processus opérationnels.\n* Proposer et développer des solutions innovantes basées sur l'IA pour simplifier le quotidien des équipes terrain, des chefs de projets et des responsables d'affaires.\n* Contribuer à la digitalisation des outils de suivi, de planification et de reporting, notamment par l'automatisation de tâches et la création d'outils d'aide à la décision.\n* Accompagner les équipes dans l'adoption de ces nouveaux outils et mesurer les gains obtenus en matière de temps, de productivité et de qualité.\n\nVous recherchez un stage de fin études et appréciez les challenges liés au management de projet.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "40bf8ce355e32f28",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.86,
-"domaine": 0.113,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.648
-},
-"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 35
@@ -1387,7 +1333,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.684
+"appris": 0.68
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1395,30 +1341,84 @@
 "score": 35
 },
 {
-"id": "linkedin-4498098912",
-"source": "linkedin",
-"title": "Stage de Fin d'Etudes / PFE - Contrôleur de Gestion Projets (H/F)",
-"company": "Fayat Énergie Services Grands Projets",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498098912",
-"description": "La Division FAYAT ÉNERGIE SERVICES, acteur majeur de la transition énergétique et digitale est la division énergie et digitale du Groupe FAYAT, et accompagne depuis plus de 30 ans les entreprises, territoires, villes et industries dans leur transition énergétique et numérique.Elle propose des solutions complètes de conception, d'installation et d'exploitation dans les domaines du génie électrique, du génie thermique, des solutions digitales et de l'automatisme.Avec 5 000 collaborateurs répartis sur plus de 100 sites en France, FAYAT ÉNERGIE SERVICES s'appuie sur la proximité, la réactivité et une expertise reconnue pour répondre aux besoins des marchés tertiaire, infrastructures d'énergie, industriel, environnemental et du transport.\n  \n  \n  \n  \nDerrière chaque grand projet, des décisions qui font la différence.Comment anticiper les risques financiers ? Comment optimiser la rentabilité d'un projet ? Comment transformer les données en décisions stratégiques ?C'est ce que nous te proposons de découvrir chez FAYAT ÉNERGIE SERVICES Grands Projets\n  \n  \nAux côtés du Directeur Administratif et Financier et en lien direct avec les responsables d'affaires et les équipes opérationnelles, tu découvriras comment se pilote la performance économique d'un projet, de son lancement jusqu'à sa réalisation.\n  \n  \nComprendre et analyser la performance d'un projet\n  \n- Participer au suivi financier des projets : budgets, dépenses engagées, chiffre d'affaires et marges.- Analyser les écarts entre les prévisions et les résultats réels.- Suivre l'avancement des affaires et leur rentabilité.- Identifier les risques financiers et les opportunités d'optimisation.\n  \nPiloter et anticiper les résultats du projet\n  \n- Contribuer à l'élaboration et à l'actualisation des budgets d'affaires.- Participer aux revues d'affaires avec les équipes opérationnelles.- Construire et suivre les indicateurs clés : coûts, marges, avancement et prévisions à terminaison.- Accompagner les responsables d'affaires dans l'analyse de leurs résultats et l'anticipation des dérives.\n  \nOptimiser le pilotage financier des projets\n  \n- Participer à l'amélioration des tableaux de bord de suivi des affaires.- Contribuer à la fiabilisation des données financières et opérationnelles.- Proposer des solutions pour simplifier et automatiser les outils de reporting.- Identifier des pistes d'amélioration pour renforcer la maîtrise des coûts et la rentabilité des projets.\n  \n  \n  \n  \nÉtudiant(e) en dernière année d'école d'ingénieurs, de commerce ou de master universitaire, tu te spécialises en finance, contrôle de gestion, audit ou management de la performance.Tu possèdes un esprit analytique, tu apprécies les problématiques complexes et tu souhaites évoluer dans un environnement où la finance est directement connectée aux enjeux opérationnels.\n  \n  \n  \nPourquoi nous rejoindre ?- Un tremplin vers un CDI dans la Division FAYAT ÉNERGIE SERVICES en intégrant notre parcours Ingénieur débutant (5 000 collaborateurs - 962MEUR de CA)- Une vision 360° du métier de chef de projet- Une montée en compétences rapide, encadrée par un tuteur expérimenté- La découverte des différentes phases de pilotage d'un chantier avec de multiples acteurs- Un tremplin vers un CDI dans la Division\n  \n  \n  \n  \n  \nRef 31873644",
-"date_posted": "2026-12-07",
+"id": "indeed-83c396507ba677c3",
+"source": "indeed",
+"title": "Stage - Assistant(e) Administratif(ve) & Coordination - LBCA",
+"company": "Yacht Club de Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=83c396507ba677c3",
+"description": "Le/la stagiaire participera au fonctionnement quotidien de l’Academy et à la coordination de ses différentes activités.  \n  \nIl/elle apportera un véritable soutien opérationnel dans la gestion administrative des formations, le suivi des participants, la coordination des intervenants, la logistique et l’organisation des événements.  \n  \nDurée : 5 à 6 mois  \n  \n**Missions principales :**  \n\n* Suivi des inscriptions et des dossiers des participants\n* Gestion et mise à jour des plannings de formation\n* Préparation des documents administratifs : convocations, attestations, certificats, licences et dossiers de formation\n* Suivi des paiements, factures et éléments administratifs associés\n* Accueillir et accompagner les participants et formateurs au sein de l’Academy\n* Coordonner les salles, équipements pédagogiques et besoins liés aux différentes sessions\n* Participer à l’organisation des événements de La Belle Classe Academy, notamment le Superyacht Chef Competition\n* Assurer le suivi administratif et logistique des événements\n\n  \n**Profil recherché :**  \n\n* Bac+3 à bac+5 : École de commerce, Administration / Gestion, Événementiel, Management du sport ou du nautisme ou formation équivalente\n* Une première expérience en administration, hospitality, événementiel ou relation client est fortement appréciée\n* Une sensibilité pour l’univers du yachting et du nautisme constitue un véritable atout\n* Très bonne maîtrise de Microsoft 365 : Outlook, Word, Excel et PowerPoint\n* Excellentes capacités d’organisation et de gestion des priorités\n* Capacité à gérer plusieurs dossiers simultanément\n* Autonomie et esprit d’initiative\n* Capacité à travailler en équipe et à coordonner différents interlocuteurs",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 13.3,
+"fp": "be6d9bd5abea5cbd",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.752,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.48
+},
+"duree_txt": "5 à 6 mois",
+"debut_txt": "",
+"mots": [
+"logistique"
+],
+"score": 34
+},
+{
+"id": "indeed-a31c090d5e9efe08",
+"source": "indeed",
+"title": "Stage Assistant(e) Chef de produits - Petcare / Anti-parasitaires (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=a31c090d5e9efe08",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux de Compagnie, Petcare et Anti-parasitaires. Votre mission portera sur différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) en exploitant notamment les outils d'intelligence artificielle du groupe ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation scientifique et/ou agroalimentaire (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint, la suite Google et des outils d'IA générative (Gemini), est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de fin février 2027**\n------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
 "contract": "internship",
 "distance_km": 0.0,
-"fp": "c37a0c0e3333e415",
-"first_seen": "2026-12-07T12:18:35+00:00",
+"fp": "112bd72d00e4c125",
+"first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.932,
-"domaine": 0.0,
+"cv": 0.62,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.526
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 34
+},
+{
+"id": "linkedin-4494427640",
+"source": "linkedin",
+"title": "Stagiaire Chef(fe) de Projet – & Innovation IA F/H",
+"company": "VINCI Energies",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494427640",
+"description": "Axians recrute un(e) stagiaire de fin études Chef(fe) de Projet – & Innovation IA\n  \n  \nRattaché(e) au Responsable d'affaires, vous interviendrez sur 4 axes majeurs :\n  \n  \n\n* Planification : encadrement et pilotage des équipes terrain, optimisation de l'ordonnancement et coordination des interventions.\n* Opérations : gestion de projet de A à Z, de la phase de conception à la réalisation, en garantissant le respect des engagements contractuels, des délais et de la qualité.\n* Développement et performance : suivi des KPI, optimisation des outils de pilotage et amélioration continue de la performance opérationnelle et financière.\n* Innovation et Intelligence Artificielle : analyse des modes de fonctionnement existants, identification des opportunités d'intégration de l'IA et déploiement de solutions permettant de simplifier les processus et de faciliter le quotidien des équipes.\n\nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n\n* Étudier les Cahiers des Clauses Techniques Particulières (CCTP) et les contrats associés à l'activité.\n* Participer à l'élaboration et à l'optimisation de l'ordonnancement des déploiements.\n* Contribuer à la planification des interventions et au pilotage des travaux.\n* Participer au suivi des projets et assurer le reporting auprès des chefs de projets et des responsables d'affaires.\n* Analyser les indicateurs de performance (KPI) et proposer des actions correctives.\n* Étudier et proposer des pistes d'amélioration fonctionnelle portant sur la qualité, les délais et l'organisation.\n* Identifier et proposer des leviers d'amélioration de la rentabilité des activités.\n* Réaliser un état des lieux des modes de travail et des processus existants afin d'identifier les tâches chronophages, répétitives ou à faible valeur ajoutée.\n* Identifier les opportunités d'utilisation de l'Intelligence Artificielle pour automatiser certaines tâches, fiabiliser les données et optimiser les processus opérationnels.\n* Proposer et développer des solutions innovantes basées sur l'IA pour simplifier le quotidien des équipes terrain, des chefs de projets et des responsables d'affaires.\n* Contribuer à la digitalisation des outils de suivi, de planification et de reporting, notamment par l'automatisation de tâches et la création d'outils d'aide à la décision.\n* Accompagner les équipes dans l'adoption de ces nouveaux outils et mesurer les gains obtenus en matière de temps, de productivité et de qualité.\n\nVous recherchez un stage de fin études et appréciez les challenges liés au management de projet.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "40bf8ce355e32f28",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.86,
+"domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.73
+"appris": 0.604
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 35
+"score": 34
 },
 {
 "id": "linkedin-4498222293",
@@ -1439,7 +1439,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.47
+"appris": 0.46
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1467,12 +1467,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.627
+"appris": 0.585
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 34
+"score": 33
 },
 {
 "id": "indeed-03c4c5fed49706fc",
@@ -1493,7 +1493,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.588
+"appris": 0.552
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1519,14 +1519,14 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.261
+"appris": 0.273
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
-"score": 32
+"score": 33
 },
 {
 "id": "linkedin-4497505824",
@@ -1547,7 +1547,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.456
+"appris": 0.414
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1573,7 +1573,7 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.244
+"appris": 0.235
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -1601,7 +1601,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.545
+"appris": 0.523
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1627,7 +1627,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.617
+"appris": 0.578
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1653,7 +1653,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.29
+"appris": 0.286
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1681,7 +1681,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.509
+"appris": 0.486
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -1707,7 +1707,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.606
+"appris": 0.582
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1733,12 +1733,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.579
+"appris": 0.544
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 30
+"score": 29
 },
 {
 "id": "linkedin-4478785968",
@@ -1759,62 +1759,10 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.616
+"appris": 0.567
 },
 "duree_txt": "",
 "debut_txt": "",
-"mots": [],
-"score": 30
-},
-{
-"id": "indeed-f4fb11a3eaa99056",
-"source": "indeed",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "Caisse d'Epargne",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=f4fb11a3eaa99056",
-"description": "**Description de l'entreprise**\n-------------------------------\n\n**Vous être utile.** ***Ça vous dit quelque chose ?***\n\nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise **certifiée Great Place to Work.**\n\nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n\n**En aidant votre région à grandir, vous grandirez avec elle** !\n\nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n\nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n\nVous partagez nos défis, notre énergie et nos valeurs ?\n\n**Alors on vous voit bien chez nous.**\n\n**Poste et missions**\n---------------------\n\nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n\nVous participerez également à leurs côtés a :\n\n* Réaliser des études géomarketing\n\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\n**Profil et compétences requises**\n----------------------------------\n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\n  \n\n**Informations complémentaires sur le poste**\n---------------------------------------------\n\nNotre processus de recrutement :\n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n\nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "4ff3bdf30040c200",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.514,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.396
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 29
-},
-{
-"id": "linkedin-4493031967",
-"source": "linkedin",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493031967",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "93a1f7d84e8b8885",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.483,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.416
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
 "mots": [],
 "score": 29
 },
@@ -1837,7 +1785,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.485
+"appris": 0.462
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -1865,12 +1813,64 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.503
+"appris": 0.486
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 29
+},
+{
+"id": "indeed-f4fb11a3eaa99056",
+"source": "indeed",
+"title": "Stage - Assistant Marketing - Nice",
+"company": "Caisse d'Epargne",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=f4fb11a3eaa99056",
+"description": "**Description de l'entreprise**\n-------------------------------\n\n**Vous être utile.** ***Ça vous dit quelque chose ?***\n\nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise **certifiée Great Place to Work.**\n\nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n\n**En aidant votre région à grandir, vous grandirez avec elle** !\n\nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n\nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n\nVous partagez nos défis, notre énergie et nos valeurs ?\n\n**Alors on vous voit bien chez nous.**\n\n**Poste et missions**\n---------------------\n\nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n\nVous participerez également à leurs côtés a :\n\n* Réaliser des études géomarketing\n\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\n**Profil et compétences requises**\n----------------------------------\n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\n  \n\n**Informations complémentaires sur le poste**\n---------------------------------------------\n\nNotre processus de recrutement :\n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n\nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "4ff3bdf30040c200",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.514,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.361
+},
+"duree_txt": "4 à 6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 28
+},
+{
+"id": "linkedin-4493031967",
+"source": "linkedin",
+"title": "Stage - Assistant Marketing - Nice",
+"company": "CAISSE D'EPARGNE COTE D'AZUR",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4493031967",
+"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "93a1f7d84e8b8885",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.483,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.372
+},
+"duree_txt": "4 à 6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 28
 },
 {
 "id": "linkedin-4487325113",
@@ -1891,7 +1891,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.449
+"appris": 0.429
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1917,7 +1917,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.348
+"appris": 0.347
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -1945,12 +1945,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.487
+"appris": 0.424
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 28
+"score": 27
 },
 {
 "id": "linkedin-4488399091",
@@ -1971,65 +1971,13 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.217
+"appris": 0.21
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
-"score": 27
-},
-{
-"id": "indeed-f4a49c4688d961aa",
-"source": "indeed",
-"title": "Stage Assistant(e) Chef de produits - médicaments (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=f4a49c4688d961aa",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à des chefs de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des médicaments pour Animaux de Compagnie (notamment de médecine interne, médecine spécialisée et vaccins). Votre mission portera sur ces différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation marketing et/ou ingénieur agronome/biologie/pharmaceutique (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint et la suite Google, est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "272522dc9a6e78f7",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.564,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.521
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 27
-},
-{
-"id": "linkedin-4499227909",
-"source": "linkedin",
-"title": "Stage - Chargé(e) de CRM et Projets Marketing",
-"company": "TRAINSWEATEAT",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4499227909",
-"description": "",
-"date_posted": "2026-12-07",
-"contract": "",
-"distance_km": 0.0,
-"fp": "123b4defa66f20e4",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.663,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.496
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
 "score": 27
 },
 {
@@ -2051,7 +1999,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.573
+"appris": 0.536
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2059,31 +2007,55 @@
 "score": 27
 },
 {
-"id": "indeed-cd9e1b3f5cdde567",
+"id": "indeed-f4a49c4688d961aa",
 "source": "indeed",
-"title": "STAGE LONG - Boutique Assistant - Nice",
-"company": "Cartier",
+"title": "Stage Assistant(e) Chef de produits - médicaments (H/F)",
+"company": "Virbac",
 "location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=cd9e1b3f5cdde567",
-"description": "The story of Cartier is founded on audacity and passion. For more than 170 years we have embraced a bold, pioneering spirit that continues to inspire our teams across all Métiers from our boutiques to our workshops and corporate offices. Our 9000+ colleagues of 105 nationalities are united by a shared independent spirit and commitment to excellence, striving to continuously enrich our Maison’s heritage by pushing the boundaries of creativity.\n\n*Numéro 1 mondial de la Joaillerie et n°2 de l'horlogerie de prestige, Cartier fait rimer savoir-faire et excellence depuis 1847. Bien plus qu'une simple entreprise, la Maison a su faire de ses créations de véritables mythes, et ce, grâce à des hommes et des femmes qui font de leur passion leur métier.*\n\n  \n\nAmbassadeur de la Maison Cartier, vous êtes responsable de l’accueil du client dès son entrée dans la boutique. Vous assistez les vendeurs pendant les ventes et participez activement au bon fonctionnement de la boutique.\n\nVOS MISSIONS\n\n**Ambassadeur Maison**\n\n* Incarne de manière exemplaire l’image et les valeurs de la Maison.\n* Respect du grooming\n  \n\n**Accueil des clients**\n\n* Welcoming, découverte de leur intention, installation, commande et service de boissons.\n* Organise l’approvisionnement et la parfaite tenue au quotidien des postes boissons et traiteurs au sein de la boutique.\n  \n\n**Soutien aux vendeurs**\n\n* Packaging : réalisation de paquets cadeaux, mise à disposition des certificats de garantie\n* Double-check : réaliser une deuxième vérification du numéro de série des créations avant facturation par le vendeur\n  \n\n**Réalisation des actions de personnalisation et d’entretien rapide**  \nAprès une formation dédiée :\n\n* Réaliser des nettoyages et service éclat de créations\n* Changement des cordons de bracelet\n  \n\n**Acteur clé de la bonne tenue de la boutique**\n\n* Veille au rangement et à la propreté de la surface de vente et des backoffice\n* Préparation et rangement des tables de ventes : s’assurer que les tables de ventes sont équipées de tous les outils nécessaires\n* Participe à la maintenance de la boutique en collectant et remontant les besoins à l’équipe Managériale.\n* Coordonne les commandes de consommables et du matériel de bureau\n  \n\n**Les énoncés de responsabilités clés qui précèdent visent à décrire la nature générale et le niveau du**  \n**travail effectué par les personnes affectées à ce poste. Il ne s’agit pas d’une liste exhaustive de toutes les**  \n**responsabilités, fonctions et compétences requises du personnel affecté à ce poste.**\n\nPROFIL RECHERCHE\n\n  \n\n* Etudiant(e) en école de commerce ou université, Bac +2 / +3 / +4 / +5\n\n* Langue : Français & Anglais courant\n\n* Excellent relationnel & service client\n\n* Prendre des initiatives\n\n* Disponibilité\n\n* Réactivité\n\n* Orientation Client\n\n* Esprit d’équipe\n\n* Sensibilité au secteur du Luxe et du Retail\n\n* Capacité d’écoute\n\n  \n\n**Stage de 6 mois à pourvoir à partir de Décembre 2026 ou Janvier 2027 à Nice.**",
+"url": "https://fr.indeed.com/viewjob?jk=f4a49c4688d961aa",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à des chefs de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des médicaments pour Animaux de Compagnie (notamment de médecine interne, médecine spécialisée et vaccins). Votre mission portera sur ces différentes gammes et inclura les volets suivants :\n\n* Vous mènerez des analyses de marché, suivi de prix, veille concurrentielle ;\n* Vous participerez à l'élaboration de nouvelles campagnes de promotion à destination de la force de vente et au travers de supports de formation, outils de communication et de promotion interne et externe sous différents formats (print, digital) ;\n* Vous contribuerez aux lancements de nouveaux produits ;\n* Vous serez en charge du suivi et de l'analyse des performances des différents produits.\n\n**Votre profil ?**\n------------------\n\nDe formation marketing et/ou ingénieur agronome/biologie/pharmaceutique (niveau Bac+5), vous disposez d'une appétence certaine pour le marketing.\n\nUne excellente maîtrise de l'outil informatique, en particulier Excel, Powerpoint et la suite Google, est indispensable. Un bon niveau d'anglais est souhaitable.\n\nVotre rigueur, votre capacité d'adaptation et votre curiosité sont vos meilleurs atouts pour réussir ce stage.\n\nVous souhaitez intégrer une équipe dynamique dans une entreprise en forte évolution, rejoignez-nous !\n\nVirbac s'engage depuis plusieurs années en faveur de la diversité et de l'égalité des chances notamment sur la question du handicap. Tous nos postes sont ouverts aux personnes en situation de handicap.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
 "date_posted": "2026-11-24",
-"contract": "fulltime",
+"contract": "internship",
 "distance_km": 0.0,
-"fp": "8d42b88d5c9683af",
-"first_seen": "2026-11-30T20:53:50+00:00",
+"fp": "272522dc9a6e78f7",
+"first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.599,
-"domaine": 0.274,
+"cv": 0.564,
+"domaine": 0.039,
 "titre": 0.0,
-"debut": 0.1,
-"duree": 1.0,
-"appris": 0.232
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.474
 },
-"duree_txt": "6 mois",
-"debut_txt": "décembre",
-"mots": [
-"approvisionnement"
-],
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4499227909",
+"source": "linkedin",
+"title": "Stage - Chargé(e) de CRM et Projets Marketing",
+"company": "TRAINSWEATEAT",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4499227909",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 0.0,
+"fp": "123b4defa66f20e4",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.663,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.464
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
 "score": 26
 },
 {
@@ -2105,7 +2077,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.448
+"appris": 0.429
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2131,12 +2103,40 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.496
+"appris": 0.468
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 26
+},
+{
+"id": "indeed-cd9e1b3f5cdde567",
+"source": "indeed",
+"title": "STAGE LONG - Boutique Assistant - Nice",
+"company": "Cartier",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=cd9e1b3f5cdde567",
+"description": "The story of Cartier is founded on audacity and passion. For more than 170 years we have embraced a bold, pioneering spirit that continues to inspire our teams across all Métiers from our boutiques to our workshops and corporate offices. Our 9000+ colleagues of 105 nationalities are united by a shared independent spirit and commitment to excellence, striving to continuously enrich our Maison’s heritage by pushing the boundaries of creativity.\n\n*Numéro 1 mondial de la Joaillerie et n°2 de l'horlogerie de prestige, Cartier fait rimer savoir-faire et excellence depuis 1847. Bien plus qu'une simple entreprise, la Maison a su faire de ses créations de véritables mythes, et ce, grâce à des hommes et des femmes qui font de leur passion leur métier.*\n\n  \n\nAmbassadeur de la Maison Cartier, vous êtes responsable de l’accueil du client dès son entrée dans la boutique. Vous assistez les vendeurs pendant les ventes et participez activement au bon fonctionnement de la boutique.\n\nVOS MISSIONS\n\n**Ambassadeur Maison**\n\n* Incarne de manière exemplaire l’image et les valeurs de la Maison.\n* Respect du grooming\n  \n\n**Accueil des clients**\n\n* Welcoming, découverte de leur intention, installation, commande et service de boissons.\n* Organise l’approvisionnement et la parfaite tenue au quotidien des postes boissons et traiteurs au sein de la boutique.\n  \n\n**Soutien aux vendeurs**\n\n* Packaging : réalisation de paquets cadeaux, mise à disposition des certificats de garantie\n* Double-check : réaliser une deuxième vérification du numéro de série des créations avant facturation par le vendeur\n  \n\n**Réalisation des actions de personnalisation et d’entretien rapide**  \nAprès une formation dédiée :\n\n* Réaliser des nettoyages et service éclat de créations\n* Changement des cordons de bracelet\n  \n\n**Acteur clé de la bonne tenue de la boutique**\n\n* Veille au rangement et à la propreté de la surface de vente et des backoffice\n* Préparation et rangement des tables de ventes : s’assurer que les tables de ventes sont équipées de tous les outils nécessaires\n* Participe à la maintenance de la boutique en collectant et remontant les besoins à l’équipe Managériale.\n* Coordonne les commandes de consommables et du matériel de bureau\n  \n\n**Les énoncés de responsabilités clés qui précèdent visent à décrire la nature générale et le niveau du**  \n**travail effectué par les personnes affectées à ce poste. Il ne s’agit pas d’une liste exhaustive de toutes les**  \n**responsabilités, fonctions et compétences requises du personnel affecté à ce poste.**\n\nPROFIL RECHERCHE\n\n  \n\n* Etudiant(e) en école de commerce ou université, Bac +2 / +3 / +4 / +5\n\n* Langue : Français & Anglais courant\n\n* Excellent relationnel & service client\n\n* Prendre des initiatives\n\n* Disponibilité\n\n* Réactivité\n\n* Orientation Client\n\n* Esprit d’équipe\n\n* Sensibilité au secteur du Luxe et du Retail\n\n* Capacité d’écoute\n\n  \n\n**Stage de 6 mois à pourvoir à partir de Décembre 2026 ou Janvier 2027 à Nice.**",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "8d42b88d5c9683af",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.599,
+"domaine": 0.274,
+"titre": 0.0,
+"debut": 0.1,
+"duree": 1.0,
+"appris": 0.218
+},
+"duree_txt": "6 mois",
+"debut_txt": "décembre",
+"mots": [
+"approvisionnement"
+],
+"score": 25
 },
 {
 "id": "linkedin-4495807222",
@@ -2157,35 +2157,9 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.517
+"appris": 0.472
 },
 "duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 26
-},
-{
-"id": "linkedin-4496721282",
-"source": "linkedin",
-"title": "Event assistant (registration) - Internship 6 months",
-"company": "European Society of Cardiology",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496721282",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 16.0,
-"fp": "5d3fc40515793b9d",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.549,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.367
-},
-"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 25
@@ -2209,33 +2183,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.503
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 25
-},
-{
-"id": "linkedin-4494842224",
-"source": "linkedin",
-"title": "Internship - AI Project Management Officer (AI PMO)",
-"company": "Cintoo",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494842224",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 16.0,
-"fp": "390a3a55c78e1b4b",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.556,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.461
+"appris": 0.46
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2261,7 +2209,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.498
+"appris": 0.46
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2287,7 +2235,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.518
+"appris": 0.486
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2313,12 +2261,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.522
+"appris": 0.499
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 25
+},
+{
+"id": "linkedin-4496721282",
+"source": "linkedin",
+"title": "Event assistant (registration) - Internship 6 months",
+"company": "European Society of Cardiology",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496721282",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 16.0,
+"fp": "5d3fc40515793b9d",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.549,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.316
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 24
 },
 {
 "id": "indeed-4f505204ca1963e3",
@@ -2339,7 +2313,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.505
+"appris": 0.461
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2365,7 +2339,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.515
+"appris": 0.478
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2391,12 +2365,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.511
+"appris": 0.46
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 24
+},
+{
+"id": "linkedin-4494842224",
+"source": "linkedin",
+"title": "Internship - AI Project Management Officer (AI PMO)",
+"company": "Cintoo",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494842224",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 16.0,
+"fp": "390a3a55c78e1b4b",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.556,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.378
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 23
 },
 {
 "id": "linkedin-4494629465",
@@ -2417,12 +2417,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.556
+"appris": 0.484
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4496366298",
@@ -2443,12 +2443,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.481
+"appris": 0.426
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4499428010",
@@ -2469,12 +2469,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.474
+"appris": 0.436
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4496948592",
@@ -2495,7 +2495,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.516
+"appris": 0.474
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2521,7 +2521,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.308
+"appris": 0.304
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2547,7 +2547,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.48
+"appris": 0.454
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2573,12 +2573,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.477
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "hellowork-85271490",
@@ -2599,38 +2599,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.61
+"appris": 0.552
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4479647352",
-"source": "linkedin",
-"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4479647352",
-"description": "",
-"date_posted": "2026-11-28",
-"contract": "",
-"distance_km": 19.5,
-"fp": "4b6136dfcbad0192",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.228,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.543
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "hellowork-83675345",
@@ -2651,38 +2625,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.605
+"appris": 0.548
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4498678831",
-"source": "linkedin",
-"title": "Software Engineer Intern",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498678831",
-"description": "",
-"date_posted": "2026-12-08",
-"contract": "",
-"distance_km": 19.5,
-"fp": "b660ac6c3013936e",
-"first_seen": "2026-12-08T18:04:41+00:00",
-"parts": {
-"cv": 0.393,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.462
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "hellowork-85527221",
@@ -2703,12 +2651,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.596
+"appris": 0.545
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 22
+},
+{
+"id": "linkedin-4479647352",
+"source": "linkedin",
+"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4479647352",
+"description": "",
+"date_posted": "2026-11-28",
+"contract": "",
+"distance_km": 19.5,
+"fp": "4b6136dfcbad0192",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.228,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.424
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 21
 },
 {
 "id": "linkedin-4496722126",
@@ -2729,38 +2703,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.484
+"appris": 0.435
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
-},
-{
-"id": "linkedin-4479645491",
-"source": "linkedin",
-"title": "Tools & Flows Applications Engineering Intern",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4479645491",
-"description": "",
-"date_posted": "2026-11-28",
-"contract": "",
-"distance_km": 19.5,
-"fp": "a51691c35c1e5ea2",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.255,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.504
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 22
+"score": 21
 },
 {
 "id": "hellowork-85697637",
@@ -2781,12 +2729,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.569
+"appris": 0.507
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
+"score": 21
 },
 {
 "id": "linkedin-4499243610",
@@ -2807,33 +2755,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.368
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 22
-},
-{
-"id": "linkedin-4488538317",
-"source": "linkedin",
-"title": "Assistant Conducteur travaux H/F - Stage",
-"company": "GCC, l’ETI de préférence",
-"location": "Villeneuve-Loubet, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4488538317",
-"description": "",
-"date_posted": "2026-11-26",
-"contract": "",
-"distance_km": 12.6,
-"fp": "82809c10ee924889",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.298,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.449
+"appris": 0.323
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2859,7 +2781,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.275
+"appris": 0.263
 },
 "duree_txt": "",
 "debut_txt": "novembre",
@@ -2885,7 +2807,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.372
+"appris": 0.343
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2911,12 +2833,90 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.587
+"appris": 0.535
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 21
+},
+{
+"id": "linkedin-4498678831",
+"source": "linkedin",
+"title": "Software Engineer Intern",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498678831",
+"description": "",
+"date_posted": "2026-12-08",
+"contract": "",
+"distance_km": 19.5,
+"fp": "b660ac6c3013936e",
+"first_seen": "2026-12-08T18:04:41+00:00",
+"parts": {
+"cv": 0.393,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.329
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4479645491",
+"source": "linkedin",
+"title": "Tools & Flows Applications Engineering Intern",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4479645491",
+"description": "",
+"date_posted": "2026-11-28",
+"contract": "",
+"distance_km": 19.5,
+"fp": "a51691c35c1e5ea2",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.255,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.396
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4488538317",
+"source": "linkedin",
+"title": "Assistant Conducteur travaux H/F - Stage",
+"company": "GCC, l’ETI de préférence",
+"location": "Villeneuve-Loubet, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4488538317",
+"description": "",
+"date_posted": "2026-11-26",
+"contract": "",
+"distance_km": 12.6,
+"fp": "82809c10ee924889",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.298,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.385
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
 },
 {
 "id": "linkedin-4473344907",
@@ -2937,12 +2937,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.5
+"appris": 0.428
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "linkedin-4497545448",
@@ -2963,7 +2963,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.348
+"appris": 0.326
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2989,12 +2989,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.401
+"appris": 0.345
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "hellowork-85722965",
@@ -3015,12 +3015,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.536
+"appris": 0.475
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "hellowork-85736848",
@@ -3041,12 +3041,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.539
+"appris": 0.468
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "hellowork-85944825",
@@ -3067,12 +3067,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.503
+"appris": 0.434
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20,
+"score": 19,
 "autres_sources": []
 },
 {
@@ -3094,12 +3094,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.485
+"appris": 0.408
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "linkedin-4499025412",
@@ -3120,12 +3120,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.433
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "linkedin-4496793684",
@@ -3146,12 +3146,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.306
+"appris": 0.265
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 18
 },
 {
 "id": "linkedin-4496685036",
@@ -3172,12 +3172,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.353
+"appris": 0.312
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 18
 },
 {
 "id": "linkedin-4468383952",
@@ -3198,12 +3198,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.399
+"appris": 0.347
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
+"score": 18
 },
 {
 "id": "linkedin-4495523738",
@@ -3224,38 +3224,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.347
+"appris": 0.313
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4478477642",
-"source": "linkedin",
-"title": "Technical Writer Intern - Stagiaire Rédacteur Technique",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4478477642",
-"description": "",
-"date_posted": "2026-11-26",
-"contract": "",
-"distance_km": 19.5,
-"fp": "3dea1c6dae6ed820",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.157,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.396
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
+"score": 18
 },
 {
 "id": "hellowork-84284252",
@@ -3276,12 +3250,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.447
+"appris": 0.391
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 18
+},
+{
+"id": "linkedin-4478477642",
+"source": "linkedin",
+"title": "Technical Writer Intern - Stagiaire Rédacteur Technique",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4478477642",
+"description": "",
+"date_posted": "2026-11-26",
+"contract": "",
+"distance_km": 19.5,
+"fp": "3dea1c6dae6ed820",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.157,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.307
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 17
 },
 {
 "id": "hellowork-85457148",
@@ -3302,33 +3302,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.443
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 18
-},
-{
-"id": "linkedin-4493824445",
-"source": "linkedin",
-"title": "Crewing Assistant Intern",
-"company": "The Crew Network",
-"location": "Antibes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493824445",
-"description": "",
-"date_posted": "2026-11-26",
-"contract": "",
-"distance_km": 17.8,
-"fp": "d418e4ad4d4478d4",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.141,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.342
+"appris": 0.382
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3354,12 +3328,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.309
+"appris": 0.256
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
+},
+{
+"id": "linkedin-4493824445",
+"source": "linkedin",
+"title": "Crewing Assistant Intern",
+"company": "The Crew Network",
+"location": "Antibes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4493824445",
+"description": "",
+"date_posted": "2026-11-26",
+"contract": "",
+"distance_km": 17.8,
+"fp": "d418e4ad4d4478d4",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.141,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.258
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
 },
 {
 "id": "linkedin-4489466239",
@@ -3380,7 +3380,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.205
+"appris": 0.186
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3641,12 +3641,12 @@
 "at": "2026-12-08T18:08"
 }
 },
-"updated": "2026-12-08T18:04:41+00:00",
+"updated": "2026-12-08T18:46:44+00:00",
 "apprentissage": {
-"n_avis": 14,
+"n_avis": 15,
 "n_pos": 5,
-"n_neg": 9,
-"poids_appris": 0.23,
+"n_neg": 10,
+"poids_appris": 0.25,
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
