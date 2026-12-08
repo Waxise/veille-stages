@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.555
+"appris": 0.556
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -44,12 +44,12 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.64,
+"cv": 0.637,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.379
+"appris": 0.378
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -75,7 +75,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.71,
+"cv": 0.707,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -104,7 +104,7 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.304,
+"cv": 0.307,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
@@ -134,7 +134,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.354,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -148,7 +148,7 @@
 "supply planning",
 "planning"
 ],
-"score": 67,
+"score": 68,
 "autres_sources": [
 {
 "source": "hellowork",
@@ -170,12 +170,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.578,
+"cv": 0.576,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.61
+"appris": 0.609
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -199,7 +199,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.701,
+"cv": 0.698,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -264,12 +264,12 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.135,
+"cv": 0.134,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.59
+"appris": 0.589
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -293,12 +293,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.782,
+"cv": 0.783,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.614
+"appris": 0.615
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -322,7 +322,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.086,
+"cv": 0.085,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -351,7 +351,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.321,
+"cv": 0.323,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -380,7 +380,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.669,
+"cv": 0.666,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -415,7 +415,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.553
+"appris": 0.552
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -438,12 +438,12 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.496,
+"cv": 0.495,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.329
+"appris": 0.33
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -472,7 +472,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.512
+"appris": 0.511
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -495,12 +495,12 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.834,
+"cv": 0.835,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.624
+"appris": 0.625
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -556,7 +556,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.346,
+"cv": 0.348,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -569,7 +569,7 @@
 "operations",
 "opérations"
 ],
-"score": 46
+"score": 47
 },
 {
 "id": "indeed-55935db99473d069",
@@ -585,7 +585,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.453,
+"cv": 0.454,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -614,7 +614,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.647,
+"cv": 0.645,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -643,12 +643,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.614,
+"cv": 0.612,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.684
+"appris": 0.683
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -672,7 +672,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.694,
+"cv": 0.691,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -700,7 +700,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.655,
+"cv": 0.653,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -733,7 +733,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.679
+"appris": 0.68
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -754,12 +754,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.327,
+"cv": 0.33,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.379
+"appris": 0.38
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -815,12 +815,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.209,
+"cv": 0.207,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.626
+"appris": 0.625
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -843,7 +843,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.605,
+"cv": 0.603,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -871,12 +871,12 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.151,
+"cv": 0.15,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.639
+"appris": 0.645
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -910,7 +910,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.676
+"appris": 0.677
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -931,12 +931,12 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.908,
+"cv": 0.909,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.789
+"appris": 0.79
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -963,7 +963,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.86,
+"cv": 0.861,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -989,12 +989,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.725,
+"cv": 0.721,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.508
+"appris": 0.507
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1024,7 +1024,7 @@
 "fp": "c37a0c0e3333e415",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.932,
+"cv": 0.933,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1034,6 +1034,34 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
+"score": 38
+},
+{
+"id": "linkedin-4500039424",
+"source": "linkedin",
+"title": "Chargé(e) d'études PGSSE - Stage 4 à 6 mois",
+"company": "Eau d'Azur",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500039424",
+"description": "Eau d’Azur, établissement public à caractère industriel et commercial assure la gestion du service public de l’eau potable et de l’assainissement sur 51 communes de la Métropole Nice Côte d’Azur.\n  \n  \n**Pourquoi rejoindre EAU d’AZUR ?**\n**Un Métier Qui Compte**\nChaque jour, votre travail contribue à un service public essentiel : fournir une eau de qualité et protéger cette ressource précieuse.\n  \n  \n**Stabilité & Développement**\nCDI au sein d’un établissement public solide et reconnu, formations régulières pour développer vos compétences.\n  \n  \n**Conditions Attractives**\nVotre salaire sera défini en fonction de vos compétences et de votre profil, tout en veillant à garantir une certaine équité au sein de nos équipes, mutuelle d’entreprise, prime d’intéressement, congés + 15 jours de RTT, CSE avantageux et équilibre vie professionnelle / vie personnelle.\n  \n  \n**Votre expérience peut faire la différence !**\nSi vous souhaitez mettre vos compétences au service d’un service public essentiel, rejoignez une structure solide et reconnue.\n  \n  \n**Avantages**\n\n* RTT\n* Mutuelle\n* Intéressement\n* Chèques cadeaux\n* 75% prise en charge de l'abonnement de transport en commun\n\n**Exploitation et fiabilisation des données – Excel / Power Query :**\n\n* Collecter et consolider les données de qualité de l’eau et les diagnostics PGSSE des sites déjà étudiés.\n* Vérifier leur cohérence, les fiabiliser et croiser les différentes sources pour constituer des bases de données exploitables.\n* Optimiser le traitement et l’actualisation des données, notamment avec Power Query.\n\n**Développement D’outils De Pilotage – Power BI**\n\n* Concevoir un tableau de bord dynamique pour cartographier les dangers, suivre la criticité des installations et identifier les sites prioritaires.\n\n**Analyse des risques techniques et sanitaires - PGSSE**\n\n* Participer à l’évaluation des risques de nouveaux sites selon la méthodologie ASTEE adaptée à l’eau potable.\n* Construire un modèle d’évaluation réutilisable pour les futurs diagnostics.\n\n**Plan D’actions Et Démarche Qualité**\n\n* Élaborer, avec les responsables techniques et exploitants, des fiches réflexes relatives aux situations d’urgence identifiées.\n* Structurer et harmoniser ces supports pour faciliter leur intégration dans la démarche qualité globale.\n\nNous recherchons un(e) étudiant(e) en Bac +4 ou Bac +5, issu(e) d'une formation en école d'ingénieur ou en Master, avec une spécialisation en Qualité, Eau, Environnement. Une attention particulière sera portée aux candidatures issues de l'ENGEES et de Polytech.\n  \n  \nLe profil recherché devra avant tout présenter un fort intérêt pour le traitement, l'exploitation et l'analyse de données. Une très bonne maîtrise d'Excel et de ses fonctionnalités avancées (formules, fonctions de recherche, traitement, structuration et croisement de données) est indispensable. Des connaissances en Power Query et Power BI seront particulièrement appréciées, de même qu'une capacité à exploiter des données, à identifier des tendances et à produire des analyses pertinentes pour faciliter la prise de décision.\n  \n  \nUne sensibilité aux enjeux de la qualité de l'eau potable et de la gestion des risques constituera un atout.\n  \n  \nNous recherchons une personne rigoureuse, organisée et dotée d'un bon esprit d'analyse et de synthèse, faisant preuve de curiosité, d'autonomie et d'adaptabilité. Une première expérience ou la réalisation d'un projet en lien avec la data, le traitement ou l'analyse de données serait un plus.",
+"date_posted": "2026-12-08",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "13bbff2c8f1a9847",
+"first_seen": "2026-12-08T23:14:59+00:00",
+"parts": {
+"cv": 0.774,
+"domaine": 0.213,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.544
+},
+"duree_txt": "4 à 6 mois",
+"debut_txt": "",
+"mots": [
+"commercial"
+],
 "score": 38
 },
 {
@@ -1050,12 +1078,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.718,
+"cv": 0.715,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.484
+"appris": 0.483
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1080,7 +1108,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.758,
+"cv": 0.754,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -1109,12 +1137,12 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.795,
+"cv": 0.796,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.522
+"appris": 0.523
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -1135,7 +1163,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.57,
+"cv": 0.569,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -1163,12 +1191,12 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.805,
+"cv": 0.806,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.565
+"appris": 0.566
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1189,7 +1217,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.632,
+"cv": 0.63,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1215,12 +1243,12 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.767,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.624
+"appris": 0.623
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1241,12 +1269,12 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.744,
+"cv": 0.741,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.626
+"appris": 0.625
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1267,7 +1295,7 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.887,
+"cv": 0.888,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1293,7 +1321,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.62,
+"cv": 0.619,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1319,7 +1347,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.788,
+"cv": 0.79,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1373,12 +1401,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.737,
+"cv": 0.734,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.525
+"appris": 0.524
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1399,7 +1427,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.752,
+"cv": 0.748,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1427,7 +1455,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.681,
+"cv": 0.679,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -1455,12 +1483,12 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.358,
+"cv": 0.359,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1488,7 +1516,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.585,
+"cv": 0.584,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1514,7 +1542,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.82,
+"cv": 0.821,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1540,7 +1568,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.675,
+"cv": 0.672,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1566,12 +1594,12 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.827,
+"cv": 0.828,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.456
+"appris": 0.457
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1597,7 +1625,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.512
+"appris": 0.513
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -1618,7 +1646,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.731,
+"cv": 0.727,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1644,7 +1672,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.687,
+"cv": 0.685,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1670,7 +1698,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.386,
+"cv": 0.387,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1698,7 +1726,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.507,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1724,7 +1752,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.626,
+"cv": 0.624,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1752,7 +1780,7 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.192,
+"cv": 0.19,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
@@ -1780,7 +1808,7 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.813,
+"cv": 0.815,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1858,12 +1886,12 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.846,
+"cv": 0.847,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.471
+"appris": 0.472
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1884,12 +1912,12 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.2,
+"cv": 0.198,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.245
+"appris": 0.244
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1912,12 +1940,12 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.765,
+"cv": 0.761,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.483
+"appris": 0.482
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1938,7 +1966,7 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.527,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1964,7 +1992,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.564,
+"cv": 0.563,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1990,7 +2018,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.661,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2016,7 +2044,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.593,
+"cv": 0.591,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2042,7 +2070,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.242,
+"cv": 0.24,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2096,7 +2124,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.521,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2200,7 +2228,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.126,
+"cv": 0.125,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2228,7 +2256,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.599,
+"cv": 0.598,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -2282,7 +2310,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.441,
+"cv": 0.442,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2308,7 +2336,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.549,
+"cv": 0.548,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2334,7 +2362,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.419,
+"cv": 0.42,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2386,12 +2414,12 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.555,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.433
+"appris": 0.432
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2412,7 +2440,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.292,
+"cv": 0.294,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2464,7 +2492,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.333,
+"cv": 0.335,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2490,7 +2518,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.426,
+"cv": 0.427,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2516,7 +2544,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.313,
+"cv": 0.316,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2542,12 +2570,12 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.112,
+"cv": 0.11,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.567
+"appris": 0.566
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2568,12 +2596,12 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.094,
+"cv": 0.093,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.557
+"appris": 0.556
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2594,7 +2622,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.366,
+"cv": 0.367,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2620,7 +2648,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.339,
+"cv": 0.341,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2646,38 +2674,12 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.069,
+"cv": 0.068,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.551
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4479647352",
-"source": "linkedin",
-"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4479647352",
-"description": "",
-"date_posted": "2026-11-28",
-"contract": "",
-"distance_km": 19.5,
-"fp": "4b6136dfcbad0192",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.228,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.458
+"appris": 0.55
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2698,7 +2700,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.277,
+"cv": 0.28,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2724,7 +2726,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.079,
+"cv": 0.078,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2735,6 +2737,32 @@
 "debut_txt": "",
 "mots": [],
 "score": 23
+},
+{
+"id": "linkedin-4479647352",
+"source": "linkedin",
+"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4479647352",
+"description": "",
+"date_posted": "2026-11-28",
+"contract": "",
+"distance_km": 19.5,
+"fp": "4b6136dfcbad0192",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.226,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.457
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
 },
 {
 "id": "linkedin-4499243610",
@@ -2750,7 +2778,7 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.469,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2776,12 +2804,12 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.875,
+"cv": 0.876,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.271
+"appris": 0.272
 },
 "duree_txt": "",
 "debut_txt": "novembre",
@@ -2807,7 +2835,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.527
+"appris": 0.526
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2828,7 +2856,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.393,
+"cv": 0.394,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2854,12 +2882,12 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.255,
+"cv": 0.252,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.436
+"appris": 0.435
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2880,12 +2908,12 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.298,
+"cv": 0.3,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.419
+"appris": 0.42
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2906,12 +2934,38 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.173,
+"cv": 0.172,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.448
+"appris": 0.447
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "linkedin-4499856853",
+"source": "linkedin",
+"title": "Stage - Assistant(e) Ressources Humaines H/F",
+"company": "Quantificare",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499856853",
+"description": "",
+"date_posted": "2026-12-08",
+"contract": "",
+"distance_km": 16.0,
+"fp": "69b2c2bf547363d5",
+"first_seen": "2026-12-08T23:14:59+00:00",
+"parts": {
+"cv": 0.265,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2932,7 +2986,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.402,
+"cv": 0.403,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2963,7 +3017,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.485
+"appris": 0.484
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2989,7 +3043,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.491
+"appris": 0.49
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3010,12 +3064,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.219,
+"cv": 0.217,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.401
+"appris": 0.4
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3036,7 +3090,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.372,
+"cv": 0.374,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3062,12 +3116,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.233,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.351
+"appris": 0.35
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3115,12 +3169,12 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.105,
+"cv": 0.104,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.415
+"appris": 0.414
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3141,7 +3195,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.38,
+"cv": 0.381,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3167,7 +3221,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.285,
+"cv": 0.288,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3193,7 +3247,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.184,
+"cv": 0.183,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3219,7 +3273,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.269,
+"cv": 0.272,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3245,12 +3299,12 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.041,
+"cv": 0.04,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.398
+"appris": 0.397
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3271,12 +3325,12 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.157,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.342
+"appris": 0.341
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3302,7 +3356,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.377
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3323,12 +3377,12 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.141,
+"cv": 0.14,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.29
+"appris": 0.289
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3349,12 +3403,12 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.168,
+"cv": 0.166,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.26
+"appris": 0.259
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3375,12 +3429,12 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.249,
+"cv": 0.246,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.173
+"appris": 0.172
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3601,47 +3655,54 @@
 "linkedin-4499835594": "2026-12-08",
 "indeed-3fef577660f78f56": "2026-12-08",
 "indeed-cd1c6840b3252fe5": "2026-12-08",
-"indeed-860be8a0e1d29a12": "2026-12-08"
+"indeed-860be8a0e1d29a12": "2026-12-08",
+"linkedin-4499010202": "2026-12-08",
+"linkedin-4499833916": "2026-12-08",
+"linkedin-4498595437": "2026-12-08",
+"linkedin-4499829678": "2026-12-08",
+"linkedin-4499231799": "2026-12-08",
+"linkedin-4498682113": "2026-12-08",
+"linkedin-4498164076": "2026-12-08"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-08T18:05"
+"at": "2026-12-08T23:15"
 },
 "Linkedin": {
 "ok": true,
-"message": "54 offres",
-"n": 54,
-"at": "2026-12-08T18:06"
+"message": "85 offres",
+"n": 85,
+"at": "2026-12-08T23:18"
 },
 "Indeed": {
 "ok": true,
 "message": "14 offres",
 "n": 14,
-"at": "2026-12-08T18:07"
+"at": "2026-12-08T23:18"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-08T18:08"
+"at": "2026-12-08T23:19"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (20 vues)",
 "n": 0,
-"at": "2026-12-08T18:08"
+"at": "2026-12-08T23:20"
 },
 "Alertes email": {
 "ok": true,
-"message": "0 nouvelles offres (0 emails lus)",
+"message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-08T18:08"
+"at": "2026-12-08T23:20"
 }
 },
-"updated": "2026-12-08T18:54:01+00:00",
+"updated": "2026-12-08T23:14:59+00:00",
 "apprentissage": {
 "n_avis": 17,
 "n_pos": 6,
@@ -3650,6 +3711,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-08T18:04:41+00:00",
-"last_added": 3
+"last_collect": "2026-12-08T23:14:59+00:00",
+"last_added": 2
 }
