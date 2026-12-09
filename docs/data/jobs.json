@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.801
+"appris": 0.8
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -50,7 +50,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.589
+"appris": 0.588
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -75,7 +75,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.63,
+"cv": 0.637,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -107,12 +107,12 @@
 "first_seen": "2026-11-30T21:36:42+00:00",
 "autres_sources": [],
 "parts": {
-"cv": 0.3,
+"cv": 0.303,
 "domaine": 0.95,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.661
+"appris": 0.662
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -121,7 +121,7 @@
 "supply",
 "approvisionnements"
 ],
-"score": 68
+"score": 67
 },
 {
 "id": "indeed-95e9ba7669f0c337",
@@ -137,7 +137,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.344,
+"cv": 0.347,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -173,12 +173,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.572,
+"cv": 0.579,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.585
+"appris": 0.586
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -202,12 +202,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.702,
+"cv": 0.708,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.45
+"appris": 0.451
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -230,7 +230,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.692,
+"cv": 0.699,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -242,7 +242,7 @@
 "mots": [
 "sales"
 ],
-"score": 58
+"score": 59
 },
 {
 "id": "hellowork-86282165",
@@ -258,12 +258,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.42,
+"cv": 0.423,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.536
+"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -295,12 +295,12 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.129,
+"cv": 0.128,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.491
+"appris": 0.489
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -324,12 +324,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.779,
+"cv": 0.78,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.612
+"appris": 0.611
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -353,7 +353,7 @@
 "fp": "0c5f7df985b4bccc",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.538,
+"cv": 0.54,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 1.0,
@@ -412,12 +412,12 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.752,
+"cv": 0.759,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.655
+"appris": 0.656
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -441,12 +441,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.658,
+"cv": 0.664,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.471
+"appris": 0.472
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -476,7 +476,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.632
+"appris": 0.631
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -503,12 +503,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.637,
+"cv": 0.644,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.689
+"appris": 0.701
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -532,12 +532,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.613,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.697
+"appris": 0.698
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -561,7 +561,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.686,
+"cv": 0.693,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -589,7 +589,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.318,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -618,12 +618,12 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.644,
+"cv": 0.651,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.717
+"appris": 0.718
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -651,7 +651,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.339
+"appris": 0.338
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -675,7 +675,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.479,
+"cv": 0.482,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -704,7 +704,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.681,
+"cv": 0.687,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -738,7 +738,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.418
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -761,7 +761,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.44,
+"cv": 0.442,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -795,7 +795,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.384
+"appris": 0.383
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -818,7 +818,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.338,
+"cv": 0.342,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -852,7 +852,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.666
+"appris": 0.665
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -878,7 +878,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.737
+"appris": 0.736
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -937,7 +937,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.853,
+"cv": 0.854,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -968,7 +968,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.745
+"appris": 0.744
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -989,44 +989,18 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.598,
+"cv": 0.605,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.588
+"appris": 0.59
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "trade"
 ],
-"score": 41
-},
-{
-"id": "linkedin-4500039424",
-"source": "linkedin",
-"title": "Chargé(e) d'études PGSSE - Stage 4 à 6 mois",
-"company": "Eau d'Azur",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4500039424",
-"description": "Eau d’Azur, établissement public à caractère industriel et commercial assure la gestion du service public de l’eau potable et de l’assainissement sur 51 communes de la Métropole Nice Côte d’Azur.\n  \n  \n**Pourquoi rejoindre EAU d’AZUR ?**\n**Un Métier Qui Compte**\nChaque jour, votre travail contribue à un service public essentiel : fournir une eau de qualité et protéger cette ressource précieuse.\n  \n  \n**Stabilité & Développement**\nCDI au sein d’un établissement public solide et reconnu, formations régulières pour développer vos compétences.\n  \n  \n**Conditions Attractives**\nVotre salaire sera défini en fonction de vos compétences et de votre profil, tout en veillant à garantir une certaine équité au sein de nos équipes, mutuelle d’entreprise, prime d’intéressement, congés + 15 jours de RTT, CSE avantageux et équilibre vie professionnelle / vie personnelle.\n  \n  \n**Votre expérience peut faire la différence !**\nSi vous souhaitez mettre vos compétences au service d’un service public essentiel, rejoignez une structure solide et reconnue.\n  \n  \n**Avantages**\n\n* RTT\n* Mutuelle\n* Intéressement\n* Chèques cadeaux\n* 75% prise en charge de l'abonnement de transport en commun\n\n**Exploitation et fiabilisation des données – Excel / Power Query :**\n\n* Collecter et consolider les données de qualité de l’eau et les diagnostics PGSSE des sites déjà étudiés.\n* Vérifier leur cohérence, les fiabiliser et croiser les différentes sources pour constituer des bases de données exploitables.\n* Optimiser le traitement et l’actualisation des données, notamment avec Power Query.\n\n**Développement D’outils De Pilotage – Power BI**\n\n* Concevoir un tableau de bord dynamique pour cartographier les dangers, suivre la criticité des installations et identifier les sites prioritaires.\n\n**Analyse des risques techniques et sanitaires - PGSSE**\n\n* Participer à l’évaluation des risques de nouveaux sites selon la méthodologie ASTEE adaptée à l’eau potable.\n* Construire un modèle d’évaluation réutilisable pour les futurs diagnostics.\n\n**Plan D’actions Et Démarche Qualité**\n\n* Élaborer, avec les responsables techniques et exploitants, des fiches réflexes relatives aux situations d’urgence identifiées.\n* Structurer et harmoniser ces supports pour faciliter leur intégration dans la démarche qualité globale.\n\nNous recherchons un(e) étudiant(e) en Bac +4 ou Bac +5, issu(e) d'une formation en école d'ingénieur ou en Master, avec une spécialisation en Qualité, Eau, Environnement. Une attention particulière sera portée aux candidatures issues de l'ENGEES et de Polytech.\n  \n  \nLe profil recherché devra avant tout présenter un fort intérêt pour le traitement, l'exploitation et l'analyse de données. Une très bonne maîtrise d'Excel et de ses fonctionnalités avancées (formules, fonctions de recherche, traitement, structuration et croisement de données) est indispensable. Des connaissances en Power Query et Power BI seront particulièrement appréciées, de même qu'une capacité à exploiter des données, à identifier des tendances et à produire des analyses pertinentes pour faciliter la prise de décision.\n  \n  \nUne sensibilité aux enjeux de la qualité de l'eau potable et de la gestion des risques constituera un atout.\n  \n  \nNous recherchons une personne rigoureuse, organisée et dotée d'un bon esprit d'analyse et de synthèse, faisant preuve de curiosité, d'autonomie et d'adaptabilité. Une première expérience ou la réalisation d'un projet en lien avec la data, le traitement ou l'analyse de données serait un plus.",
-"date_posted": "2026-12-08",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "13bbff2c8f1a9847",
-"first_seen": "2026-12-08T23:14:59+00:00",
-"parts": {
-"cv": 0.77,
-"domaine": 0.213,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.658
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "",
-"mots": [],
 "score": 41
 },
 {
@@ -1043,12 +1017,12 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.733,
+"cv": 0.74,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.685
+"appris": 0.686
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1069,12 +1043,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.715,
+"cv": 0.721,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.522
+"appris": 0.523
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1104,12 +1078,12 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.879,
+"cv": 0.88,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.693
+"appris": 0.692
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1156,7 +1130,7 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.77,
+"cv": 0.771,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1190,12 +1164,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.199,
+"cv": 0.198,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.527
+"appris": 0.526
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1218,12 +1192,12 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.144,
+"cv": 0.143,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.547
+"appris": 0.546
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1252,12 +1226,12 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.846,
+"cv": 0.847,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.584
+"appris": 0.583
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1278,12 +1252,12 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.801,
+"cv": 0.802,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.552
+"appris": 0.551
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1309,11 +1283,67 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.583
+"appris": 0.582
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
+"score": 38
+},
+{
+"id": "linkedin-4498222293",
+"source": "linkedin",
+"title": "CHEF DE SECTEUR JUNIOR F/H",
+"company": "Brioche PASQUIER",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498222293",
+"description": "**Vous aimez la convivialité, la simplicité, l'innovation et, en plus de tout cela, vous êtes gourmand(e) ?**\nAlors n'attendez plus et rejoignez\n**Brioche Pasquier**\n!\n  \n  \nLeader sur le marché de la viennoiserie préemballée, Brioche Pasquier est une entreprise familiale reconnue pour son dynamisme, son esprit d'innovation et la proximité avec ses collaborateurs. En intégrant nos équipes, vous participerez à des projets concrets et développerez vos compétences au sein d'un environnement stimulant.\n  \n  \nDans le cadre de notre activité Brioche, nous recherchons un(e)\n**Chef de Secteur Junior en stage**\npour accompagner nos équipes sur le secteur\n**Mandelieu - Nice**\n**Stage à pourvoir à partir d'avril 2027**\n**Durée : 4 mois minimum**\nVous préparez une formation supérieure à dominante commerciale et recherchez un stage de fin d'études de 4 mois minimum (avril à juillet).\n  \n  \nUne première expérience en grande distribution ou dans le commerce est un plus, mais les profils débutants sont également les bienvenus.\n  \n  \n**Vous Êtes Reconnu(e) Pour**\n\n* Votre excellent relationnel\n* Votre sens du commerce et de la négociation\n* Votre esprit d'équipe\n* Votre autonomie et votre sens des responsabilités\n* Votre énergie et votre enthousiasme\n\nEt si les réveils matinaux ne vous font pas peur (surtout avec une brioche au petit-déjeuner !), alors cette opportunité est faite pour vous.\n  \n  \n**Ce que nous vous proposons**\n\n* Forfait repas : 18,43 € par jour\n* Véhicule de service\n* Téléphone professionnel\n* Accompagnement terrain par des managers expérimentés\n* Une expérience responsabilisante et formatrice au sein d'un groupe leader sur son marché\n\n**Notre Politique De Recrutement Met En Avant**\n\n* Des parcours d’intégration et de formations adaptés,\n* Des possibilités d’évolutions.\n* Notre système de management s’appuie sur l’autonomie et la responsabilité, dans un esprit de confiance et d’équipe.\n\n**Pourquoi rejoindre Brioche Pasquier ?**\n**Rejoindre Brioche Pasquier, C'est Intégrer**\n\n* Un groupe familial de près de 3 500 collaborateurs\n* 18 sites de production\n* 5 filiales européennes\n* Une entreprise en constante recherche d'amélioration et d'innovation\n* De réelles opportunités d'évolution professionnelle\n\nLa proximité, la confiance, la valorisation des compétences et l'esprit d'équipe sont au cœur de notre réussite.\n  \n  \n***Envie de relever le défi ? Rejoignez l'aventure Brioche Pasquier et contribuez au développement de nos marques sur le terrain !***",
+"date_posted": "2026-12-03",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "189a4c22eac0d52a",
+"first_seen": "2026-12-03T19:12:17+00:00",
+"parts": {
+"cv": 0.676,
+"domaine": 0.213,
+"titre": 0.0,
+"debut": 0.6,
+"duree": 1.0,
+"appris": 0.51
+},
+"duree_txt": "4 mois",
+"debut_txt": "avril",
+"mots": [
+"commerciale"
+],
+"score": 38
+},
+{
+"id": "indeed-83c396507ba677c3",
+"source": "indeed",
+"title": "Stage - Assistant(e) Administratif(ve) & Coordination - LBCA",
+"company": "Yacht Club de Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=83c396507ba677c3",
+"description": "Le/la stagiaire participera au fonctionnement quotidien de l’Academy et à la coordination de ses différentes activités.  \n  \nIl/elle apportera un véritable soutien opérationnel dans la gestion administrative des formations, le suivi des participants, la coordination des intervenants, la logistique et l’organisation des événements.  \n  \nDurée : 5 à 6 mois  \n  \n**Missions principales :**  \n\n* Suivi des inscriptions et des dossiers des participants\n* Gestion et mise à jour des plannings de formation\n* Préparation des documents administratifs : convocations, attestations, certificats, licences et dossiers de formation\n* Suivi des paiements, factures et éléments administratifs associés\n* Accueillir et accompagner les participants et formateurs au sein de l’Academy\n* Coordonner les salles, équipements pédagogiques et besoins liés aux différentes sessions\n* Participer à l’organisation des événements de La Belle Classe Academy, notamment le Superyacht Chef Competition\n* Assurer le suivi administratif et logistique des événements\n\n  \n**Profil recherché :**  \n\n* Bac+3 à bac+5 : École de commerce, Administration / Gestion, Événementiel, Management du sport ou du nautisme ou formation équivalente\n* Une première expérience en administration, hospitality, événementiel ou relation client est fortement appréciée\n* Une sensibilité pour l’univers du yachting et du nautisme constitue un véritable atout\n* Très bonne maîtrise de Microsoft 365 : Outlook, Word, Excel et PowerPoint\n* Excellentes capacités d’organisation et de gestion des priorités\n* Capacité à gérer plusieurs dossiers simultanément\n* Autonomie et esprit d’initiative\n* Capacité à travailler en équipe et à coordonner différents interlocuteurs",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 13.3,
+"fp": "be6d9bd5abea5cbd",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.747,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.524
+},
+"duree_txt": "5 à 6 mois",
+"debut_txt": "",
+"mots": [
+"logistique"
+],
 "score": 38
 },
 {
@@ -1330,12 +1360,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.321,
+"cv": 0.325,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.291
+"appris": 0.292
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1359,12 +1389,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.715,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.449
+"appris": 0.45
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1389,12 +1419,12 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.746,
+"cv": 0.753,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.465
+"appris": 0.466
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1418,74 +1448,16 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.623,
+"cv": 0.63,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.532
+"appris": 0.533
 },
-"duree_txt": "5 à 6 mois",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
-"score": 37
-},
-{
-"id": "linkedin-4498222293",
-"source": "linkedin",
-"title": "CHEF DE SECTEUR JUNIOR F/H",
-"company": "Brioche PASQUIER",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498222293",
-"description": "**Vous aimez la convivialité, la simplicité, l'innovation et, en plus de tout cela, vous êtes gourmand(e) ?**\nAlors n'attendez plus et rejoignez\n**Brioche Pasquier**\n!\n  \n  \nLeader sur le marché de la viennoiserie préemballée, Brioche Pasquier est une entreprise familiale reconnue pour son dynamisme, son esprit d'innovation et la proximité avec ses collaborateurs. En intégrant nos équipes, vous participerez à des projets concrets et développerez vos compétences au sein d'un environnement stimulant.\n  \n  \nDans le cadre de notre activité Brioche, nous recherchons un(e)\n**Chef de Secteur Junior en stage**\npour accompagner nos équipes sur le secteur\n**Mandelieu - Nice**\n**Stage à pourvoir à partir d'avril 2027**\n**Durée : 4 mois minimum**\nVous préparez une formation supérieure à dominante commerciale et recherchez un stage de fin d'études de 4 mois minimum (avril à juillet).\n  \n  \nUne première expérience en grande distribution ou dans le commerce est un plus, mais les profils débutants sont également les bienvenus.\n  \n  \n**Vous Êtes Reconnu(e) Pour**\n\n* Votre excellent relationnel\n* Votre sens du commerce et de la négociation\n* Votre esprit d'équipe\n* Votre autonomie et votre sens des responsabilités\n* Votre énergie et votre enthousiasme\n\nEt si les réveils matinaux ne vous font pas peur (surtout avec une brioche au petit-déjeuner !), alors cette opportunité est faite pour vous.\n  \n  \n**Ce que nous vous proposons**\n\n* Forfait repas : 18,43 € par jour\n* Véhicule de service\n* Téléphone professionnel\n* Accompagnement terrain par des managers expérimentés\n* Une expérience responsabilisante et formatrice au sein d'un groupe leader sur son marché\n\n**Notre Politique De Recrutement Met En Avant**\n\n* Des parcours d’intégration et de formations adaptés,\n* Des possibilités d’évolutions.\n* Notre système de management s’appuie sur l’autonomie et la responsabilité, dans un esprit de confiance et d’équipe.\n\n**Pourquoi rejoindre Brioche Pasquier ?**\n**Rejoindre Brioche Pasquier, C'est Intégrer**\n\n* Un groupe familial de près de 3 500 collaborateurs\n* 18 sites de production\n* 5 filiales européennes\n* Une entreprise en constante recherche d'amélioration et d'innovation\n* De réelles opportunités d'évolution professionnelle\n\nLa proximité, la confiance, la valorisation des compétences et l'esprit d'équipe sont au cœur de notre réussite.\n  \n  \n***Envie de relever le défi ? Rejoignez l'aventure Brioche Pasquier et contribuez au développement de nos marques sur le terrain !***",
-"date_posted": "2026-12-03",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "189a4c22eac0d52a",
-"first_seen": "2026-12-03T19:12:17+00:00",
-"parts": {
-"cv": 0.669,
-"domaine": 0.213,
-"titre": 0.0,
-"debut": 0.6,
-"duree": 1.0,
-"appris": 0.509
-},
-"duree_txt": "4 mois",
-"debut_txt": "avril",
-"mots": [
-"commerciale"
-],
-"score": 37
-},
-{
-"id": "indeed-83c396507ba677c3",
-"source": "indeed",
-"title": "Stage - Assistant(e) Administratif(ve) & Coordination - LBCA",
-"company": "Yacht Club de Monaco",
-"location": "Monaco, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=83c396507ba677c3",
-"description": "Le/la stagiaire participera au fonctionnement quotidien de l’Academy et à la coordination de ses différentes activités.  \n  \nIl/elle apportera un véritable soutien opérationnel dans la gestion administrative des formations, le suivi des participants, la coordination des intervenants, la logistique et l’organisation des événements.  \n  \nDurée : 5 à 6 mois  \n  \n**Missions principales :**  \n\n* Suivi des inscriptions et des dossiers des participants\n* Gestion et mise à jour des plannings de formation\n* Préparation des documents administratifs : convocations, attestations, certificats, licences et dossiers de formation\n* Suivi des paiements, factures et éléments administratifs associés\n* Accueillir et accompagner les participants et formateurs au sein de l’Academy\n* Coordonner les salles, équipements pédagogiques et besoins liés aux différentes sessions\n* Participer à l’organisation des événements de La Belle Classe Academy, notamment le Superyacht Chef Competition\n* Assurer le suivi administratif et logistique des événements\n\n  \n**Profil recherché :**  \n\n* Bac+3 à bac+5 : École de commerce, Administration / Gestion, Événementiel, Management du sport ou du nautisme ou formation équivalente\n* Une première expérience en administration, hospitality, événementiel ou relation client est fortement appréciée\n* Une sensibilité pour l’univers du yachting et du nautisme constitue un véritable atout\n* Très bonne maîtrise de Microsoft 365 : Outlook, Word, Excel et PowerPoint\n* Excellentes capacités d’organisation et de gestion des priorités\n* Capacité à gérer plusieurs dossiers simultanément\n* Autonomie et esprit d’initiative\n* Capacité à travailler en équipe et à coordonner différents interlocuteurs",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 13.3,
-"fp": "be6d9bd5abea5cbd",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.741,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.523
-},
-"duree_txt": "5 à 6 mois",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
 "score": 37
 },
 {
@@ -1502,12 +1474,12 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.612,
+"cv": 0.619,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.507
+"appris": 0.508
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1554,7 +1526,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.565,
+"cv": 0.567,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -1582,12 +1554,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.579,
+"cv": 0.586,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.562
+"appris": 0.563
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1608,7 +1580,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.815,
+"cv": 0.816,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1634,7 +1606,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.35,
+"cv": 0.353,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -1667,12 +1639,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.727,
+"cv": 0.733,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.461
+"appris": 0.462
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1693,12 +1665,12 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.721,
+"cv": 0.727,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.604
+"appris": 0.605
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1719,7 +1691,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.49,
+"cv": 0.493,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1745,7 +1717,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.532,
+"cv": 0.535,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1757,32 +1729,6 @@
 "mots": [
 "vente"
 ],
-"score": 34
-},
-{
-"id": "indeed-00cf3cd06afd69db",
-"source": "indeed",
-"title": "Stage 2027 - Assistant Marketing - Nice H/F",
-"company": "Hellowork",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=00cf3cd06afd69db",
-"description": "Description\n\nLa CECAZ est une banque coopérative de référence sur la Côte d’Azur. Elle promeut l’innovation et le développement professionnel et offre à ses collaborateurs la possibilité de participer à des initiatives significatives qui ont un impact positif sur la région.\n\nPoste\n\nDescription de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c'est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d'une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l'écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l'amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n\n  \n\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n\n  \n\n* Participer à des projets de conduite du changement\n\n  \nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d'adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\n  \nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\n  \nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\n  \nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.\n\nProfil\n\nMot clés: Chargé de communication, Chef de projet, Graphiste",
-"date_posted": "2026-11-25",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "8c56fd6499e6aebd",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.727,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.446
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
 "score": 34
 },
 {
@@ -1799,12 +1745,12 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.67,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.541
+"appris": 0.542
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1825,12 +1771,12 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.675,
+"cv": 0.681,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.598
+"appris": 0.6
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1851,12 +1797,12 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.822,
+"cv": 0.823,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.464
+"appris": 0.463
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1877,12 +1823,12 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.84,
+"cv": 0.841,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.555
+"appris": 0.554
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1903,7 +1849,7 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.809,
+"cv": 0.81,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1929,12 +1875,12 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.617,
+"cv": 0.625,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.475
+"appris": 0.476
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -1957,7 +1903,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.379,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1985,12 +1931,12 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.887,
+"cv": 0.888,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.411
+"appris": 0.41
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -2011,12 +1957,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.515,
+"cv": 0.517,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.532
+"appris": 0.533
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2037,12 +1983,12 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.183,
+"cv": 0.182,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.21
+"appris": 0.209
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -2065,7 +2011,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.559,
+"cv": 0.561,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2091,12 +2037,12 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.758,
+"cv": 0.764,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.427
+"appris": 0.428
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2117,12 +2063,12 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.586,
+"cv": 0.593,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.491
+"appris": 0.492
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2143,7 +2089,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.497,
+"cv": 0.499,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2169,7 +2115,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.47,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2195,12 +2141,12 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.652,
+"cv": 0.659,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.42
+"appris": 0.422
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2221,7 +2167,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.447,
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2232,86 +2178,6 @@
 "debut_txt": "",
 "mots": [],
 "score": 28
-},
-{
-"id": "indeed-434da1d26cb22509",
-"source": "indeed",
-"title": "Stagiaire Marketing et Communication H/F",
-"company": "Propea",
-"location": "Biot, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=434da1d26cb22509",
-"description": "Propea (propea.fr) est une startup qui commercialise un logiciel de gestion locative pour les propriétaires bailleurs particuliers et les SCI. L’outil leur permet de gérer seuls leurs locations : baux, quittances, relances de loyers, suivi des biens, sans passer par une agence.\n\nL’équipe est aujourd’hui composée de ses deux cofondateurs. Vous travaillerez directement avec eux, dans une structure à taille humaine où chacune de vos contributions aura un impact concret sur le développement de l’entreprise.\n\nEn janvier, Propea démarre son lancement commercial à grande échelle, porté par un partenariat avec le Club des Propriétaires, avec l’objectif d’atteindre 1 000 clients via ce partenariat d’ici mars. Nous recherchons un stagiaire qui saura mettre en place une communication adaptée.\n\nVos missions, côté communication et marketing, couvriront l’ensemble des sujets de la croissance :\n\nParticiper au lancement commercial : comunity management, suivi des prospects dans le CRM, échanges avec les premiers clients, création de contenu pour les réseaux\n\nCommuniquer avec les nouveaux utilisateurs et faire remonter leurs retours pour améliorer le produit\n\nCréer du contenu : articles de blog, posts LinkedIn, newsletters, supports commerciaux\n\nContribuer à l’image de marque et aux campagnes d’acquisition\n\nAnalyser les résultats (chiffres, canaux, messages) et proposer des pistes d’amélioration\n\nPrendre part aux réflexions sur le développement de Propea\n\nCe stage vous offrira une vision complète de la création d’entreprise, de l’autonomie et des responsabilités réelles, avec un apprentissage rapide au contact des fondateurs.\n\nLe stage se déroule au Pôle Alpha de Sophia Antipolis, dans un cadre de travail agréable et entouré d’autres startups.\n\nDurée : 1 à 3 mois à temps plein, du 4 janvier au 26 février 2027, adaptable selon vos besoins.\n\nProfil recherché : vous êtes curieux(se), à l’aise à l’écrit comme à l’oral, et intéressé(e) par l’entrepreneuriat, le commercial ou le marketing. Un intérêt pour l’immobilier est un plus, sans être indispensable.\n\nPour en savoir plus : propea.fr\n\nRémunération : 100,00€ à 4 000,00€ par mois\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-09",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "2eef7148506b72b9",
-"first_seen": "2026-12-09T18:30:44+00:00",
-"parts": {
-"cv": 0.527,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 0.35,
-"appris": 0.309
-},
-"duree_txt": "1 à 3 mois",
-"debut_txt": "février",
-"mots": [
-"commercial"
-],
-"score": 27
-},
-{
-"id": "linkedin-4493031967",
-"source": "linkedin",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493031967",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "93a1f7d84e8b8885",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.468,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.32
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
-"score": 27
-},
-{
-"id": "linkedin-4499227909",
-"source": "linkedin",
-"title": "Stage - Chargé(e) de CRM et Projets Marketing",
-"company": "TRAINSWEATEAT",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4499227909",
-"description": "",
-"date_posted": "2026-12-07",
-"contract": "",
-"distance_km": 0.0,
-"fp": "123b4defa66f20e4",
-"first_seen": "2026-12-07T12:18:35+00:00",
-"parts": {
-"cv": 0.652,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.408
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 27
 },
 {
 "id": "linkedin-4494449971",
@@ -2327,12 +2193,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.485,
+"cv": 0.488,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.475
+"appris": 0.476
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2353,7 +2219,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.51,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2379,7 +2245,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.527,
+"cv": 0.529,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2407,7 +2273,7 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.191,
+"cv": 0.19,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2435,7 +2301,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.502,
+"cv": 0.505,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2461,7 +2327,7 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.476,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2487,12 +2353,12 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.521,
+"cv": 0.523,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.412
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2513,38 +2379,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.46,
+"cv": 0.462,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.433
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 26
-},
-{
-"id": "linkedin-4479820991",
-"source": "linkedin",
-"title": "Stage Chargé de recrutement et communication H/F",
-"company": "SOFTEAM",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4479820991",
-"description": "",
-"date_posted": "2026-12-03",
-"contract": "",
-"distance_km": 0.0,
-"fp": "6b4d4bcc2caedb37",
-"first_seen": "2026-12-03T13:29:42+00:00",
-"parts": {
-"cv": 0.521,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2565,12 +2405,12 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.592,
+"cv": 0.599,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.254
+"appris": 0.255
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -2593,12 +2433,64 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.403,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.457
+"appris": 0.458
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4483198388",
+"source": "linkedin",
+"title": "Stage PFE - Ingénieur travaux H/F",
+"company": "NGE - BTP",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4483198388",
+"description": "",
+"date_posted": "2026-12-06",
+"contract": "",
+"distance_km": 0.0,
+"fp": "81fac509a31be797",
+"first_seen": "2026-12-06T12:00:05+00:00",
+"parts": {
+"cv": 0.411,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.431
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 26
+},
+{
+"id": "linkedin-4496948592",
+"source": "linkedin",
+"title": "Stage – Ingénieur Qualité Projet & Offre – F/H",
+"company": "Schneider Electric",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496948592",
+"description": "",
+"date_posted": "2026-12-02",
+"contract": "",
+"distance_km": 11.4,
+"fp": "5ffa7c012b25a5c7",
+"first_seen": "2026-12-02T19:14:56+00:00",
+"parts": {
+"cv": 0.33,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.454
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2619,7 +2511,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.234,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2647,7 +2539,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.428,
+"cv": 0.431,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2673,7 +2565,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.545,
+"cv": 0.547,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2686,51 +2578,25 @@
 "score": 25
 },
 {
-"id": "linkedin-4483198388",
+"id": "linkedin-4499369395",
 "source": "linkedin",
-"title": "Stage PFE - Ingénieur travaux H/F",
-"company": "NGE - BTP",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4483198388",
+"title": "Stagiaire Income Audit & Comptabilité Clients F/H",
+"company": "Carlton Cannes",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499369395",
 "description": "",
-"date_posted": "2026-12-06",
+"date_posted": "2026-12-04",
 "contract": "",
-"distance_km": 0.0,
-"fp": "81fac509a31be797",
-"first_seen": "2026-12-06T12:00:05+00:00",
+"distance_km": 26.1,
+"fp": "bad34a81481ba342",
+"first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.573,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.43
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 25
-},
-{
-"id": "linkedin-4496948592",
-"source": "linkedin",
-"title": "Stage – Ingénieur Qualité Projet & Offre – F/H",
-"company": "Schneider Electric",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496948592",
-"description": "",
-"date_posted": "2026-12-02",
-"contract": "",
-"distance_km": 11.4,
-"fp": "5ffa7c012b25a5c7",
-"first_seen": "2026-12-02T19:14:56+00:00",
-"parts": {
-"cv": 0.327,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.453
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2756,7 +2622,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.158
+"appris": 0.157
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2779,12 +2645,12 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.106,
+"cv": 0.105,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.463
+"appris": 0.462
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2805,7 +2671,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.552,
+"cv": 0.554,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2831,7 +2697,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.288,
+"cv": 0.292,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2857,12 +2723,12 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.434,
+"cv": 0.437,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.376
+"appris": 0.377
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2883,17 +2749,17 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.308,
+"cv": 0.312,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.394
+"appris": 0.395
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 24
 },
 {
 "id": "linkedin-4496366298",
@@ -2909,7 +2775,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.414,
+"cv": 0.417,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2935,12 +2801,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.274,
+"cv": 0.278,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.406
+"appris": 0.407
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2961,7 +2827,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.357,
+"cv": 0.361,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3018,7 +2884,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.417
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3044,7 +2910,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.432
+"appris": 0.431
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3065,7 +2931,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.332,
+"cv": 0.336,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3091,7 +2957,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.294,
+"cv": 0.297,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3117,12 +2983,38 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.391,
+"cv": 0.395,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.342
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "linkedin-4500402730",
+"source": "linkedin",
+"title": "STAGE - Analyste Crédit H/F",
+"company": "LCL",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500402730",
+"description": "",
+"date_posted": "2026-12-09",
+"contract": "",
+"distance_km": 0.0,
+"fp": "ecb1fa9008fbd000",
+"first_seen": "2026-12-09T23:22:40+00:00",
+"parts": {
+"cv": 0.272,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.378
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3169,12 +3061,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.217,
+"cv": 0.216,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.346
+"appris": 0.345
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3195,7 +3087,7 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.26,
+"cv": 0.259,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3221,7 +3113,7 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.454,
+"cv": 0.457,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3247,7 +3139,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.382,
+"cv": 0.385,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3273,7 +3165,7 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.165,
+"cv": 0.164,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3283,7 +3175,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "hellowork-85650834",
@@ -3299,12 +3191,12 @@
 "fp": "872cfa79d769cb83",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.011,
+"cv": 0.01,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.398
+"appris": 0.397
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3325,7 +3217,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.247,
+"cv": 0.246,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3351,12 +3243,12 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.223,
+"cv": 0.222,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.316
+"appris": 0.315
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3429,12 +3321,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.208,
+"cv": 0.207,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.303
+"appris": 0.302
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3460,7 +3352,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.32
+"appris": 0.319
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3481,12 +3373,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.363,
+"cv": 0.367,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.255
+"appris": 0.256
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3539,7 +3431,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.288
+"appris": 0.287
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3560,12 +3452,12 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.267,
+"cv": 0.265,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.247
+"appris": 0.246
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3586,7 +3478,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.282,
+"cv": 0.286,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3612,38 +3504,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.229,
+"cv": 0.228,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.242
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 17
-},
-{
-"id": "hellowork-84284252",
-"source": "hellowork",
-"title": "Stagiaire Chef de Secteur - Nice 06 H/F",
-"company": "Lactalis",
-"location": "06 - Recrutement par Lactalis",
-"url": "https://www.hellowork.com/fr-fr/emplois/84284252.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": null,
-"fp": "9ba90e228ef03a17",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.038,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.314
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3664,7 +3530,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.37,
+"cv": 0.373,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3695,7 +3561,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.274
+"appris": 0.273
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3747,7 +3613,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.276
+"appris": 0.275
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3773,7 +3639,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.188
+"appris": 0.187
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3820,7 +3686,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.241,
+"cv": 0.24,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4075,47 +3941,53 @@
 "linkedin-4497969050": "2026-12-09",
 "linkedin-4500410055": "2026-12-09",
 "linkedin-4456942075": "2026-12-09",
-"linkedin-4499246151": "2026-12-09"
+"linkedin-4499246151": "2026-12-09",
+"linkedin-4499091103": "2026-12-09",
+"linkedin-4500239080": "2026-12-09",
+"linkedin-4499614533": "2026-12-09",
+"linkedin-4499619335": "2026-12-09",
+"linkedin-4499056216": "2026-12-09",
+"linkedin-4492289811": "2026-12-09"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-09T18:31"
+"at": "2026-12-09T23:23"
 },
 "Linkedin": {
 "ok": true,
-"message": "70 offres",
-"n": 70,
-"at": "2026-12-09T18:33"
+"message": "64 offres",
+"n": 64,
+"at": "2026-12-09T23:25"
 },
 "Indeed": {
 "ok": true,
 "message": "15 offres",
 "n": 15,
-"at": "2026-12-09T18:34"
+"at": "2026-12-09T23:26"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-09T18:35"
+"at": "2026-12-09T23:26"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (20 vues)",
 "n": 0,
-"at": "2026-12-09T18:35"
+"at": "2026-12-09T23:27"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-09T18:35"
+"at": "2026-12-09T23:27"
 }
 },
-"updated": "2026-12-09T21:01:15+00:00",
+"updated": "2026-12-09T23:22:40+00:00",
 "apprentissage": {
 "n_avis": 21,
 "n_pos": 7,
@@ -4124,6 +3996,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-09T18:30:44+00:00",
-"last_added": 4
+"last_collect": "2026-12-09T23:22:40+00:00",
+"last_added": 2
 }
