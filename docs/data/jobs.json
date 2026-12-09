@@ -1062,7 +1062,13 @@
 "mots": [
 "commercial"
 ],
-"score": 38
+"score": 38,
+"autres_sources": [
+{
+"source": "indeed",
+"url": "https://fr.indeed.com/viewjob?jk=a811392b05dc4c14"
+}
+]
 },
 {
 "id": "linkedin-4488828619",
@@ -3662,47 +3668,54 @@
 "linkedin-4499829678": "2026-12-08",
 "linkedin-4499231799": "2026-12-08",
 "linkedin-4498682113": "2026-12-08",
-"linkedin-4498164076": "2026-12-08"
+"linkedin-4498164076": "2026-12-08",
+"linkedin-4497498465": "2026-12-09",
+"linkedin-4497185941": "2026-12-09",
+"linkedin-4499229847": "2026-12-09",
+"linkedin-4499288093": "2026-12-09",
+"linkedin-4499462041": "2026-12-09",
+"linkedin-4497371961": "2026-12-09",
+"indeed-a811392b05dc4c14": "2026-12-09"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-08T23:15"
+"at": "2026-12-09T06:54"
 },
 "Linkedin": {
 "ok": true,
-"message": "85 offres",
-"n": 85,
-"at": "2026-12-08T23:18"
+"message": "82 offres",
+"n": 82,
+"at": "2026-12-09T06:57"
 },
 "Indeed": {
 "ok": true,
-"message": "14 offres",
-"n": 14,
-"at": "2026-12-08T23:18"
+"message": "15 offres",
+"n": 15,
+"at": "2026-12-09T06:58"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-08T23:19"
+"at": "2026-12-09T06:58"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (20 vues)",
 "n": 0,
-"at": "2026-12-08T23:20"
+"at": "2026-12-09T06:59"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-08T23:20"
+"at": "2026-12-09T06:59"
 }
 },
-"updated": "2026-12-08T23:14:59+00:00",
+"updated": "2026-12-09T06:54:12+00:00",
 "apprentissage": {
 "n_avis": 17,
 "n_pos": 6,
@@ -3711,6 +3724,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-08T23:14:59+00:00",
-"last_added": 2
+"last_collect": "2026-12-09T06:54:12+00:00",
+"last_added": 0
 }
