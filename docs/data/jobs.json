@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.804
+"appris": 0.805
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -82,12 +82,12 @@
 "fp": "9e3f20de47eac1c0",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.914,
+"cv": 0.915,
 "domaine": 0.79,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.599
+"appris": 0.6
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -117,7 +117,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.397
+"appris": 0.398
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -143,12 +143,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.582,
+"cv": 0.578,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.586
+"appris": 0.585
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -172,12 +172,12 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.347,
+"cv": 0.342,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.614
+"appris": 0.613
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -208,12 +208,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.712,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.42
+"appris": 0.422
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -236,19 +236,19 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.7,
+"cv": 0.703,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.264
+"appris": 0.265
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "sales"
 ],
-"score": 57
+"score": 58
 },
 {
 "id": "hellowork-86282165",
@@ -264,12 +264,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.429,
+"cv": 0.423,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.521
+"appris": 0.518
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -301,12 +301,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.777,
+"cv": 0.78,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.597
+"appris": 0.598
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -330,7 +330,7 @@
 "fp": "0c5f7df985b4bccc",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.54,
+"cv": 0.536,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 1.0,
@@ -389,7 +389,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.133,
+"cv": 0.131,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -418,7 +418,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.782,
+"cv": 0.785,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -447,12 +447,12 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.757,
+"cv": 0.759,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.617
+"appris": 0.618
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -476,12 +476,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.648,
+"cv": 0.647,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.665
+"appris": 0.664
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -505,12 +505,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.672,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.472
+"appris": 0.474
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -535,12 +535,12 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.694,
+"cv": 0.698,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.698
+"appris": 0.699
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -563,7 +563,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.829,
+"cv": 0.831,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -600,7 +600,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.658
+"appris": 0.657
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -624,12 +624,12 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.655,
+"cv": 0.659,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.689
+"appris": 0.69
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -652,12 +652,12 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.32,
+"cv": 0.315,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.284
+"appris": 0.283
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -681,12 +681,12 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.689,
+"cv": 0.693,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.545
+"appris": 0.546
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -711,7 +711,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.485,
+"cv": 0.482,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -740,7 +740,7 @@
 "fp": "de44e181ea598a7f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.937,
+"cv": 0.938,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -772,12 +772,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.447,
+"cv": 0.441,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.334
+"appris": 0.331
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -801,7 +801,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.86,
+"cv": 0.861,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -827,7 +827,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.078,
+"cv": 0.077,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -856,7 +856,7 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.897,
+"cv": 0.898,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -888,7 +888,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.853,
+"cv": 0.854,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -914,12 +914,12 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.342,
+"cv": 0.337,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.316
+"appris": 0.315
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -943,12 +943,12 @@
 "fp": "c37a0c0e3333e415",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.923,
+"cv": 0.924,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.731
+"appris": 0.732
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -969,12 +969,12 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.042,
+"cv": 0.041,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.318
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -997,12 +997,12 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.739,
+"cv": 0.742,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.669
+"appris": 0.67
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1023,12 +1023,12 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.054,
+"cv": 0.053,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.286
+"appris": 0.287
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1051,7 +1051,7 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.877,
+"cv": 0.878,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1077,7 +1077,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.788,
+"cv": 0.79,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1131,12 +1131,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.722,
+"cv": 0.725,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.502
+"appris": 0.503
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1144,7 +1144,7 @@
 "développement commercial",
 "commercial"
 ],
-"score": 39,
+"score": 40,
 "autres_sources": [
 {
 "source": "indeed",
@@ -1166,12 +1166,12 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.805,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.526
+"appris": 0.527
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1197,7 +1197,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.563
+"appris": 0.564
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1218,12 +1218,12 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.846,
+"cv": 0.847,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.538
+"appris": 0.539
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1244,12 +1244,12 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.678,
+"cv": 0.682,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.483
+"appris": 0.484
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1277,7 +1277,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.515
+"appris": 0.514
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1298,12 +1298,12 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.746,
+"cv": 0.748,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.485
+"appris": 0.486
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -1326,7 +1326,7 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.152,
+"cv": 0.15,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1360,12 +1360,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.716,
+"cv": 0.719,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.42
+"appris": 0.421
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1390,12 +1390,12 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.751,
+"cv": 0.754,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.443
+"appris": 0.444
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1419,12 +1419,12 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.816,
+"cv": 0.818,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.604
+"appris": 0.605
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1445,12 +1445,12 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.769,
+"cv": 0.771,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.444
+"appris": 0.445
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -1505,12 +1505,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.321,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.254
+"appris": 0.253
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1534,17 +1534,17 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.56,
+"cv": 0.556,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.544
+"appris": 0.542
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [],
-"score": 36
+"score": 35
 },
 {
 "id": "hellowork-85531686",
@@ -1560,12 +1560,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.205,
+"cv": 0.202,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.435
+"appris": 0.434
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1588,7 +1588,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.794,
+"cv": 0.796,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1614,15 +1614,41 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.588,
+"cv": 0.584,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.535
+"appris": 0.533
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
+"mots": [],
+"score": 35
+},
+{
+"id": "linkedin-4492468314",
+"source": "linkedin",
+"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+"company": "Sopra Steria",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492468314",
+"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
+"date_posted": "2026-11-30",
+"contract": "fulltime",
+"distance_km": 16.0,
+"fp": "919861fb95b1a9e5",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.676,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.533
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
 "mots": [],
 "score": 35
 },
@@ -1640,12 +1666,12 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.57,
+"cv": 0.566,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.385
+"appris": 0.384
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1668,12 +1694,12 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.727,
+"cv": 0.73,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.56
+"appris": 0.561
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1694,12 +1720,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.733,
+"cv": 0.736,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.425
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1720,7 +1746,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.535,
+"cv": 0.531,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1732,32 +1758,6 @@
 "mots": [
 "vente"
 ],
-"score": 34
-},
-{
-"id": "linkedin-4492468314",
-"source": "linkedin",
-"title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-"company": "Sopra Steria",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4492468314",
-"description": "**Description De L'entreprise**\n**À propos de Sopra Steria**\nSopra Steria, acteur majeur de la Tech en Europe, avec 51 000 collaborateurs dans près de 30 pays, est reconnu pour ses activités de conseil, de services et solutions numériques. Il aide ses clients à mener leur transformation digitale et à obtenir des bénéfices concrets et durables. Le Groupe apporte une réponse globale aux enjeux de compétitivité des grandes entreprises et organisations, en combinant une connaissance approfondie des secteurs d’activité et des technologies à une approche collaborative. Sopra Steria place l’humain au cœur de son action et s’engage auprès de ses clients à tirer le meilleur parti du numérique pour construire un avenir positif. En 2025, le Groupe a réalisé un chiffre d’affaires de 5,6 milliards d’euros.\n  \n  \n**The world is how we shape it\\*\\***\nSopra Steria Infrastructure & Security Services est la business unit de Sopra Steria dédiée aux activités d'infrastructures, cloud et cybersécurité. Elle est un acteur clé du end-to-end de Sopra Steria. Forte de ses 3000 collaborateurs, Sopra Steria I2S se distingue par la flexibilité de son modèle de delivery qui associe la proximité clients depuis nos 8 agences et les capacités industrielles avancées de nos centres de services en off-shore.\n  \n  \n**Description Du Poste**\n**Votre futur environnement de travail :**\nAu sein de notre Centre de Compétences de Sophia-Antipolis, vous rejoignez une agence dynamique qui compte plus de 150 collaborateurs.\n  \n  \nVous intégrez une équipe spécialisée dans les activités SysOps et infrastructures, intervenant sur des environnements techniques variés et à forts enjeux de disponibilité, de performance et de sécurité.\n  \n  \nAccompagné(e) par votre tuteur(trice) et par les membres de l’équipe, vous participez à un véritable projet d’ingénierie et découvrez progressivement les différentes facettes du métier d’Ingénieur SysOps : infrastructures, automatisation, virtualisation, Cloud, supervision, sécurité et exploitation.\n  \n  \nL’objectif de votre stage est de vous permettre de développer une vision transverse des infrastructures IT, tout en gagnant progressivement en autonomie dans un environnement professionnel stimulant.\n  \n  \n**Votre rôle et vos missions :**\nVotre stage de 6 mois s’articule autour de deux dimensions complémentaires : la réalisation d’un projet technique et une immersion progressive dans les activités d’une équipe SysOps au sein d’un centre de production.\n  \n  \nDurant les 3 à 4 premiers mois, vous êtes principalement dédié(e) à un projet d’ingénierie, défini avec votre tuteur/trice autour d’une problématique technique concrète.\n  \n  \nDans ce cadre :\n  \n  \n\n* Vous analysez la problématique et les besoins associés ;\n* Vous étudiez les différentes solutions techniques et proposez une réponse adaptée ;\n* Vous concevez, mettez en œuvre et testez la solution retenue ;\n* Vous documentez vos travaux et présentez les résultats à l’équipe.\n\nSelon le sujet de stage, vous travaillez notamment sur des problématiques liées à Linux, l’automatisation et l’industrialisation avec Ansible, Kubernetes et OpenShift, la supervision et l’observabilité avec Prometheus et Grafana, le Cloud ou encore la sécurité des infrastructures.\n  \n  \nEn parallèle, vous découvrez progressivement les activités opérationnelles d’un centre de production et participez au quotidien de l’équipe :\n  \n  \n\n* Vous participez au maintien en condition opérationnelle des infrastructures et plateformes ;\n* Vous contribuez aux activités de RUN, de supervision et de gestion des incidents ;\n* Vous participez à l’administration et à l’évolution des environnements, principalement sous Linux ;\n* Vous contribuez à l’automatisation et à l’industrialisation des opérations, notamment avec Ansible ;\n* Vous participez à l’exploitation et à l’évolution de plateformes Kubernetes et OpenShift ;\n* Vous contribuez à la supervision et à l’observabilité des environnements avec Prometheus et Grafana ;\n* Vous participez à l’exploitation d’environnements Cloud, hybrides et souverains, notamment OVHcloud.\n\nCette double approche vous permet de mener un projet d’ingénierie de bout en bout, tout en développant progressivement votre connaissance des enjeux opérationnels et des activités de production du métier d’Ingénieur(e) SysOps.\n  \n  \n**Environnement technologique :**\nVous évoluerez dans des environnements techniques variés, avec une forte dominante Linux, automatisation, conteneurisation et Cloud souverain :\n  \n  \n\n* Systèmes : Linux (Red Hat, Ubuntu), Windows Server, VMware ;\n* Automatisation & conteneurisation : Ansible, Kubernetes, OpenShift, Python, scripting ;\n* Supervision & observabilité : Prometheus, Grafana, Splunk, Syslog ;\n* Cloud : OVHcloud, Microsoft Azure, GCP et architectures hybrides.\n\nVous ne connaissez pas encore toutes ces technologies ? Ce n’est pas un prérequis. Nous recherchons avant tout votre appétence pour les systèmes, votre curiosité technique et votre envie de monter en compétences sur les technologies qui font le quotidien de nos équipes.\n  \n  \n**Les apports du stage :**\nAu-delà de votre projet technique, ce stage vous permettra de développer vos compétences en systèmes, infrastructures, automatisation et Cloud, tout en découvrant concrètement les enjeux d’un environnement de production.\n  \n  \nAccompagné(e) par une équipe expérimentée, vous gagnerez progressivement en autonomie, développerez vos capacités d’analyse et de résolution de problèmes et bénéficierez d’une expérience complète du métier d’Ingénieur(e) SysOps.\n  \n  \nCette expérience constituera une première étape vers des métiers tels que SysOps, Infrastructure, Cloud Ops ou DevOps.\n  \n  \n**Ce que nous vous proposons :**\n\n* Un accord télétravail pour télétravailler jusqu'à 2 jours par semaine selon vos missions.\n* Un package avantages intéressants : des titres restaurants, accès aux subventions des activités sociales & culturelles.\n* Des centaines de formations pour développer vos compétences",
-"date_posted": "2026-11-30",
-"contract": "fulltime",
-"distance_km": 16.0,
-"fp": "919861fb95b1a9e5",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.672,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.531
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
 "score": 34
 },
 {
@@ -1774,12 +1774,12 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.683,
+"cv": 0.687,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.571
+"appris": 0.572
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1800,12 +1800,12 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.84,
+"cv": 0.842,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.541
+"appris": 0.542
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -1826,12 +1826,12 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.347,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.306
+"appris": 0.305
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1859,12 +1859,12 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.495,
+"cv": 0.493,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.541
+"appris": 0.54
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1885,12 +1885,12 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.823,
+"cv": 0.824,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.425
+"appris": 0.426
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1937,18 +1937,44 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.63,
+"cv": 0.629,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.462
+"appris": 0.463
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
 "mots": [
 "business development"
 ],
+"score": 31
+},
+{
+"id": "linkedin-4490720869",
+"source": "linkedin",
+"title": "Stage en Intelligence Artificielle : Chef de Projet IA - F/H",
+"company": "SKEMA Business School",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4490720869",
+"description": "",
+"date_posted": "2026-12-10",
+"contract": "",
+"distance_km": 21.8,
+"fp": "13684b162baf38ff",
+"first_seen": "2026-12-10T23:38:46+00:00",
+"parts": {
+"cv": 0.654,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.506
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
 "score": 31
 },
 {
@@ -1965,12 +1991,12 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.811,
+"cv": 0.813,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.444
+"appris": 0.445
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1991,12 +2017,12 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.382,
+"cv": 0.376,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.197
+"appris": 0.196
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2019,12 +2045,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.518,
+"cv": 0.515,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.492
+"appris": 0.491
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2045,12 +2071,12 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.885,
+"cv": 0.886,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.393
+"appris": 0.394
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -2071,12 +2097,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.564,
+"cv": 0.561,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.46
+"appris": 0.458
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2097,12 +2123,12 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.762,
+"cv": 0.765,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.414
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2123,7 +2149,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.595,
+"cv": 0.596,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2149,12 +2175,12 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.189,
+"cv": 0.187,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.204
+"appris": 0.203
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -2177,12 +2203,38 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.49,
+"cv": 0.488,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.46
+"appris": 0.459
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 28
+},
+{
+"id": "linkedin-4500688545",
+"source": "linkedin",
+"title": "Stage - Assurance Qualité Produit & Process et Amélioration continue Fondamentaux de la qualité",
+"company": "Schneider Electric",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500688545",
+"description": "",
+"date_posted": "2026-12-10",
+"contract": "",
+"distance_km": 11.4,
+"fp": "88098ee746b94296",
+"first_seen": "2026-12-10T23:38:46+00:00",
+"parts": {
+"cv": 0.466,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.469
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2203,12 +2255,12 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.662,
+"cv": 0.666,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.391
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2229,7 +2281,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.511,
+"cv": 0.508,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2255,12 +2307,12 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.501,
+"cv": 0.498,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.298
+"appris": 0.297
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -2281,12 +2333,12 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.472,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.303
+"appris": 0.302
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -2307,7 +2359,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.529,
+"cv": 0.526,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2335,7 +2387,7 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.197,
+"cv": 0.194,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2363,12 +2415,12 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.506,
+"cv": 0.504,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.418
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2389,12 +2441,12 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.479,
+"cv": 0.477,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.418
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2415,12 +2467,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.455,
+"cv": 0.448,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.368
+"appris": 0.365
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2441,7 +2493,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.523,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2501,17 +2553,17 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.436,
+"cv": 0.43,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.414
+"appris": 0.412
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 26
+"score": 25
 },
 {
 "id": "linkedin-4481247328",
@@ -2527,12 +2579,12 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.41,
+"cv": 0.404,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.406
+"appris": 0.404
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2553,12 +2605,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.466,
+"cv": 0.459,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.391
+"appris": 0.389
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2579,17 +2631,17 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.417,
+"cv": 0.411,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.39
+"appris": 0.388
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 25
+"score": 24
 },
 {
 "id": "linkedin-4496948592",
@@ -2605,12 +2657,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.331,
+"cv": 0.326,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.402
+"appris": 0.401
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2631,7 +2683,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.24,
+"cv": 0.236,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2659,12 +2711,12 @@
 "fp": "bad34a81481ba342",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.576,
+"cv": 0.572,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.347
+"appris": 0.346
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2685,12 +2737,12 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.546,
+"cv": 0.542,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.273
+"appris": 0.272
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2711,12 +2763,12 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.357,
+"cv": 0.352,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.4
+"appris": 0.399
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2737,7 +2789,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.12,
+"cv": 0.119,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2765,12 +2817,12 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.553,
+"cv": 0.549,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.327
+"appris": 0.326
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2791,12 +2843,12 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.313,
+"cv": 0.309,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.356
+"appris": 0.354
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2817,12 +2869,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.286,
+"cv": 0.282,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.385
+"appris": 0.383
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2843,7 +2895,7 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.866,
+"cv": 0.867,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -2852,6 +2904,32 @@
 },
 "duree_txt": "",
 "debut_txt": "novembre",
+"mots": [],
+"score": 23
+},
+{
+"id": "linkedin-4498771394",
+"source": "linkedin",
+"title": "Stage Ressources Humaines - Recrutement",
+"company": "Hotel du Cap-Eden-Roc",
+"location": "Antibes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498771394",
+"description": "",
+"date_posted": "2026-12-10",
+"contract": "",
+"distance_km": 17.8,
+"fp": "61bc81341ee1fc16",
+"first_seen": "2026-12-10T23:38:46+00:00",
+"parts": {
+"cv": 0.59,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.294
+},
+"duree_txt": "",
+"debut_txt": "",
 "mots": [],
 "score": 23
 },
@@ -2869,17 +2947,17 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.442,
+"cv": 0.436,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.33
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "linkedin-4494629465",
@@ -2895,12 +2973,12 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.299,
+"cv": 0.295,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.36
+"appris": 0.359
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2921,12 +2999,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.417,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.33
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2947,12 +3025,12 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.364,
+"cv": 0.359,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.255
+"appris": 0.253
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2973,12 +3051,12 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.336,
+"cv": 0.331,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.326
+"appris": 0.324
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2999,12 +3077,12 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.28,
+"cv": 0.276,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.332
+"appris": 0.331
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3025,12 +3103,12 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.304,
+"cv": 0.3,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.318
+"appris": 0.317
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3051,12 +3129,12 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.402,
+"cv": 0.396,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.295
+"appris": 0.293
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3077,17 +3155,17 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.261,
+"cv": 0.258,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.276
+"appris": 0.274
 },
 "duree_txt": "",
 "debut_txt": "janvier",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "hellowork-85271490",
@@ -3103,7 +3181,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.106,
+"cv": 0.105,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3129,12 +3207,12 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.461,
+"cv": 0.454,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.267
+"appris": 0.266
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3155,12 +3233,12 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.388,
+"cv": 0.382,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.264
+"appris": 0.262
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3181,12 +3259,12 @@
 "fp": "302ea12f34efa925",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.127,
+"cv": 0.125,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.352
+"appris": 0.351
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3207,7 +3285,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.085,
+"cv": 0.084,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3233,12 +3311,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.222,
+"cv": 0.219,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.28
+"appris": 0.279
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3259,12 +3337,12 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.268,
+"cv": 0.264,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.283
+"appris": 0.282
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3285,12 +3363,12 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.172,
+"cv": 0.17,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.298
+"appris": 0.297
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3311,12 +3389,12 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.25,
+"cv": 0.247,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.272
+"appris": 0.271
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3337,12 +3415,12 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.228,
+"cv": 0.224,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.279
+"appris": 0.278
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3363,12 +3441,12 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.138,
+"cv": 0.136,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.315
+"appris": 0.314
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3389,7 +3467,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.062,
+"cv": 0.061,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3415,12 +3493,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.214,
+"cv": 0.211,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.263
+"appris": 0.262
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3441,12 +3519,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.37,
+"cv": 0.365,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.213
+"appris": 0.212
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3467,7 +3545,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.072,
+"cv": 0.071,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3519,7 +3597,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.101,
+"cv": 0.099,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3545,12 +3623,12 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.182,
+"cv": 0.18,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.254
+"appris": 0.253
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3571,7 +3649,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.274,
+"cv": 0.27,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3597,12 +3675,12 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.397,
+"cv": 0.391,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.195
+"appris": 0.194
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3623,12 +3701,12 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.015,
+"cv": 0.014,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.259
+"appris": 0.26
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3649,7 +3727,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.289,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3675,12 +3753,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.234,
+"cv": 0.231,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.21
+"appris": 0.209
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3701,12 +3779,12 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.377,
+"cv": 0.371,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.174
+"appris": 0.172
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3780,12 +3858,12 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.157,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.208
+"appris": 0.207
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3806,7 +3884,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.037,
+"cv": 0.036,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3832,12 +3910,12 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.167,
+"cv": 0.165,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.161
+"appris": 0.16
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3858,7 +3936,7 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.091,
+"cv": 0.09,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3910,7 +3988,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.143,
+"cv": 0.141,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3936,12 +4014,12 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.245,
+"cv": 0.242,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.133
+"appris": 0.132
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4216,47 +4294,54 @@
 "linkedin-4500473005": "2026-12-10",
 "linkedin-4488250087": "2026-12-10",
 "linkedin-4499489656": "2026-12-10",
-"linkedin-4497340551": "2026-12-10"
+"linkedin-4497340551": "2026-12-10",
+"linkedin-4501004083": "2026-12-10",
+"linkedin-4497930733": "2026-12-10",
+"linkedin-4501008374": "2026-12-10",
+"linkedin-4500683152": "2026-12-10",
+"linkedin-4501010483": "2026-12-10",
+"linkedin-4492292458": "2026-12-10",
+"linkedin-4499638845": "2026-12-10"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-10T18:40"
+"at": "2026-12-10T23:39"
 },
 "Linkedin": {
 "ok": true,
-"message": "77 offres",
-"n": 77,
-"at": "2026-12-10T18:42"
+"message": "102 offres",
+"n": 102,
+"at": "2026-12-10T23:42"
 },
 "Indeed": {
 "ok": true,
-"message": "14 offres",
-"n": 14,
-"at": "2026-12-10T18:42"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-10T23:43"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-10T18:43"
+"at": "2026-12-10T23:43"
 },
 "HelloWork": {
 "ok": true,
-"message": "1 nouvelles offres (20 vues)",
-"n": 1,
-"at": "2026-12-10T18:44"
+"message": "0 nouvelles offres (20 vues)",
+"n": 0,
+"at": "2026-12-10T23:44"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-10T18:44"
+"at": "2026-12-10T23:44"
 }
 },
-"updated": "2026-12-10T18:39:37+00:00",
+"updated": "2026-12-10T23:38:46+00:00",
 "apprentissage": {
 "n_avis": 22,
 "n_pos": 7,
@@ -4265,6 +4350,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-10T18:39:37+00:00",
+"last_collect": "2026-12-10T23:38:46+00:00",
 "last_added": 3
 }
