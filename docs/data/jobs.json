@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.815
+"appris": 0.816
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -56,7 +56,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.838
+"appris": 0.839
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "juin",
@@ -87,7 +87,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.608
+"appris": 0.61
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -112,7 +112,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.642,
+"cv": 0.637,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -143,12 +143,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.579,
+"cv": 0.571,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.591
+"appris": 0.589
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -172,7 +172,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.345,
+"cv": 0.34,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -208,12 +208,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.713,
+"cv": 0.707,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.428
+"appris": 0.427
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -236,7 +236,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.705,
+"cv": 0.699,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -264,12 +264,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.425,
+"cv": 0.419,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.515
+"appris": 0.514
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -301,7 +301,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.78,
+"cv": 0.778,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -330,12 +330,12 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.903,
+"cv": 0.904,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.77
+"appris": 0.771
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -359,7 +359,7 @@
 "fp": "0c5f7df985b4bccc",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.538,
+"cv": 0.53,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 1.0,
@@ -389,7 +389,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.131,
+"cv": 0.129,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -418,12 +418,12 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.785,
+"cv": 0.783,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.687
+"appris": 0.688
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -447,12 +447,12 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.76,
+"cv": 0.753,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.611
+"appris": 0.61
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -476,7 +476,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.644,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -505,12 +505,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.673,
+"cv": 0.667,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.48
+"appris": 0.479
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -535,7 +535,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.699,
+"cv": 0.693,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -563,7 +563,7 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.621,
+"cv": 0.616,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -592,7 +592,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.661,
+"cv": 0.655,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -620,12 +620,12 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.831,
+"cv": 0.828,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.59
+"appris": 0.591
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -652,7 +652,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.319,
+"cv": 0.314,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -665,6 +665,32 @@
 "commercial",
 "commerciale"
 ],
+"score": 46
+},
+{
+"id": "linkedin-4485215737",
+"source": "linkedin",
+"title": "Stage - Ingénieur industrie - F/H",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4485215737",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Cannes**\n, vous serez\n**rattaché au Département Industrie de Thales Alenia Space,**\nvous serez\n**encadré**\npar\n**l’équipe des Architectes Industriels**\n.\n  \n  \nDans un contexte d’industrialisation et d’harmonisation des pratiques, ce\n**stage a pour objectif de participer à la création de standards pour le rendu des réponses industrielles constellation et à la mise en place des lignes de produit associées à ces réponses.**\n**Ce travail s’appuiera à la fois sur une démarche d’analyse, de structuration et de formalisation,**\nainsi que\n**sur leur déclinaison sur un cas concret,**\nafin d’en vérifier la pertinence et l’applicabilité opérationnelle.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n**Structuration des standards de réponse industrielle**\n\n* Analyser les pratiques existantes en matière de réponses industrielles sur les produits de constellation spatiale ;\n* Capitaliser le retour d’expérience des affaires déjà déroulées afin d’identifier les bonnes pratiques, les points de vigilance et les axes d’amélioration ;\n* Définir les standards de rendu des réponses industrielles :\n\n+ structure des livrables,\n+ niveau de détail attendu,\n+ règles de présentation,\n+ critères de cohérence et de qualité,\n+ exigences de traçabilité et de justification ;\n\n**Contribution à la mise en place d’une ligne de produit**\n\n* Participer à la définition de la ligne de produit associée à la réponse industrielle ;\n* Identifier les éléments communs, récurrents et réutilisables d’une réponse à l’autre ;\n* Contribuer à la structuration d’une logique de standardisation et de réutilisation des données, hypothèses et livrables ;\n* Veiller à la cohérence entre les standards documentaires et l’organisation de la ligne de produit.\n\n**Application sur un cas concret**\n\n* Mettre en œuvre les standards définis sur un cas représentatif ;\n* Vérifier leur adéquation avec les besoins opérationnels et les contraintes terrain ;\n* Évaluer leur robustesse, leur facilité d’utilisation et leur niveau de complétude ;\n* Identifier les ajustements nécessaires pour permettre leur déploiement au sein des équipes Industrie.\n\n**À l’issue du stage, les travaux devront permettre de disposer :**\n\n* d’un référentiel de standards pour le rendu des réponses industrielles ;\n* d’une synthèse du retour d’expérience capitalisé sur les affaires passées ;\n* d’une proposition structurée de ligne de produit associée à la réponse industrielle ;\n* d’une mise en application concrète accompagnée de recommandations d’amélioration.\n\n**Votre profil**\n**Stage - Ingénieur industrie - F/H**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Génie Industriel,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez de l’appétence pour les problématiques d’industrie, d’industrialisation, de méthodes et de standardisation\n* Vous avez une certaine aisance rédactionnelle et le goût pour les sujets nécessitant à la fois réflexion et mise en œuvre\n* Votre niveau d’anglais vous permet de lire, comprendre, échanger et rédiger avec des termes techniques ?\n\n**Sens de l’organisation, rigueur, autonomie, capacité à travailler en équipe**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\n**L’équipe d’Architectes Industriels**\nélabore et consolide les réponses industrielles associées aux produits spatiaux.\n  \n  \nÀ l’interface des métiers techniques, industriels et programmes, elle contribue à structurer les méthodes, harmoniser les pratiques et accompagner leur mise en œuvre dans les activités opérationnelles.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre\n**notre équipe d’experts**\net participer à nos\n**activités innovantes**\ndans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-12-11",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "db47f53f1d880d1c",
+"first_seen": "2026-12-11T18:34:06+00:00",
+"parts": {
+"cv": 0.857,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.735
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
 "score": 46
 },
 {
@@ -681,7 +707,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.694,
+"cv": 0.688,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -696,35 +722,6 @@
 ],
 "score": 45,
 "autres_sources": []
-},
-{
-"id": "linkedin-4496981086",
-"source": "linkedin",
-"title": "STAGE - Assistant(e) Direction & Opérations - Boutique Nice Mode - Janvier 2027",
-"company": "CHANEL",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496981086",
-"description": "Visionnaire, entrepreneuse et intrépide, Gabrielle Chanel a fait de la création son maître mot, cultivant l'art de se réinventer à chaque collection. Ce désir d'audace et de nouveauté s'est ancré dans l'ADN de CHANEL et nourrit encore aujourd'hui la tension permanente entre héritage et modernité.\n  \n  \nL'organisation de CHANEL repose sur le maillage de 3 divisions - la Mode, les Parfums Beauté, l'Horlogerie Joaillerie – de fonctions globales et d'une présence dans plus de 110 pays.\n  \n  \nMultinationale et décentralisée, la maison CHANEL offre de nombreuses possibilités de réalisation de soi à travers l'exercice de son métier.\n  \n  \n**Vos Missions :**\nIntégré(e) au sein de l’une de nos boutiques, vous accompagnez la Direction de la boutique et ses équipes dans l’organisation et la coordination de leurs activités quotidiennes.\n  \n  \nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n  \n\n* Gestion des agendas : organisation et planification des rendez-vous, anticipation des besoins et coordination des aspects logistiques.\n* Organisation des déplacements : coordination des transports, hébergements et itinéraires dans le cadre des formations et événements internes.\n* Préparation et suivi des réunions : gestion des invitations, préparation des ordres du jour et supports de présentation, prise de notes, rédaction des comptes rendus et suivi des actions.\n* Coordination des visites du siège : organisation et préparation des visites, en lien avec les différents interlocuteurs concernés.\n\n**Profil recherché :**\nEtudiant issu d'une Ecole de commerce ou d'Université, vous justifiez d'une première expérience significative dans le milieu professionnel (minimum un stage de 6 mois)\n  \n  \nVous faites preuve d'une grande\n**agilité et adaptabilité**\n, vous permettant de gérer des demandes variées et de vous ajuster aux priorités du quotidien.\n  \n  \nVous êtes reconnu(e) pour votre\n**discrétion et votre sens de la confidentialité**\n, indispensables dans vos interactions avec la Direction et les équipes.\n  \n  \nVous êtes\n**rigoureux(se), organisé(e) et attentif(ve) aux détails**\n, afin d'assurer un suivi fiable des différentes activités.\n  \n  \nDe la singularité de chacun naît la richesse de nos équipes. CHANEL valorise la diversité sous toutes ses formes.\n  \n  \nVivez l’expérience de CHANEL !\n  \n  \nAfin de faciliter votre intégration au sein de la Maison, vous bénéficierez d’un parcours d’intégration, incluant notamment une formation à l’histoire et aux produits de la Maison.\n  \n  \nVous approfondirez vos connaissances Retail, et développerez votre communication en évoluant au contact de plusieurs services de la région Europe.\n  \n  \nA l’occasion d’événements, vous intégrerez une Communauté de Jeunes Talents et ainsi construirez votre réseau professionnel.\n  \n  \n*De la singularité de chacun naît la richesse de nos équipes. CHANEL valorise la diversité sous toutes ses formes et s’engage à traiter équitablement chaque candidature.*\n*Lors de votre premier entretien, nous vous informerons des étapes du processus qui rythmeront votre recrutement*\nProcessus de recrutement :\n  \n  \n  \n\n* Candidatez en ligne.\n* Si votre profil est sélectionné, vous serez contacté(e) par l’équipe des Ressources Humaines pour un entretien téléphonique. Sinon, vous recevrez un email vous informant du refus de votre candidature.\n* Suite à un échange positif avec l’équipe des Ressources Humaines, vous rencontrerez le(s) manager(s) en charge du poste.\n\n**Contrat : Stage de 6 mois**\n**Date de début : Janvier 2027**\n**Lieu : Boutique Mode Nice**",
-"date_posted": "2026-12-02",
-"contract": "fulltime",
-"distance_km": 0.0,
-"fp": "baed5f2ab1e3ba3f",
-"first_seen": "2026-12-04T18:11:35+00:00",
-"parts": {
-"cv": 0.485,
-"domaine": 0.568,
-"titre": 0.6,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.289
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"operations",
-"opérations"
-],
-"score": 45
 },
 {
 "id": "hellowork-86201833",
@@ -745,7 +742,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.722
+"appris": 0.723
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -759,28 +756,28 @@
 ]
 },
 {
-"id": "indeed-55935db99473d069",
-"source": "indeed",
-"title": "Stage - Assistant directeur des opérations F/H",
-"company": "Sheraton Nice",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=55935db99473d069",
-"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Description du poste**\n------------------------\n\n**Sheraton Nice**\n\n**Envie d’un stage où chaque journée est différente et où vous serez au cœur de l’action ?**\n\nRejoignez notre équipe et plongez dans les coulisses de l’hôtellerie haut de gamme en assistant notre Direction dans la gestion quotidienne de l’hôtel !\n\nVos missions :\n\nÊtre le bras droit de la Direction et assurer un suivi efficace des dossiers administratifs.  \nCoordonner les projets et veiller à ce que tout roule comme sur des roulettes.  \nParticiper aux reportings et à l’analyse des performances de l’hôtel.  \nContribuer à la satisfaction client en apportant un service irréprochable.\n\nVotre profil :\n\n✔ Étudiant(e) en **hôtellerie**, **management** ou administration.  \n✔ **Organisé**(e), **réactif**(ve) et doté(e) d’un excellent **sens du relationnel**.  \n✔ À l’aise avec les outils bureautiques et les nouvelles technologies.  \n✔ **Bilingue anglais/français** (et si vous avez une autre langue dans votre poche, c’est encore mieux !).  \n✔ Curieux(se) et toujours partant(e) pour apprendre et relever de nouveaux défis.\n\nConditions du stage :\n\n* **Durée :** 6 mois\n* **Rémunération :** selon la législation en vigueur.\n* **Horaires :** flexibles, en fonction des besoins de l’hôtel.\n\nCe que nous vous offrons :\n\n* Un stage formateur et stimulant, au sein d’un hôtel de renommée internationale.\n* Une équipe dynamique et bienveillante, prête à partager son savoir-faire.\n* Une immersion dans l’univers de l’hôtellerie de luxe.\n* Une expérience enrichissante pour booster votre CV.\n\n  \n\n**Prêt(e) à embarquer dans l’aventure Sheraton Nice ?** Envoyez-nous votre candidature et venez vivre une expérience unique avec nous !",
-"date_posted": "2026-12-01",
+"id": "linkedin-4496981086",
+"source": "linkedin",
+"title": "STAGE - Assistant(e) Direction & Opérations - Boutique Nice Mode - Janvier 2027",
+"company": "CHANEL",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496981086",
+"description": "Visionnaire, entrepreneuse et intrépide, Gabrielle Chanel a fait de la création son maître mot, cultivant l'art de se réinventer à chaque collection. Ce désir d'audace et de nouveauté s'est ancré dans l'ADN de CHANEL et nourrit encore aujourd'hui la tension permanente entre héritage et modernité.\n  \n  \nL'organisation de CHANEL repose sur le maillage de 3 divisions - la Mode, les Parfums Beauté, l'Horlogerie Joaillerie – de fonctions globales et d'une présence dans plus de 110 pays.\n  \n  \nMultinationale et décentralisée, la maison CHANEL offre de nombreuses possibilités de réalisation de soi à travers l'exercice de son métier.\n  \n  \n**Vos Missions :**\nIntégré(e) au sein de l’une de nos boutiques, vous accompagnez la Direction de la boutique et ses équipes dans l’organisation et la coordination de leurs activités quotidiennes.\n  \n  \nÀ ce titre, vos principales missions seront les suivantes :\n  \n  \n  \n\n* Gestion des agendas : organisation et planification des rendez-vous, anticipation des besoins et coordination des aspects logistiques.\n* Organisation des déplacements : coordination des transports, hébergements et itinéraires dans le cadre des formations et événements internes.\n* Préparation et suivi des réunions : gestion des invitations, préparation des ordres du jour et supports de présentation, prise de notes, rédaction des comptes rendus et suivi des actions.\n* Coordination des visites du siège : organisation et préparation des visites, en lien avec les différents interlocuteurs concernés.\n\n**Profil recherché :**\nEtudiant issu d'une Ecole de commerce ou d'Université, vous justifiez d'une première expérience significative dans le milieu professionnel (minimum un stage de 6 mois)\n  \n  \nVous faites preuve d'une grande\n**agilité et adaptabilité**\n, vous permettant de gérer des demandes variées et de vous ajuster aux priorités du quotidien.\n  \n  \nVous êtes reconnu(e) pour votre\n**discrétion et votre sens de la confidentialité**\n, indispensables dans vos interactions avec la Direction et les équipes.\n  \n  \nVous êtes\n**rigoureux(se), organisé(e) et attentif(ve) aux détails**\n, afin d'assurer un suivi fiable des différentes activités.\n  \n  \nDe la singularité de chacun naît la richesse de nos équipes. CHANEL valorise la diversité sous toutes ses formes.\n  \n  \nVivez l’expérience de CHANEL !\n  \n  \nAfin de faciliter votre intégration au sein de la Maison, vous bénéficierez d’un parcours d’intégration, incluant notamment une formation à l’histoire et aux produits de la Maison.\n  \n  \nVous approfondirez vos connaissances Retail, et développerez votre communication en évoluant au contact de plusieurs services de la région Europe.\n  \n  \nA l’occasion d’événements, vous intégrerez une Communauté de Jeunes Talents et ainsi construirez votre réseau professionnel.\n  \n  \n*De la singularité de chacun naît la richesse de nos équipes. CHANEL valorise la diversité sous toutes ses formes et s’engage à traiter équitablement chaque candidature.*\n*Lors de votre premier entretien, nous vous informerons des étapes du processus qui rythmeront votre recrutement*\nProcessus de recrutement :\n  \n  \n  \n\n* Candidatez en ligne.\n* Si votre profil est sélectionné, vous serez contacté(e) par l’équipe des Ressources Humaines pour un entretien téléphonique. Sinon, vous recevrez un email vous informant du refus de votre candidature.\n* Suite à un échange positif avec l’équipe des Ressources Humaines, vous rencontrerez le(s) manager(s) en charge du poste.\n\n**Contrat : Stage de 6 mois**\n**Date de début : Janvier 2027**\n**Lieu : Boutique Mode Nice**",
+"date_posted": "2026-12-02",
 "contract": "fulltime",
 "distance_km": 0.0,
-"fp": "4907b4d1c32878f0",
-"first_seen": "2026-12-01T19:01:41+00:00",
+"fp": "baed5f2ab1e3ba3f",
+"first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.443,
+"cv": 0.478,
 "domaine": 0.568,
 "titre": 0.6,
-"debut": 0.5,
+"debut": 0.8,
 "duree": 1.0,
-"appris": 0.336
+"appris": 0.288
 },
 "duree_txt": "6 mois",
-"debut_txt": "",
+"debut_txt": "janvier",
 "mots": [
 "operations",
 "opérations"
@@ -801,12 +798,12 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.862,
+"cv": 0.863,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.629
+"appris": 0.631
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -827,12 +824,12 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.898,
+"cv": 0.899,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.774
+"appris": 0.775
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -859,7 +856,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.854,
+"cv": 0.851,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -870,6 +867,35 @@
 "debut_txt": "",
 "mots": [],
 "score": 44
+},
+{
+"id": "indeed-55935db99473d069",
+"source": "indeed",
+"title": "Stage - Assistant directeur des opérations F/H",
+"company": "Sheraton Nice",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=55935db99473d069",
+"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Description du poste**\n------------------------\n\n**Sheraton Nice**\n\n**Envie d’un stage où chaque journée est différente et où vous serez au cœur de l’action ?**\n\nRejoignez notre équipe et plongez dans les coulisses de l’hôtellerie haut de gamme en assistant notre Direction dans la gestion quotidienne de l’hôtel !\n\nVos missions :\n\nÊtre le bras droit de la Direction et assurer un suivi efficace des dossiers administratifs.  \nCoordonner les projets et veiller à ce que tout roule comme sur des roulettes.  \nParticiper aux reportings et à l’analyse des performances de l’hôtel.  \nContribuer à la satisfaction client en apportant un service irréprochable.\n\nVotre profil :\n\n✔ Étudiant(e) en **hôtellerie**, **management** ou administration.  \n✔ **Organisé**(e), **réactif**(ve) et doté(e) d’un excellent **sens du relationnel**.  \n✔ À l’aise avec les outils bureautiques et les nouvelles technologies.  \n✔ **Bilingue anglais/français** (et si vous avez une autre langue dans votre poche, c’est encore mieux !).  \n✔ Curieux(se) et toujours partant(e) pour apprendre et relever de nouveaux défis.\n\nConditions du stage :\n\n* **Durée :** 6 mois\n* **Rémunération :** selon la législation en vigueur.\n* **Horaires :** flexibles, en fonction des besoins de l’hôtel.\n\nCe que nous vous offrons :\n\n* Un stage formateur et stimulant, au sein d’un hôtel de renommée internationale.\n* Une équipe dynamique et bienveillante, prête à partager son savoir-faire.\n* Une immersion dans l’univers de l’hôtellerie de luxe.\n* Une expérience enrichissante pour booster votre CV.\n\n  \n\n**Prêt(e) à embarquer dans l’aventure Sheraton Nice ?** Envoyez-nous votre candidature et venez vivre une expérience unique avec nous !",
+"date_posted": "2026-12-01",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "4907b4d1c32878f0",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.437,
+"domaine": 0.568,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.335
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [
+"operations",
+"opérations"
+],
+"score": 43
 },
 {
 "id": "linkedin-4498098912",
@@ -890,7 +916,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.728
+"appris": 0.729
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -911,7 +937,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.076,
+"cv": 0.075,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -940,12 +966,12 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.743,
+"cv": 0.736,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.667
+"appris": 0.666
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -966,12 +992,12 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.34,
+"cv": 0.335,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.312
+"appris": 0.311
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -995,7 +1021,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.041,
+"cv": 0.04,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1028,7 +1054,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.672
+"appris": 0.674
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1049,12 +1075,12 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.791,
+"cv": 0.788,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.658
+"appris": 0.659
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1075,7 +1101,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.053,
+"cv": 0.052,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1103,17 +1129,45 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.613,
+"cv": 0.603,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.538
+"appris": 0.536
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "trade"
+],
+"score": 40
+},
+{
+"id": "linkedin-4499188136",
+"source": "linkedin",
+"title": "Stage Service Client, Ventes & Management - 2027 - Nice Aéroport",
+"company": "Enterprise",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499188136",
+"description": "",
+"date_posted": "2026-12-11",
+"contract": "",
+"distance_km": 0.0,
+"fp": "62c89643cebd678e",
+"first_seen": "2026-12-11T18:34:06+00:00",
+"parts": {
+"cv": 0.611,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.415
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"ventes"
 ],
 "score": 40
 },
@@ -1131,12 +1185,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.726,
+"cv": 0.72,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.497
+"appris": 0.496
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1144,7 +1198,7 @@
 "développement commercial",
 "commercial"
 ],
-"score": 40,
+"score": 39,
 "autres_sources": [
 {
 "source": "indeed",
@@ -1166,7 +1220,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.806,
+"cv": 0.803,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -1192,12 +1246,12 @@
 "fp": "0f1126f6b147e0b9",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.908,
+"cv": 0.909,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.557
+"appris": 0.558
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1218,7 +1272,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.848,
+"cv": 0.844,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1244,12 +1298,12 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.683,
+"cv": 0.678,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.489
+"appris": 0.488
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1272,12 +1326,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.636,
+"cv": 0.631,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.502
+"appris": 0.501
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1298,7 +1352,7 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.15,
+"cv": 0.148,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1332,7 +1386,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.749,
+"cv": 0.743,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1360,12 +1414,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.72,
+"cv": 0.714,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.415
+"appris": 0.414
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1390,12 +1444,12 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.755,
+"cv": 0.748,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.435
+"appris": 0.434
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1419,7 +1473,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.819,
+"cv": 0.815,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1445,12 +1499,12 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.772,
+"cv": 0.77,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.446
+"appris": 0.447
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -1479,7 +1533,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.201,
+"cv": 0.199,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1491,7 +1545,7 @@
 "mots": [
 "planification"
 ],
-"score": 36
+"score": 35
 },
 {
 "id": "indeed-a31c090d5e9efe08",
@@ -1507,7 +1561,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.626,
+"cv": 0.621,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1533,12 +1587,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.325,
+"cv": 0.32,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.255
+"appris": 0.254
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1562,12 +1616,12 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.558,
+"cv": 0.55,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.529
+"appris": 0.527
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1588,12 +1642,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.586,
+"cv": 0.577,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.518
+"appris": 0.516
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1614,12 +1668,12 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.678,
+"cv": 0.672,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.528
+"appris": 0.527
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1640,7 +1694,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.842,
+"cv": 0.839,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1666,12 +1720,12 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.796,
+"cv": 0.794,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.397
+"appris": 0.398
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -1692,12 +1746,12 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.568,
+"cv": 0.56,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.382
+"appris": 0.38
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1720,12 +1774,12 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.731,
+"cv": 0.725,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.548
+"appris": 0.547
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1746,12 +1800,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.737,
+"cv": 0.73,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.421
+"appris": 0.42
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1772,12 +1826,12 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.688,
+"cv": 0.683,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.571
+"appris": 0.57
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1798,17 +1852,17 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.495,
+"cv": 0.488,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.537
+"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 34
+"score": 33
 },
 {
 "id": "linkedin-4447420897",
@@ -1824,50 +1878,17 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.526,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.266
+"appris": 0.264
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "vente"
-],
-"score": 33
-},
-{
-"id": "francetravail-8823312",
-"source": "francetravail",
-"title": "Stage - Ingénieur Category Buyer - (H/F) -",
-"company": "",
-"location": "06 - Cannes -",
-"url": "https://candidat.francetravail.fr/offres/recherche/detail/8823312",
-"description": "Aide \n Stage - Ingénieur Category Buyer - (H/F)\n Stage - Ingénieur Category Buyer - (H/F)\n 06 - Cannes \n Postuler à l'offre Stage - Ingénieur Category Buyer - (H/F) \n Ajouter cette offre à ma sélection Offre ajoutée à ma sélection \n Envoyer à un ami \n Voir plus d'options de partage Imprimer\n le détail de l'offre Stage - Ingénieur Category Buyer - (H/F) \n Localiser\n le lieu de travail de l'offre Stage - Ingénieur Category Buyer - (H/F) \nSignaler cette offre\n D'autres offres peuvent vous intéresser :\n (déjà vu) \nDirecteur/Responsable des achats (F/H)\nRANDSTAD\n -  06 - Grasse \n En étroite collaboration avec le/la Directeur(trice) Achats, vous l'accompagnez dans le pilotage opérationnel du service, la gestion des relations fournisseurs et la sécurisation des...\n CDI\n - Temps plein\nPublié il y a 3 jours\n CDI\nTemps plein\n (déjà vu) \nAssistant Achats en alternance (H/F)\nRONI\n -  06 - VALLAURIS \n En tant qu'assistant(e) achats en alternance, vous accompagnez la Responsable achats dans l'approvisionnement des fleurs, végétaux, contenants, fournitures et équipements nécessaires à nos...\n CDI\n - Temps plein\nPublié il y a 12 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur Junior Fruits et Légumes (H/F)\nPAC PRIMEURS\n -  06 - PEGOMAS \n Rejoignez un univers passionnant, au cœur du vivant et du commerce des fruits et légumes !\nVotre environnement\nLes fruits et légumes sont des produits vivants, dont les marchés évoluent...\n CDI\n - Temps plein\nPublié il y a 7 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD PROFESSIONAL\n -  06 - Cannes \n Au sein de la joint-venture Thales Alenia Space (TAS), acteur majeur du spatial européen, vous intégrez la Direction des Achats pour piloter stratégiquement et opérationnellement le portefeuille de...\n Intérim\n - Temps plein\nPublié il y a 13 jours\n Intérim\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD\n -  06 - Mouans-Sartoux \n Directement rattaché(e) au/à la Responsable Achats, vous êtes le garant de la disponibilité de tous nos composants (packaging, matières premières) et prestations externalisées, au meilleur rapport...\n Intérim\n - Temps plein\nPublié il y a 24 jours\nSoyez parmi les 1ers à postuler\n Intérim\nTemps plein\n (déjà vu) \nVendeur approvisionneur H/F (H/F)\nSELECTA\n -  06 - Cannes \n SELECTA vous connaissez ? Le partenaire qui accompagne vos pauses café lorsque vous sortez de chez vous. C'est nous !\nLeader européen des concepts de pauses, des solutions café, boissons et...\n CDI\n - Temps plein\nPublié il y a 5 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (H/F)\nDIFFUSION D'ARTICLES MANUFACTURES\n -  06 - Carros \n Vous êtes responsable de votre portefeuille de produits, de son sourcing jusqu'à sa commercialisation, avec pour objectif de développer une offre compétitive, cohérente et...\n CDI\n - Temps plein\nPublié il y a 18 jours\n CDI\nTemps plein\n (déjà vu) \nGestionnaire Achats H/F\nGroupe Trouillet\n -  83 - Puget-sur-Argens \n POSTE : Gestionnaire Achats H/F\nDESCRIPTION : \nDans le cadre de la centralisation de notre fonction achats au siège, nous créons deux postes de Gestionnaire Achats F/H. Rattaché(e) au Responsable...\n CDI\n - Non renseigné\nPublié il y a 5 jours\n CDI\nNon renseigné\n (déjà vu) \nEmployé ELS (H/F)\nGroupement Mousquetaires\n -  06 - Saint-Laurent-du-Var \n Description du poste\nAprès une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre...\n CDI\n - Non renseigné\nPublié il y a 17 jours\n CDI\nNon renseigné\n (déjà vu) \nEMPLOYE COMMERCIAL (H/F)\nIntermarché\n -  83 - Fréjus \n Après une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre périmètre. À l'écoute...\n CDI\n - Non renseigné\nPublié il y a 10 jours\n CDI\nNon renseigné\nAfficher plus d'offres\n Découvrez d'autres services web\n Réussir son CV et sa lettre de\nmotivation\n Suscitez l’intérêt du recruteur et donnez-lui envie de vous rencontrer.\n B.A.BA Entretien\n Apprenez à préparer votre prochain entretien.\n Informations sur le marché du travail\n Accédez aux informations et statistiques sur ce métier.\n Simulateur en cas de reprise d'emploi salarié\n Estimez vos droits aux allocations et aides.\n Voir plus de services (Emploi store) \n × Service indisponible\n Fermer",
-"date_posted": "",
-"contract": "",
-"distance_km": 26.1,
-"fp": "910f9d9acfefa3c0",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.35,
-"domaine": 0.711,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.296
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"achats",
-"acheteur",
-"sourcing",
-"approvisionnement",
-"approvisionneur",
-"commercial"
 ],
 "score": 33
 },
@@ -1885,17 +1906,50 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.825,
+"cv": 0.822,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.416
+"appris": 0.417
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 33
+},
+{
+"id": "francetravail-8823312",
+"source": "francetravail",
+"title": "Stage - Ingénieur Category Buyer - (H/F) -",
+"company": "",
+"location": "06 - Cannes -",
+"url": "https://candidat.francetravail.fr/offres/recherche/detail/8823312",
+"description": "Aide \n Stage - Ingénieur Category Buyer - (H/F)\n Stage - Ingénieur Category Buyer - (H/F)\n 06 - Cannes \n Postuler à l'offre Stage - Ingénieur Category Buyer - (H/F) \n Ajouter cette offre à ma sélection Offre ajoutée à ma sélection \n Envoyer à un ami \n Voir plus d'options de partage Imprimer\n le détail de l'offre Stage - Ingénieur Category Buyer - (H/F) \n Localiser\n le lieu de travail de l'offre Stage - Ingénieur Category Buyer - (H/F) \nSignaler cette offre\n D'autres offres peuvent vous intéresser :\n (déjà vu) \nDirecteur/Responsable des achats (F/H)\nRANDSTAD\n -  06 - Grasse \n En étroite collaboration avec le/la Directeur(trice) Achats, vous l'accompagnez dans le pilotage opérationnel du service, la gestion des relations fournisseurs et la sécurisation des...\n CDI\n - Temps plein\nPublié il y a 3 jours\n CDI\nTemps plein\n (déjà vu) \nAssistant Achats en alternance (H/F)\nRONI\n -  06 - VALLAURIS \n En tant qu'assistant(e) achats en alternance, vous accompagnez la Responsable achats dans l'approvisionnement des fleurs, végétaux, contenants, fournitures et équipements nécessaires à nos...\n CDI\n - Temps plein\nPublié il y a 12 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur Junior Fruits et Légumes (H/F)\nPAC PRIMEURS\n -  06 - PEGOMAS \n Rejoignez un univers passionnant, au cœur du vivant et du commerce des fruits et légumes !\nVotre environnement\nLes fruits et légumes sont des produits vivants, dont les marchés évoluent...\n CDI\n - Temps plein\nPublié il y a 7 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD PROFESSIONAL\n -  06 - Cannes \n Au sein de la joint-venture Thales Alenia Space (TAS), acteur majeur du spatial européen, vous intégrez la Direction des Achats pour piloter stratégiquement et opérationnellement le portefeuille de...\n Intérim\n - Temps plein\nPublié il y a 13 jours\n Intérim\nTemps plein\n (déjà vu) \nAcheteur (F/H)\nRANDSTAD\n -  06 - Mouans-Sartoux \n Directement rattaché(e) au/à la Responsable Achats, vous êtes le garant de la disponibilité de tous nos composants (packaging, matières premières) et prestations externalisées, au meilleur rapport...\n Intérim\n - Temps plein\nPublié il y a 24 jours\nSoyez parmi les 1ers à postuler\n Intérim\nTemps plein\n (déjà vu) \nVendeur approvisionneur H/F (H/F)\nSELECTA\n -  06 - Cannes \n SELECTA vous connaissez ? Le partenaire qui accompagne vos pauses café lorsque vous sortez de chez vous. C'est nous !\nLeader européen des concepts de pauses, des solutions café, boissons et...\n CDI\n - Temps plein\nPublié il y a 5 jours\n CDI\nTemps plein\n (déjà vu) \nAcheteur (H/F)\nDIFFUSION D'ARTICLES MANUFACTURES\n -  06 - Carros \n Vous êtes responsable de votre portefeuille de produits, de son sourcing jusqu'à sa commercialisation, avec pour objectif de développer une offre compétitive, cohérente et...\n CDI\n - Temps plein\nPublié il y a 18 jours\n CDI\nTemps plein\n (déjà vu) \nGestionnaire Achats H/F\nGroupe Trouillet\n -  83 - Puget-sur-Argens \n POSTE : Gestionnaire Achats H/F\nDESCRIPTION : \nDans le cadre de la centralisation de notre fonction achats au siège, nous créons deux postes de Gestionnaire Achats F/H. Rattaché(e) au Responsable...\n CDI\n - Non renseigné\nPublié il y a 5 jours\n CDI\nNon renseigné\n (déjà vu) \nEmployé ELS (H/F)\nGroupement Mousquetaires\n -  06 - Saint-Laurent-du-Var \n Description du poste\nAprès une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre...\n CDI\n - Non renseigné\nPublié il y a 17 jours\n CDI\nNon renseigné\n (déjà vu) \nEMPLOYE COMMERCIAL (H/F)\nIntermarché\n -  83 - Fréjus \n Après une période d'intégration pendant laquelle vous vous familiariserez avec les différents rayons puis nos process et méthodes dans le rayon, vous serez responsable de votre périmètre. À l'écoute...\n CDI\n - Non renseigné\nPublié il y a 10 jours\n CDI\nNon renseigné\nAfficher plus d'offres\n Découvrez d'autres services web\n Réussir son CV et sa lettre de\nmotivation\n Suscitez l’intérêt du recruteur et donnez-lui envie de vous rencontrer.\n B.A.BA Entretien\n Apprenez à préparer votre prochain entretien.\n Informations sur le marché du travail\n Accédez aux informations et statistiques sur ce métier.\n Simulateur en cas de reprise d'emploi salarié\n Estimez vos droits aux allocations et aides.\n Voir plus de services (Emploi store) \n × Service indisponible\n Fermer",
+"date_posted": "",
+"contract": "",
+"distance_km": 26.1,
+"fp": "910f9d9acfefa3c0",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.345,
+"domaine": 0.711,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.295
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"achats",
+"acheteur",
+"sourcing",
+"approvisionnement",
+"approvisionneur",
+"commercial"
+],
+"score": 32
 },
 {
 "id": "linkedin-4474620639",
@@ -1911,17 +1965,17 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.608,
+"cv": 0.599,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.544
+"appris": 0.541
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 33
+"score": 32
 },
 {
 "id": "linkedin-4485096941",
@@ -1937,7 +1991,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.631,
+"cv": 0.626,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1965,7 +2019,7 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.656,
+"cv": 0.65,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1991,7 +2045,7 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.813,
+"cv": 0.81,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2017,12 +2071,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.517,
+"cv": 0.51,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.477
+"appris": 0.475
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2043,12 +2097,12 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.886,
+"cv": 0.887,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.372
+"appris": 0.374
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -2069,12 +2123,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.563,
+"cv": 0.554,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.442
+"appris": 0.44
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2095,17 +2149,17 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.765,
+"cv": 0.758,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.401
+"appris": 0.4
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 29
+"score": 28
 },
 {
 "id": "linkedin-4389550185",
@@ -2121,12 +2175,12 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.379,
+"cv": 0.374,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.188
+"appris": 0.187
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2149,12 +2203,12 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.597,
+"cv": 0.589,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.438
+"appris": 0.436
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2175,7 +2229,7 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.186,
+"cv": 0.183,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
@@ -2203,12 +2257,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.49,
+"cv": 0.483,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.459
+"appris": 0.457
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2229,12 +2283,12 @@
 "fp": "88098ee746b94296",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.469,
+"cv": 0.462,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.449
+"appris": 0.447
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2242,30 +2296,30 @@
 "score": 28
 },
 {
-"id": "linkedin-4499227909",
+"id": "linkedin-4500155881",
 "source": "linkedin",
-"title": "Stage - Chargé(e) de CRM et Projets Marketing",
-"company": "TRAINSWEATEAT",
-"location": "Greater Nice Metropolitan Area",
-"url": "https://www.linkedin.com/jobs/view/4499227909",
+"title": "Stage Marketing & Communication (H/F)",
+"company": "Navily",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500155881",
 "description": "",
-"date_posted": "2026-12-07",
+"date_posted": "2026-12-11",
 "contract": "",
 "distance_km": 0.0,
-"fp": "123b4defa66f20e4",
-"first_seen": "2026-12-07T12:18:35+00:00",
+"fp": "75efb84858d3a943",
+"first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.668,
+"cv": 0.764,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.371
+"appris": 0.386
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 27
+"score": 28
 },
 {
 "id": "indeed-f4fb11a3eaa99056",
@@ -2281,12 +2335,12 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.501,
+"cv": 0.493,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.284
+"appris": 0.283
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -2307,17 +2361,43 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.467,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.293
+"appris": 0.292
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
 "score": 27
+},
+{
+"id": "linkedin-4499227909",
+"source": "linkedin",
+"title": "Stage - Chargé(e) de CRM et Projets Marketing",
+"company": "TRAINSWEATEAT",
+"location": "Greater Nice Metropolitan Area",
+"url": "https://www.linkedin.com/jobs/view/4499227909",
+"description": "",
+"date_posted": "2026-12-07",
+"contract": "",
+"distance_km": 0.0,
+"fp": "123b4defa66f20e4",
+"first_seen": "2026-12-07T12:18:35+00:00",
+"parts": {
+"cv": 0.662,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.371
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 26
 },
 {
 "id": "indeed-434da1d26cb22509",
@@ -2333,19 +2413,19 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.52,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.35,
-"appris": 0.291
+"appris": 0.29
 },
 "duree_txt": "1 à 3 mois",
 "debut_txt": "février",
 "mots": [
 "commercial"
 ],
-"score": 27
+"score": 26
 },
 {
 "id": "linkedin-4500255162",
@@ -2361,12 +2441,12 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.511,
+"cv": 0.503,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.407
+"appris": 0.405
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2387,7 +2467,7 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.191,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2415,12 +2495,12 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.506,
+"cv": 0.499,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.407
+"appris": 0.406
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2441,17 +2521,18 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.48,
+"cv": 0.473,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.399
+"appris": 0.398
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 26
+"score": 26,
+"autres_sources": []
 },
 {
 "id": "indeed-a98fecc43ede2329",
@@ -2467,12 +2548,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.45,
+"cv": 0.444,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.353
+"appris": 0.352
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2493,12 +2574,12 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.603,
+"cv": 0.594,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.246
+"appris": 0.244
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -2527,12 +2608,12 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.523,
+"cv": 0.515,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.376
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2553,12 +2634,12 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.427,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.394
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2579,12 +2660,12 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.401,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.392
+"appris": 0.391
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2605,12 +2686,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.462,
+"cv": 0.455,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.382
+"appris": 0.38
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2631,12 +2712,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.414,
+"cv": 0.408,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.37
+"appris": 0.369
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2657,12 +2738,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.33,
+"cv": 0.325,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.387
+"appris": 0.386
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2683,12 +2764,38 @@
 "fp": "bad34a81481ba342",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.574,
+"cv": 0.565,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.337
+"appris": 0.335
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 24
+},
+{
+"id": "linkedin-4500447314",
+"source": "linkedin",
+"title": "Stage – Ingénieur Sécurité Cloud & Développement Web",
+"company": "Quantificare",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500447314",
+"description": "",
+"date_posted": "2026-12-09",
+"contract": "",
+"distance_km": 16.0,
+"fp": "cbdc1e56e1093e19",
+"first_seen": "2026-12-10T12:46:38+00:00",
+"parts": {
+"cv": 0.35,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.385
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2709,43 +2816,17 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.545,
+"cv": 0.537,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.266
+"appris": 0.264
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 24
-},
-{
-"id": "linkedin-4500447314",
-"source": "linkedin",
-"title": "Stage – Ingénieur Sécurité Cloud & Développement Web",
-"company": "Quantificare",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4500447314",
-"description": "",
-"date_posted": "2026-12-09",
-"contract": "",
-"distance_km": 16.0,
-"fp": "cbdc1e56e1093e19",
-"first_seen": "2026-12-10T12:46:38+00:00",
-"parts": {
-"cv": 0.355,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.386
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4487931092",
@@ -2761,7 +2842,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.235,
+"cv": 0.232,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2789,7 +2870,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.118,
+"cv": 0.117,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2817,12 +2898,12 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.551,
+"cv": 0.543,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.314
+"appris": 0.312
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2843,12 +2924,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.28,
+"cv": 0.277,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.375
+"appris": 0.374
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2869,12 +2950,12 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.868,
+"cv": 0.869,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.291
+"appris": 0.293
 },
 "duree_txt": "",
 "debut_txt": "novembre",
@@ -2895,7 +2976,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.298,
+"cv": 0.294,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2905,7 +2986,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "linkedin-4488757842",
@@ -2921,12 +3002,12 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.312,
+"cv": 0.308,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.335
+"appris": 0.334
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2947,12 +3028,12 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.438,
+"cv": 0.432,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.315
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2973,12 +3054,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.42,
+"cv": 0.414,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.314
+"appris": 0.313
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2999,17 +3080,17 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.288,
+"cv": 0.284,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.334
+"appris": 0.333
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
+"score": 21
 },
 {
 "id": "linkedin-4498771394",
@@ -3025,12 +3106,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.591,
+"cv": 0.583,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.245
+"appris": 0.244
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3051,12 +3132,12 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.362,
+"cv": 0.357,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.235
+"appris": 0.234
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3077,12 +3158,12 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.334,
+"cv": 0.33,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.316
+"appris": 0.315
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3103,12 +3184,12 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.275,
+"cv": 0.271,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.329
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3129,7 +3210,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.304,
+"cv": 0.3,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3155,17 +3236,17 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.399,
+"cv": 0.393,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.28
+"appris": 0.279
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "linkedin-4483894726",
@@ -3181,7 +3262,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.256,
+"cv": 0.253,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3207,38 +3288,12 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.456,
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.25
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 20
-},
-{
-"id": "linkedin-4498678831",
-"source": "linkedin",
-"title": "Software Engineer Intern",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498678831",
-"description": "",
-"date_posted": "2026-12-08",
-"contract": "",
-"distance_km": 19.5,
-"fp": "b660ac6c3013936e",
-"first_seen": "2026-12-08T18:04:41+00:00",
-"parts": {
-"cv": 0.385,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.257
+"appris": 0.249
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3259,7 +3314,7 @@
 "fp": "302ea12f34efa925",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.125,
+"cv": 0.123,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3270,6 +3325,32 @@
 "debut_txt": "",
 "mots": [],
 "score": 20
+},
+{
+"id": "linkedin-4498678831",
+"source": "linkedin",
+"title": "Software Engineer Intern",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498678831",
+"description": "",
+"date_posted": "2026-12-08",
+"contract": "",
+"distance_km": 19.5,
+"fp": "b660ac6c3013936e",
+"first_seen": "2026-12-08T18:04:41+00:00",
+"parts": {
+"cv": 0.38,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.257
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
 },
 {
 "id": "hellowork-85271490",
@@ -3285,7 +3366,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.104,
+"cv": 0.103,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3311,7 +3392,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.084,
+"cv": 0.083,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3337,38 +3418,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.218,
+"cv": 0.216,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.272
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4499856853",
-"source": "linkedin",
-"title": "Stage - Assistant(e) Ressources Humaines H/F",
-"company": "Quantificare",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4499856853",
-"description": "",
-"date_posted": "2026-12-08",
-"contract": "",
-"distance_km": 16.0,
-"fp": "69b2c2bf547363d5",
-"first_seen": "2026-12-08T23:14:59+00:00",
-"parts": {
-"cv": 0.263,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.261
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3389,12 +3444,12 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.169,
+"cv": 0.167,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.291
+"appris": 0.29
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3415,17 +3470,43 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.136,
+"cv": 0.134,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.301
+"appris": 0.3
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 19
+},
+{
+"id": "linkedin-4499856853",
+"source": "linkedin",
+"title": "Stage - Assistant(e) Ressources Humaines H/F",
+"company": "Quantificare",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4499856853",
+"description": "",
+"date_posted": "2026-12-08",
+"contract": "",
+"distance_km": 16.0,
+"fp": "69b2c2bf547363d5",
+"first_seen": "2026-12-08T23:14:59+00:00",
+"parts": {
+"cv": 0.26,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.26
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
 },
 {
 "id": "linkedin-4479645491",
@@ -3441,7 +3522,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.246,
+"cv": 0.243,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3467,12 +3548,12 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.224,
+"cv": 0.221,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.255
+"appris": 0.254
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3493,7 +3574,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.061,
+"cv": 0.06,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3519,7 +3600,7 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.21,
+"cv": 0.207,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3545,7 +3626,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.071,
+"cv": 0.07,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3571,12 +3652,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.368,
+"cv": 0.363,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.199
+"appris": 0.198
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3597,12 +3678,12 @@
 "fp": "872cfa79d769cb83",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.01,
+"cv": 0.009,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.273
+"appris": 0.274
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3623,7 +3704,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.099,
+"cv": 0.098,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3649,7 +3730,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.179,
+"cv": 0.177,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3675,12 +3756,12 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.394,
+"cv": 0.388,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.187
+"appris": 0.186
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3701,12 +3782,12 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.269,
+"cv": 0.266,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.202
+"appris": 0.201
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3753,7 +3834,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.289,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3779,12 +3860,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.23,
+"cv": 0.227,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.198
+"appris": 0.197
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3805,12 +3886,12 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.374,
+"cv": 0.369,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.164
+"appris": 0.163
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3836,7 +3917,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.236
+"appris": 0.237
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3857,7 +3938,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.155,
+"cv": 0.153,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3910,7 +3991,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.036,
+"cv": 0.035,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3936,7 +4017,7 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.09,
+"cv": 0.088,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3962,7 +4043,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.164,
+"cv": 0.162,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3993,7 +4074,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.181
+"appris": 0.182
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4014,7 +4095,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.141,
+"cv": 0.139,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4040,7 +4121,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.241,
+"cv": 0.238,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4334,47 +4415,54 @@
 "linkedin-4476708841": "2026-12-11",
 "linkedin-4474953967": "2026-12-11",
 "indeed-9cedb3eec99bcfbc": "2026-12-11",
-"indeed-56152eee62bc1d4e": "2026-12-11"
+"indeed-56152eee62bc1d4e": "2026-12-11",
+"linkedin-4499136985": "2026-12-11",
+"linkedin-4500168382": "2026-12-11",
+"linkedin-4500687083": "2026-12-11",
+"linkedin-4499833724": "2026-12-11",
+"linkedin-4501061372": "2026-12-11",
+"linkedin-4490881772": "2026-12-11",
+"linkedin-4500119854": "2026-12-11"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-11T12:39"
+"at": "2026-12-11T18:34"
 },
 "Linkedin": {
 "ok": true,
-"message": "39 offres",
-"n": 39,
-"at": "2026-12-11T12:41"
+"message": "64 offres",
+"n": 64,
+"at": "2026-12-11T18:36"
 },
 "Indeed": {
 "ok": true,
-"message": "15 offres",
-"n": 15,
-"at": "2026-12-11T12:41"
+"message": "11 offres",
+"n": 11,
+"at": "2026-12-11T18:37"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-11T12:42"
+"at": "2026-12-11T18:38"
 },
 "HelloWork": {
 "ok": true,
-"message": "0 nouvelles offres (20 vues)",
+"message": "0 nouvelles offres (19 vues)",
 "n": 0,
-"at": "2026-12-11T12:42"
+"at": "2026-12-11T18:38"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-11T12:43"
+"at": "2026-12-11T18:38"
 }
 },
-"updated": "2026-12-11T17:22:36+00:00",
+"updated": "2026-12-11T18:34:06+00:00",
 "apprentissage": {
 "n_avis": 23,
 "n_pos": 7,
@@ -4383,6 +4471,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-11T12:39:02+00:00",
-"last_added": 1
+"last_collect": "2026-12-11T18:34:06+00:00",
+"last_added": 3
 }
