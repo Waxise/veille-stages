@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.805
+"appris": 0.804
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -87,7 +87,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.6
+"appris": 0.599
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -112,7 +112,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.641,
+"cv": 0.642,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -143,7 +143,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.578,
+"cv": 0.579,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -172,12 +172,12 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.342,
+"cv": 0.345,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.613
+"appris": 0.614
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -208,7 +208,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.712,
+"cv": 0.713,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -236,7 +236,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.703,
+"cv": 0.705,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -264,12 +264,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.425,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.518
+"appris": 0.519
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -330,7 +330,7 @@
 "fp": "0c5f7df985b4bccc",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.536,
+"cv": 0.538,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 1.0,
@@ -394,7 +394,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.394
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -447,7 +447,7 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.759,
+"cv": 0.76,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
@@ -476,7 +476,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.647,
+"cv": 0.649,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -505,7 +505,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.672,
+"cv": 0.673,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -535,7 +535,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.698,
+"cv": 0.699,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -595,12 +595,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.619,
+"cv": 0.621,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.657
+"appris": 0.658
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -624,7 +624,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.659,
+"cv": 0.661,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -652,12 +652,12 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.319,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.283
+"appris": 0.284
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -681,7 +681,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.693,
+"cv": 0.694,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -711,7 +711,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.482,
+"cv": 0.485,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -745,7 +745,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.727
+"appris": 0.726
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -772,12 +772,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.441,
+"cv": 0.443,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.331
+"appris": 0.332
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -801,7 +801,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.861,
+"cv": 0.862,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -827,7 +827,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.077,
+"cv": 0.076,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
@@ -914,7 +914,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.337,
+"cv": 0.34,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -948,9 +948,35 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.732
+"appris": 0.731
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 42
+},
+{
+"id": "linkedin-4480526788",
+"source": "linkedin",
+"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4480526788",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "35637fff1eaba6ae",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.743,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.67
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 42
@@ -974,39 +1000,13 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.318
+"appris": 0.317
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "logistique"
 ],
-"score": 41
-},
-{
-"id": "linkedin-4480526788",
-"source": "linkedin",
-"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4480526788",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "35637fff1eaba6ae",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.742,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.67
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
 "score": 41
 },
 {
@@ -1028,7 +1028,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.287
+"appris": 0.286
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1051,7 +1051,7 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.878,
+"cv": 0.879,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1077,7 +1077,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.79,
+"cv": 0.791,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1103,7 +1103,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.611,
+"cv": 0.613,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -1131,7 +1131,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.725,
+"cv": 0.726,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
@@ -1166,7 +1166,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.805,
+"cv": 0.806,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -1197,7 +1197,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.564
+"appris": 0.563
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1218,12 +1218,12 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.847,
+"cv": 0.848,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.539
+"appris": 0.538
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1244,7 +1244,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.682,
+"cv": 0.683,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -1272,12 +1272,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.635,
+"cv": 0.636,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.514
+"appris": 0.515
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1298,7 +1298,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.748,
+"cv": 0.749,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1331,7 +1331,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.48
+"appris": 0.479
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1360,7 +1360,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.719,
+"cv": 0.72,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -1390,7 +1390,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.754,
+"cv": 0.755,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -1419,12 +1419,12 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.818,
+"cv": 0.819,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.605
+"appris": 0.604
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1445,7 +1445,7 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.772,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1479,7 +1479,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.625,
+"cv": 0.626,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1505,12 +1505,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.321,
+"cv": 0.325,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.253
+"appris": 0.254
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1534,7 +1534,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.558,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1560,12 +1560,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.202,
+"cv": 0.201,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.434
+"appris": 0.433
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1614,7 +1614,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.584,
+"cv": 0.586,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1640,7 +1640,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.676,
+"cv": 0.678,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1666,7 +1666,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.566,
+"cv": 0.568,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -1694,7 +1694,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.73,
+"cv": 0.731,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1720,7 +1720,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.736,
+"cv": 0.737,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1746,7 +1746,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.531,
+"cv": 0.533,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1774,12 +1774,12 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.687,
+"cv": 0.688,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.572
+"appris": 0.573
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1826,7 +1826,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.347,
+"cv": 0.35,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -1859,7 +1859,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.493,
+"cv": 0.495,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1885,7 +1885,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.824,
+"cv": 0.825,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1911,7 +1911,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.608,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1937,7 +1937,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.629,
+"cv": 0.631,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1965,7 +1965,7 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.656,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1996,7 +1996,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.445
+"appris": 0.444
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2017,7 +2017,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.379,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2045,12 +2045,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.515,
+"cv": 0.517,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.491
+"appris": 0.492
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2097,12 +2097,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.561,
+"cv": 0.563,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.458
+"appris": 0.459
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2149,7 +2149,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.596,
+"cv": 0.597,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2175,7 +2175,7 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.187,
+"cv": 0.186,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
@@ -2203,12 +2203,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.488,
+"cv": 0.49,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.459
+"appris": 0.46
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2229,12 +2229,12 @@
 "fp": "88098ee746b94296",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.466,
+"cv": 0.469,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.469
+"appris": 0.47
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2255,7 +2255,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.666,
+"cv": 0.668,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2281,7 +2281,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.511,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2307,7 +2307,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.498,
+"cv": 0.501,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2333,7 +2333,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.472,
+"cv": 0.474,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2359,7 +2359,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.526,
+"cv": 0.528,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2387,12 +2387,12 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.194,
+"cv": 0.193,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.191
+"appris": 0.19
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2415,7 +2415,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.504,
+"cv": 0.506,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2441,12 +2441,12 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.477,
+"cv": 0.48,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.417
+"appris": 0.418
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2467,12 +2467,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.448,
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.365
+"appris": 0.366
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2493,7 +2493,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.52,
+"cv": 0.523,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2519,7 +2519,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.601,
+"cv": 0.603,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -2553,7 +2553,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.43,
+"cv": 0.433,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2563,7 +2563,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 25
+"score": 26
 },
 {
 "id": "linkedin-4481247328",
@@ -2579,12 +2579,12 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.404,
+"cv": 0.407,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.404
+"appris": 0.405
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2605,7 +2605,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.459,
+"cv": 0.462,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2631,12 +2631,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.411,
+"cv": 0.414,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.388
+"appris": 0.389
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2657,7 +2657,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.33,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2683,7 +2683,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.235,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2711,12 +2711,12 @@
 "fp": "bad34a81481ba342",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.572,
+"cv": 0.574,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.346
+"appris": 0.347
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2737,12 +2737,12 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.542,
+"cv": 0.545,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.272
+"appris": 0.273
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2763,7 +2763,7 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.355,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2789,7 +2789,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.119,
+"cv": 0.118,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2817,7 +2817,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.549,
+"cv": 0.551,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2843,12 +2843,12 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.309,
+"cv": 0.312,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.354
+"appris": 0.355
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2869,7 +2869,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.282,
+"cv": 0.28,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2895,7 +2895,7 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.867,
+"cv": 0.868,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -2921,7 +2921,7 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.59,
+"cv": 0.591,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2947,7 +2947,7 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.436,
+"cv": 0.438,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2973,12 +2973,12 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.295,
+"cv": 0.298,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.359
+"appris": 0.36
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2999,12 +2999,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.417,
+"cv": 0.42,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.328
+"appris": 0.329
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3025,14 +3025,40 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.359,
+"cv": 0.362,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.253
+"appris": 0.254
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
+"id": "linkedin-4501058021",
+"source": "linkedin",
+"title": "Stage: Finance",
+"company": "The Unbound Collection by Hyatt",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4501058021",
+"description": "",
+"date_posted": "2026-12-10",
+"contract": "",
+"distance_km": 26.1,
+"fp": "7ee51e4754e7c667",
+"first_seen": "2026-12-11T12:39:02+00:00",
+"parts": {
+"cv": 0.288,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.353
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 22
@@ -3051,12 +3077,12 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.331,
+"cv": 0.334,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.324
+"appris": 0.325
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3077,7 +3103,7 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.276,
+"cv": 0.275,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3103,12 +3129,12 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.3,
+"cv": 0.304,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.318
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3129,12 +3155,12 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.399,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.293
+"appris": 0.294
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3155,7 +3181,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.258,
+"cv": 0.256,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3164,32 +3190,6 @@
 },
 "duree_txt": "",
 "debut_txt": "janvier",
-"mots": [],
-"score": 20
-},
-{
-"id": "hellowork-85271490",
-"source": "hellowork",
-"title": "Stage - Ingénieur Administration Système Réseau et Sécurité H/F",
-"company": "Thales",
-"location": "Sophia-Antipolis - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85271490.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 19.5,
-"fp": "8debb8a19336af73",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.105,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.334
-},
-"duree_txt": "",
-"debut_txt": "",
 "mots": [],
 "score": 20
 },
@@ -3207,7 +3207,7 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.454,
+"cv": 0.456,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3233,12 +3233,12 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.382,
+"cv": 0.385,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.262
+"appris": 0.263
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3272,6 +3272,32 @@
 "score": 20
 },
 {
+"id": "hellowork-85271490",
+"source": "hellowork",
+"title": "Stage - Ingénieur Administration Système Réseau et Sécurité H/F",
+"company": "Thales",
+"location": "Sophia-Antipolis - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85271490.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 19.5,
+"fp": "8debb8a19336af73",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.104,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.334
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
+},
+{
 "id": "hellowork-83675345",
 "source": "hellowork",
 "title": "Stage - Ingénieur Sysops - Digital Platform Services - Biot H/F",
@@ -3290,7 +3316,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.318
+"appris": 0.317
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3311,7 +3337,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.219,
+"cv": 0.218,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3337,12 +3363,12 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.264,
+"cv": 0.263,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.282
+"appris": 0.281
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3363,7 +3389,7 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.17,
+"cv": 0.169,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3389,7 +3415,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.247,
+"cv": 0.246,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3420,7 +3446,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.278
+"appris": 0.277
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3446,7 +3472,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.314
+"appris": 0.313
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3472,7 +3498,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.316
+"appris": 0.315
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3493,12 +3519,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.211,
+"cv": 0.21,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.262
+"appris": 0.261
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3519,12 +3545,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.365,
+"cv": 0.368,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.212
+"appris": 0.213
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3623,7 +3649,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.18,
+"cv": 0.179,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3649,12 +3675,12 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.27,
+"cv": 0.269,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.214
+"appris": 0.213
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3675,7 +3701,7 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.391,
+"cv": 0.394,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3706,7 +3732,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.26
+"appris": 0.259
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3727,7 +3753,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.289,
+"cv": 0.293,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3753,7 +3779,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.231,
+"cv": 0.23,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3779,12 +3805,12 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.371,
+"cv": 0.374,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.172
+"appris": 0.173
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3810,7 +3836,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.244
+"appris": 0.243
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3831,7 +3857,7 @@
 "fp": "064ce834f3c4f534",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.02,
+"cv": 0.019,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3910,7 +3936,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.165,
+"cv": 0.164,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3993,7 +4019,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.159
+"appris": 0.158
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4014,7 +4040,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.242,
+"cv": 0.241,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4303,47 +4329,52 @@
 "linkedin-4492292458": "2026-12-10",
 "linkedin-4499638845": "2026-12-10",
 "linkedin-4500631462": "2026-12-11",
-"linkedin-4501018238": "2026-12-11"
+"linkedin-4501018238": "2026-12-11",
+"linkedin-4501345554": "2026-12-11",
+"linkedin-4476708841": "2026-12-11",
+"linkedin-4474953967": "2026-12-11",
+"indeed-9cedb3eec99bcfbc": "2026-12-11",
+"indeed-56152eee62bc1d4e": "2026-12-11"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-11T06:51"
+"at": "2026-12-11T12:39"
 },
 "Linkedin": {
 "ok": true,
-"message": "57 offres",
-"n": 57,
-"at": "2026-12-11T06:53"
+"message": "39 offres",
+"n": 39,
+"at": "2026-12-11T12:41"
 },
 "Indeed": {
 "ok": true,
-"message": "13 offres",
-"n": 13,
-"at": "2026-12-11T06:53"
+"message": "15 offres",
+"n": 15,
+"at": "2026-12-11T12:41"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-11T06:54"
+"at": "2026-12-11T12:42"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (20 vues)",
 "n": 0,
-"at": "2026-12-11T06:55"
+"at": "2026-12-11T12:42"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-11T06:55"
+"at": "2026-12-11T12:43"
 }
 },
-"updated": "2026-12-11T06:50:40+00:00",
+"updated": "2026-12-11T12:39:02+00:00",
 "apprentissage": {
 "n_avis": 22,
 "n_pos": 7,
@@ -4352,6 +4383,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-11T06:50:40+00:00",
-"last_added": 0
+"last_collect": "2026-12-11T12:39:02+00:00",
+"last_added": 1
 }
