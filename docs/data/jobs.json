@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.824
+"appris": 0.823
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -112,12 +112,12 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.63,
+"cv": 0.631,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.408
+"appris": 0.409
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -143,7 +143,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.561,
+"cv": 0.563,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -172,7 +172,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.33,
+"cv": 0.333,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -208,12 +208,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.701,
+"cv": 0.703,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.429
+"appris": 0.43
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -236,12 +236,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.406,
+"cv": 0.409,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.549
+"appris": 0.547
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -273,7 +273,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.685,
+"cv": 0.69,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -301,12 +301,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.774,
+"cv": 0.775,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.59
+"appris": 0.591
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -335,7 +335,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.767
+"appris": 0.766
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -359,12 +359,12 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.126,
+"cv": 0.125,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.411
+"appris": 0.41
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -423,7 +423,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.695
+"appris": 0.696
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -447,12 +447,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.631,
+"cv": 0.637,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.673
+"appris": 0.674
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -476,7 +476,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.684,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -487,6 +487,35 @@
 "debut_txt": "janvier",
 "mots": [
 "commerciale"
+],
+"score": 49
+},
+{
+"id": "linkedin-4497859969",
+"source": "linkedin",
+"title": "Stage Comptable Clients H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4497859969",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C’est dans ce cadre, que nous recrutons un(e) stagiaire\n**Comptable Clients H/F**\nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Tickets restaurants\n* Congés autorisés\n\nAu Sein De La Direction Administrative Et Financière Et En Collaboration Avec Le Responsable Administratif Et Comptable Auquel Vous Serez Rattaché(e), Vous Assumerez Principalement Les Tâches Suivantes\n  \n  \n\n* Procéder à la comptabilisation et au suivi des règlements clients ;\n* Assurer le pointage et lettrage des comptes clients ;\n* Gestion de la balance âgée clients\n* Effectuer les relances clients (recouvrement des créances) : Retard de paiement, factures impayées ;\n* Assurer la gestion des dossiers clients et des litiges ;\n* Reporting régulier à son N+1 (DSO);\n* Relation avec le service ADV et Export ;\n* Gestion des demandes clients au quotidien ;\n* Analyse des comptes clients ;\n\nCette liste n’est pas exhaustive, vous contribuerez également aux travaux transverses du service et serez force de proposition pour en améliorer l’efficacité.\n  \n  \n**Vous avez un profil comptable et vous êtes…**\n\n* Étudiant(e) en Bac+3 à Bac+5 en comptabilité, finance ou gestion (DCG, licence, master CCA, école de commerce…) ;\n* Idéalement doté(e) d’une première expérience en comptabilité clients ou en recouvrement (stage, alternance) ;\n* Rigoureux/se et organisé(e), vous savez gérer vos priorités et travailler en autonomie ;\n* Doté(e) d’un bon esprit d’analyse, vous êtes à l’aise avec les chiffres et le suivi d’indicateurs (balance âgée, DSO) ;\n* Tenace et diplomate, vous avez un bon relationnel et savez communiquer avec les clients comme avec les équipes ADV et Export ;\n* À l’aise avec les outils informatiques : maîtrise du Pack Office, notamment Excel, et idéalement de SAP ;\n* Un niveau d’anglais opérationnel serait un plus.\n\n**Lieu de travail**\n: Mougins/Sophia Antipolis (06) – à 30 minutes en voiture de Nice\n  \n  \n**Durée**\n: 6 mois – Convention de stage obligatoire\n  \n  \n**Disponibilité**\n: À partir de janvier 2027",
+"date_posted": "2026-12-03",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "0216713065927e9d",
+"first_seen": "2026-12-03T07:37:32+00:00",
+"parts": {
+"cv": 0.611,
+"domaine": 0.405,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.669
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"adv",
+"export"
 ],
 "score": 49
 },
@@ -504,7 +533,7 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.746,
+"cv": 0.747,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
@@ -516,35 +545,6 @@
 "mots": [
 "logistique",
 "commercial"
-],
-"score": 48
-},
-{
-"id": "linkedin-4497859969",
-"source": "linkedin",
-"title": "Stage Comptable Clients H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497859969",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C’est dans ce cadre, que nous recrutons un(e) stagiaire\n**Comptable Clients H/F**\nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Tickets restaurants\n* Congés autorisés\n\nAu Sein De La Direction Administrative Et Financière Et En Collaboration Avec Le Responsable Administratif Et Comptable Auquel Vous Serez Rattaché(e), Vous Assumerez Principalement Les Tâches Suivantes\n  \n  \n\n* Procéder à la comptabilisation et au suivi des règlements clients ;\n* Assurer le pointage et lettrage des comptes clients ;\n* Gestion de la balance âgée clients\n* Effectuer les relances clients (recouvrement des créances) : Retard de paiement, factures impayées ;\n* Assurer la gestion des dossiers clients et des litiges ;\n* Reporting régulier à son N+1 (DSO);\n* Relation avec le service ADV et Export ;\n* Gestion des demandes clients au quotidien ;\n* Analyse des comptes clients ;\n\nCette liste n’est pas exhaustive, vous contribuerez également aux travaux transverses du service et serez force de proposition pour en améliorer l’efficacité.\n  \n  \n**Vous avez un profil comptable et vous êtes…**\n\n* Étudiant(e) en Bac+3 à Bac+5 en comptabilité, finance ou gestion (DCG, licence, master CCA, école de commerce…) ;\n* Idéalement doté(e) d’une première expérience en comptabilité clients ou en recouvrement (stage, alternance) ;\n* Rigoureux/se et organisé(e), vous savez gérer vos priorités et travailler en autonomie ;\n* Doté(e) d’un bon esprit d’analyse, vous êtes à l’aise avec les chiffres et le suivi d’indicateurs (balance âgée, DSO) ;\n* Tenace et diplomate, vous avez un bon relationnel et savez communiquer avec les clients comme avec les équipes ADV et Export ;\n* À l’aise avec les outils informatiques : maîtrise du Pack Office, notamment Excel, et idéalement de SAP ;\n* Un niveau d’anglais opérationnel serait un plus.\n\n**Lieu de travail**\n: Mougins/Sophia Antipolis (06) – à 30 minutes en voiture de Nice\n  \n  \n**Durée**\n: 6 mois – Convention de stage obligatoire\n  \n  \n**Disponibilité**\n: À partir de janvier 2027",
-"date_posted": "2026-12-03",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "0216713065927e9d",
-"first_seen": "2026-12-03T07:37:32+00:00",
-"parts": {
-"cv": 0.609,
-"domaine": 0.405,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.668
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"adv",
-"export"
 ],
 "score": 48
 },
@@ -562,12 +562,12 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.647,
+"cv": 0.648,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.699
+"appris": 0.7
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -590,12 +590,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.66,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.458
+"appris": 0.459
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -710,7 +710,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.305,
+"cv": 0.308,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -739,12 +739,12 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.678,
+"cv": 0.68,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.532
+"appris": 0.533
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -769,7 +769,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.86,
+"cv": 0.861,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -795,7 +795,7 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.899,
+"cv": 0.9,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -827,12 +827,12 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.463,
+"cv": 0.465,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.299
+"appris": 0.298
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -882,12 +882,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.426,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.332
+"appris": 0.333
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -937,12 +937,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.769,
+"cv": 0.77,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.67
+"appris": 0.671
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -992,7 +992,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.729,
+"cv": 0.73,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1018,12 +1018,12 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.325,
+"cv": 0.328,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.309
+"appris": 0.311
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1101,18 +1101,46 @@
 "fp": "73a982a6ed64eaa6",
 "first_seen": "2026-12-12T06:41:21+00:00",
 "parts": {
-"cv": 0.694,
+"cv": 0.695,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.517
+"appris": 0.518
 },
 "duree_txt": "",
 "debut_txt": "février",
 "mots": [
 "développement commercial",
 "commercial"
+],
+"score": 41
+},
+{
+"id": "linkedin-4486071605",
+"source": "linkedin",
+"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486071605",
+"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "8f1982c1587a0d15",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.598,
+"domaine": 0.213,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.55
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"trade"
 ],
 "score": 41
 },
@@ -1130,7 +1158,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.784,
+"cv": 0.785,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1140,7 +1168,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 41
+"score": 40
 },
 {
 "id": "hellowork-84260001",
@@ -1156,45 +1184,17 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.051,
+"cv": 0.05,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.3
+"appris": 0.299
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "logistique"
-],
-"score": 40
-},
-{
-"id": "linkedin-4486071605",
-"source": "linkedin",
-"title": "Stage: Chargé(e) de recherche - Surveillance des données de vie privée pour les agents d'IA - F/H",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486071605",
-"description": "**Nous aidons le monde à mieux fonctionner**\nChez SAP, nous faisons simple : vous apportez le meilleur de vous-même, et nous ferons ressortir ce que vous avez de meilleur. Nous sommes des bâtisseurs qui touchent plus de 20 secteurs et 80 % du commerce mondial, et nous avons besoin de vos talents uniques pour façonner l’avenir. Le travail est exigeant – mais il a du sens.\n  \n  \nVous trouverez ici un endroit où vous pouvez être vous-même, où votre bien-être est une priorité, et où vous aurez réellement votre place.\n  \n  \nQu’est-ce que cela vous apporte ? Un apprentissage constant, le développement de vos compétences, d’excellents avantages, et une équipe qui veut vous voir évoluer et réussir.\n  \n  \n**Votre mission**\nLes agents IA traitent de plus en plus de données personnelles dans des documents, des conversations et des outils métier. Dans ce contexte, la protection des données personnelles est complexe : un agent doit respecter les finalités, les autorisations et les contraintes relatives à chaque utilisation.\n  \n  \nLe/la stagiaire étudiera comment détecter les risques liés à la confidentialité avant que des informations ne soient divulguées ou qu'une action externe ne soit exécutée, en testant si les signaux issus des représentations internes d'un modèle de langage offrent des avantages mesurables au-delà des filtres d'entrée/sortie et de l'application explicite de politiques.\n  \n  \nLe Stage S'inscrira Dans Le Cadre D'un Projet Portant Sur Les Questions De Recherche Suivantes. Dans Quelles Conditions Les Signaux Internes Au Modèle Améliorent-ils La Détection Et La Prévention\n  \n  \n\n* d'une divulgation non autorisée de données personnelles, au-delà de la surveillance externe et de l'application des politiques, tout en préservant la performance des tâches et une latence acceptable ?\n* d'un désalignement par rapport aux contraintes fixées au traitement des données personnelles ?\n\n**Cette Question Centrale Peut Se Décliner En**\n\n* Detection : Les représentations internes peuvent-elles prédire une violation imminente au-delà de ce qui est déjà observable à partir de l'input, du policy context et de l'action proposée ?\n* Intervention : Un steering ciblé améliore-t-il le trade-off entre privacy et utilité ?\n\n**Votre profil**\n\n* Vous êtes en dernière année de master en informatique ou majeure conjointe\n* Vous avez une passion pour les activités de recherche (lecture/repérage papier scientifiques pertinents, écriture scientifique etc)\n* Vous possédez de solides compétences en développement Python\n* Vous avez des connaissances en traitement du langage naturel (TLN/NLP)\n* Vous possédez des connaissances en développement d'agents IA\n* Votre niveau d'Anglais est courant (langue de travail)\n* Vous faites preuves de bonnes compétences en communication orale et écrite et d'une capacité à synthétiser\n\n**Votre équipe**\nLes clients comptent sur SAP pour fournir des produits sécurisés fiables. Le « Centre d’excellence en sécurité pour l’IA » est responsable du cycle sécurisé de développement et d’exploitation de logiciels de SAP et de la Norme produit relative à la sécurité et à la protection des données notamment sur l’IA.\n  \n  \nL'équipe pilote une approche assistée par l'automatisation pour réduire considérablement les risques de sécurité émergents lors du développement de logiciels.\n  \n  \n**Durée**\n: 6 mois\n  \n  \n**Date de début :**\nà partir de janvier-février 2027\n  \n  \nConformément à la législation française, pour toute durée supérieure à 2 mois, ce stage est rémunéré conformément à la grille de gratification SAP.\n  \n  \n**Faites ressortir le meilleur de vous-même**\nLes innovations de SAP permettent à plus de quatre cent mille clients dans le monde de travailler ensemble plus efficacement et d'utiliser plus efficacement les informations commerciales. Connu à l'origine pour son leadership en matière de logiciels de planification des ressources d'entreprise (ERP), SAP a évolué pour devenir un leader du marché des logiciels d'application de gestion de bout en bout et des services connexes pour les bases de données, l'analytique, les technologies intelligentes et la gestion de l'expérience. En tant que société en nuage comptant deux-cents millions d'utilisateurs et plus de cent mille employés dans le monde, nous sommes motivés et tournés vers l'avenir, avec une éthique d'équipe hautement collaborative et un engagement envers le développement personnel. Qu'il s'agisse de connecter des industries, des personnes ou des plates-formes mondiales, nous veillons à ce que chaque défi reçoive la solution qu'il mérite. Chez SAP, vous pouvez faire ressortir le meilleur de vous-même.\n  \n  \n**Nous gagnons grâce à l'inclusion**\nLa culture de l’inclusion chez SAP, l’accent mis sur la santé et le bien-être, ainsi que les modèles de travail flexibles contribuent à garantir que chacun – quel que soit son parcours – se sente inclus et puisse donner le meilleur de lui-même. Chez SAP, nous croyons que notre force réside dans les capacités et les qualités uniques que chaque personne apporte à notre entreprise, et nous investissons dans nos collaborateurs pour inspirer la confiance et permettre à chacun de réaliser son plein potentiel. Nous croyons fondamentalement en la libération de tous les talents et en la création d’un monde meilleur.\n  \n  \nSAP s'engage à respecter les principes d'égalité des chances en matière d'emploi et à adapter raisonnablement ses installations à destination des candidats présentant un handicap physique et/ou mental. Si vous avez besoin d'installations spécifiques ou d'une aide particulière pour accéder à notre site Web ou finaliser votre candidature, envoyez un e-mail précisant votre demande à l'équipe Recruiting Operations Team: Careers@sap.com. Les demandes d’aménagement raisonnable seront examinées au cas par cas.\n  \n  \nEmployés SAP : les candidats ne peuvent être recommandés que pour des postes permanents - vous trouverez d'autres réglementations dans la politique de recommandation SAP.\n  \n  \nLes ",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "8f1982c1587a0d15",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.597,
-"domaine": 0.213,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.548
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
 ],
 "score": 40
 },
@@ -1212,19 +1212,19 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.599,
+"cv": 0.606,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.402
+"appris": 0.404
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "ventes"
 ],
-"score": 39
+"score": 40
 },
 {
 "id": "linkedin-4488850156",
@@ -1240,12 +1240,12 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.713,
+"cv": 0.714,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.478
+"appris": 0.479
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1275,7 +1275,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.798,
+"cv": 0.799,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -1327,12 +1327,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.619,
+"cv": 0.625,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.518
+"appris": 0.52
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1358,7 +1358,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.507
+"appris": 0.508
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -1379,12 +1379,12 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.668,
+"cv": 0.67,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.481
+"appris": 0.482
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -1407,7 +1407,7 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.144,
+"cv": 0.143,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1446,7 +1446,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.449
+"appris": 0.45
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -1469,7 +1469,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.81,
+"cv": 0.811,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1495,7 +1495,7 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.761,
+"cv": 0.762,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1529,12 +1529,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.192,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.439
+"appris": 0.438
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1557,12 +1557,12 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.614,
+"cv": 0.616,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.478
+"appris": 0.48
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1583,12 +1583,12 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.536,
+"cv": 0.538,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.544
+"appris": 0.543
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1609,12 +1609,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.567,
+"cv": 0.569,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.531
+"appris": 0.532
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1635,12 +1635,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.705,
+"cv": 0.709,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.4
+"appris": 0.401
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1665,12 +1665,12 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.738,
+"cv": 0.741,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.405
+"appris": 0.406
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1694,12 +1694,12 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.664,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.521
+"appris": 0.523
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1720,12 +1720,12 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.546,
+"cv": 0.548,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.392
+"appris": 0.391
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1748,12 +1748,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.314,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.232
+"appris": 0.231
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1777,7 +1777,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.836,
+"cv": 0.838,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1803,7 +1803,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.787,
+"cv": 0.79,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1829,12 +1829,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.723,
+"cv": 0.724,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.425
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1855,12 +1855,12 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.673,
+"cv": 0.674,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.557
+"appris": 0.558
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1881,12 +1881,12 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.472,
+"cv": 0.474,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.539
+"appris": 0.537
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1907,12 +1907,38 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.715,
+"cv": 0.719,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.524
+"appris": 0.525
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 33
+},
+{
+"id": "linkedin-4474620639",
+"source": "linkedin",
+"title": "Stage ou alternance consultant informatique et financement de l'innovation F/H",
+"company": "Deloitte",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4474620639",
+"description": "",
+"date_posted": "2026-12-09",
+"contract": "",
+"distance_km": 19.5,
+"fp": "dc6623bd8e3f1bea",
+"first_seen": "2026-12-10T07:01:06+00:00",
+"parts": {
+"cv": 0.594,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.532
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1933,7 +1959,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.513,
+"cv": 0.515,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1961,40 +1987,14 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.816,
+"cv": 0.817,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.397
+"appris": 0.398
 },
 "duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 32
-},
-{
-"id": "linkedin-4474620639",
-"source": "linkedin",
-"title": "Stage ou alternance consultant informatique et financement de l'innovation F/H",
-"company": "Deloitte",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4474620639",
-"description": "",
-"date_posted": "2026-12-09",
-"contract": "",
-"distance_km": 19.5,
-"fp": "dc6623bd8e3f1bea",
-"first_seen": "2026-12-10T07:01:06+00:00",
-"parts": {
-"cv": 0.592,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.53
-},
-"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 32
@@ -2013,7 +2013,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.339,
+"cv": 0.338,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -2046,12 +2046,12 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.642,
+"cv": 0.644,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.48
+"appris": 0.481
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2072,12 +2072,12 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.614,
+"cv": 0.62,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.405
+"appris": 0.407
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -2100,7 +2100,7 @@
 "fp": "64c842cf6231203b",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.883,
+"cv": 0.884,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -2128,12 +2128,12 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.805,
+"cv": 0.806,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.392
+"appris": 0.393
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2154,12 +2154,12 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.551,
+"cv": 0.553,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.349
+"appris": 0.315
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -2167,7 +2167,7 @@
 "commercial",
 "commerciale"
 ],
-"score": 30
+"score": 29
 },
 {
 "id": "linkedin-4464306037",
@@ -2183,7 +2183,7 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.498,
+"cv": 0.5,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2214,11 +2214,39 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.386
+"appris": 0.387
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
+"score": 29
+},
+{
+"id": "linkedin-4492800746",
+"source": "linkedin",
+"title": "STAGE - Assistant(e) Manager des Ventes - Boutique Mode Nice / Juillet 2026",
+"company": "CHANEL",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492800746",
+"description": "",
+"date_posted": "2026-12-12",
+"contract": "",
+"distance_km": 0.0,
+"fp": "cae7639b6395dbeb",
+"first_seen": "2026-12-12T23:13:34+00:00",
+"parts": {
+"cv": 0.585,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.1,
+"duree": 0.6,
+"appris": 0.233
+},
+"duree_txt": "",
+"debut_txt": "juillet",
+"mots": [
+"ventes"
+],
 "score": 29
 },
 {
@@ -2235,7 +2263,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.888,
+"cv": 0.889,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -2261,12 +2289,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.543,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.422
+"appris": 0.421
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2292,7 +2320,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.386
+"appris": 0.387
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2313,12 +2341,12 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.362,
+"cv": 0.365,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.179
+"appris": 0.178
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2341,7 +2369,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.578,
+"cv": 0.58,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2372,14 +2400,15 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.208
+"appris": 0.207
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
 "mots": [
 "vente"
 ],
-"score": 28
+"score": 28,
+"autres_sources": []
 },
 {
 "id": "linkedin-4494449971",
@@ -2395,12 +2424,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.47,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.437
+"appris": 0.435
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2421,14 +2450,40 @@
 "fp": "88098ee746b94296",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.447,
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.442
+"appris": 0.44
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 28
+},
+{
+"id": "linkedin-4475217572",
+"source": "linkedin",
+"title": "STAGE- Assistant juridique bancaire H/F",
+"company": "CAISSE D'EPARGNE COTE D'AZUR",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4475217572",
+"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nVous serez immergé au sein d’une équipe d’experts et contribuerez au développement des crédits spécifiques et complexes de la CECAZ\n  \n  \nVos principales missions seront les suivantes :\n  \n  \n\n* Participer aux travaux récurrents de suivi et collecte des garanties\n* Piloter les actions\n* Suivi/contrôle des prises de garanties\n* Relances auprès des différents acteurs bancaires et juridiques\n* Fiabilisation des bases existantes\n* Autres tâches du service\n\nProfil et compétences requises\n  \n  \n\n* De Formation Bac + 4/5 avec spécialisation Droit idéalement, vous avez une expérience en environnement juridique bancaire vous conférant déjà de bonnes capacités rédactionnelles (rédactions de contrats…).\n* Une expérience similaire en middle office serait appréciée.\n* Une connaissance (théorique ou pratique) du domaine des Crédits spécifiques serait un plus (syndication et pool).\n* Goût certain pour le travail d’équipe, aisance relationnelle, force de proposition.\n\n**INFORMATIONS COMPLEMENTAIRES**\nLieu : Nice - quartier Arenas (06)\n  \n  \nDébut du stage : 1er Trimestre 2027\n  \n  \nDurée du Stage : 6 mois",
+"date_posted": "2026-12-12",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "3960dc870eae1dce",
+"first_seen": "2026-12-12T18:14:13+00:00",
+"parts": {
+"cv": 0.485,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.38
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 28
@@ -2447,40 +2502,14 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.754,
+"cv": 0.757,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.367
+"appris": 0.368
 },
 "duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 27
-},
-{
-"id": "linkedin-4475217572",
-"source": "linkedin",
-"title": "STAGE- Assistant juridique bancaire H/F",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4475217572",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nVous serez immergé au sein d’une équipe d’experts et contribuerez au développement des crédits spécifiques et complexes de la CECAZ\n  \n  \nVos principales missions seront les suivantes :\n  \n  \n\n* Participer aux travaux récurrents de suivi et collecte des garanties\n* Piloter les actions\n* Suivi/contrôle des prises de garanties\n* Relances auprès des différents acteurs bancaires et juridiques\n* Fiabilisation des bases existantes\n* Autres tâches du service\n\nProfil et compétences requises\n  \n  \n\n* De Formation Bac + 4/5 avec spécialisation Droit idéalement, vous avez une expérience en environnement juridique bancaire vous conférant déjà de bonnes capacités rédactionnelles (rédactions de contrats…).\n* Une expérience similaire en middle office serait appréciée.\n* Une connaissance (théorique ou pratique) du domaine des Crédits spécifiques serait un plus (syndication et pool).\n* Goût certain pour le travail d’équipe, aisance relationnelle, force de proposition.\n\n**INFORMATIONS COMPLEMENTAIRES**\nLieu : Nice - quartier Arenas (06)\n  \n  \nDébut du stage : 1er Trimestre 2027\n  \n  \nDurée du Stage : 6 mois",
-"date_posted": "2026-12-12",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "3960dc870eae1dce",
-"first_seen": "2026-12-12T18:14:13+00:00",
-"parts": {
-"cv": 0.482,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.373
-},
-"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 27
@@ -2499,17 +2528,17 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.453,
+"cv": 0.455,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.312
+"appris": 0.311
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
-"score": 26
+"score": 27
 },
 {
 "id": "indeed-f4fb11a3eaa99056",
@@ -2525,12 +2554,12 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.477,
+"cv": 0.48,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.296
+"appris": 0.294
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -2551,12 +2580,12 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.655,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.353
+"appris": 0.354
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2577,7 +2606,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.51,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2605,7 +2634,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.492,
+"cv": 0.494,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2657,12 +2686,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.436,
+"cv": 0.433,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.343
+"appris": 0.342
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2683,7 +2712,7 @@
 "fp": "5a7090f387cee8c8",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.186,
+"cv": 0.185,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2711,12 +2740,12 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.458,
+"cv": 0.46,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.383
+"appris": 0.382
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2738,12 +2767,12 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.588,
+"cv": 0.59,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.227
+"appris": 0.228
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -2772,7 +2801,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.503,
+"cv": 0.505,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2798,12 +2827,12 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.413,
+"cv": 0.416,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.388
+"appris": 0.386
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2824,12 +2853,12 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.389,
+"cv": 0.392,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.38
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2850,12 +2879,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.441,
+"cv": 0.443,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.363
+"appris": 0.361
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2876,12 +2905,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.395,
+"cv": 0.398,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.362
+"appris": 0.361
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2902,12 +2931,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.318,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.378
+"appris": 0.377
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2928,7 +2957,7 @@
 "fp": "bad34a81481ba342",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.558,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2954,7 +2983,7 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.34,
+"cv": 0.342,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2980,12 +3009,12 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.524,
+"cv": 0.526,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.25
+"appris": 0.249
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3006,7 +3035,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.226,
+"cv": 0.225,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3034,7 +3063,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.53,
+"cv": 0.532,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3060,12 +3089,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.269,
+"cv": 0.268,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.359
+"appris": 0.357
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3086,17 +3115,17 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.286,
+"cv": 0.285,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.351
+"appris": 0.349
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 22
 },
 {
 "id": "linkedin-4488399091",
@@ -3112,7 +3141,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.115,
+"cv": 0.113,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3140,7 +3169,7 @@
 "fp": "f05824646b00a0c5",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.865,
+"cv": 0.866,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3166,12 +3195,12 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.299,
+"cv": 0.302,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.316
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3192,12 +3221,12 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.419,
+"cv": 0.421,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.301
+"appris": 0.299
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3218,12 +3247,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.401,
+"cv": 0.404,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.305
+"appris": 0.304
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3244,17 +3273,17 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.276,
+"cv": 0.275,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.327
+"appris": 0.325
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 22
+"score": 21
 },
 {
 "id": "indeed-2ad974126d93b642",
@@ -3270,12 +3299,12 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.346,
+"cv": 0.349,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.237
+"appris": 0.236
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3296,7 +3325,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.32,
+"cv": 0.323,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3322,12 +3351,12 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.263,
+"cv": 0.262,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.32
+"appris": 0.319
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3348,12 +3377,12 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.291,
+"cv": 0.289,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.301
+"appris": 0.299
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3374,7 +3403,7 @@
 "fp": "302ea12f34efa925",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.121,
+"cv": 0.119,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3400,7 +3429,7 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.572,
+"cv": 0.574,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3426,12 +3455,12 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.381,
+"cv": 0.384,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.268
+"appris": 0.267
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3452,12 +3481,12 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.246,
+"cv": 0.245,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.247
+"appris": 0.246
 },
 "duree_txt": "",
 "debut_txt": "janvier",
@@ -3483,7 +3512,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.323
+"appris": 0.322
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3504,12 +3533,12 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.442,
+"cv": 0.438,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.231
+"appris": 0.23
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3530,12 +3559,12 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.373,
+"cv": 0.371,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.251
+"appris": 0.25
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3587,7 +3616,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.288
+"appris": 0.287
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3613,7 +3642,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.299
+"appris": 0.3
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3634,12 +3663,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.21,
+"cv": 0.209,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.275
+"appris": 0.274
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3660,12 +3689,12 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.235,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.265
+"appris": 0.264
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3712,12 +3741,12 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.255,
+"cv": 0.251,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.252
+"appris": 0.251
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3743,7 +3772,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.251
+"appris": 0.25
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3764,12 +3793,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.202,
+"cv": 0.201,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.257
+"appris": 0.256
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3795,7 +3824,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.269
+"appris": 0.268
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3821,7 +3850,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.271
+"appris": 0.27
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3842,7 +3871,7 @@
 "fp": "959a045c78e47bd4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.096,
+"cv": 0.095,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3868,12 +3897,12 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.172,
+"cv": 0.171,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.232
+"appris": 0.231
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3894,7 +3923,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.354,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3920,38 +3949,12 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.379,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.173
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4495078819",
-"source": "linkedin",
-"title": "Stage Ingénieur Scripting API auto-generation H/F",
-"company": "Arteris",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4495078819",
-"description": "",
-"date_posted": "2026-11-27",
-"contract": "",
-"distance_km": 16.0,
-"fp": "959a045c78e47bd4",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.095,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.248
+"appris": 0.172
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3972,12 +3975,12 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.258,
+"cv": 0.257,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.196
+"appris": 0.195
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4011,6 +4014,32 @@
 "score": 16
 },
 {
+"id": "linkedin-4491321395",
+"source": "linkedin",
+"title": "Stage Chocolaterie",
+"company": "Hotel du Cap-Eden-Roc",
+"location": "Antibes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4491321395",
+"description": "L’\n**Hôtel du Cap-Eden-Roc**\n, mythique Palace de la Côte d’Azur, accueille depuis 1870 les amateurs de plaisirs rares. Chaque saison plus de 500 hôteliers passionnés œuvrent au quotidien afin de faire vivre des moments uniques à chacun de nos hôtes.\n  \n  \nL’hôtel est composé de 111 chambres et suites ainsi que 3 villas, 6 bars, 4 restaurants dont un étoilé au Guide Michelin.\n  \n  \nLes hôteliers de la famille\n**Oetker Hotels**\nsont tous animés par des valeurs et objectifs communs, en particulier en termes de développement durable.\n  \n  \nRejoignez-nous pour créer des liens authentiques dans des lieux inoubliables.\n  \n  \n**Missions**\nSous la responsabilité de notre Chef Pâtissier - Tarek Ahamada et de son équipe, nous vous confierons les missions suivantes :\n  \n  \n\n* Organiser le matériel et anticiper les besoins de production.\n* Appréhender les techniques de tempérage à l’aide d’une machine à tempérer professionnelle.\n* Apprendre à utiliser et régler la machine selon les différents types de chocolat.\n* Participer aux opérations de moulage et de démoulage.\n* Réaliser des décors et éléments de finition en chocolat.\n* Participer à la fabrication de ganaches et pralinés\n* Participer à la fabrication de bonbons de chocolat, tablettes, noisette enrobées, cakes, macarons etc.\n* Contribuer à la réalisation de moulages saisonniers et de pièces décoratives.\n* Participer à la production destinée aux restaurants, boutiques et prestations hôtelières.\n* Respecter les recettes, les grammages et les standards de qualité.\n* Assurer les finitions et le contrôle visuel des produits.\n* Participer au conditionnement et à l’étiquetage.\n* Veiller à la bonne conservation des produits finis.\n* Appliquer les règles d’hygiène et de sécurité alimentaire.\n* Assurer le nettoyage et l’entretien du matériel.\n* Respecter les conditions de stockage et de conservation du chocolat.\n\n**Profil**\n\n* Expérience : débutant\n* Savoir-être : esprit d’équipe, curiosité et rigueur\n* Formation : CAP ou Bac Pro\n* Langues : Français niveau B1 (intermédiaire)\n\n**Avantages**\n**Un cadre d’exception pour vous révéler :**\n\n* Gratification : 693€/mois\n* Logement : Oui\n* Accès à une cafétéria dédiée au personnel\n* Accès au parking du personnel\n* Autres (Statut, repos, CE…) : deux jours de repos par semaine, 35h hebdomadaires\n\n**Un Environnement Qui Vous Ressemble**\n\n* Des opportunités de développement et des formations adaptées à vos ambitions.\n* Un esprit de famille où chaque talent est valorisé et chaque réussite partagée.\n* Une culture de bienveillance et d’entraide, pour que vous vous sentiez toujours soutenu(e).\n* Un engagement envers des pratiques responsables et durables au quotidien.\n* La possibilité de participer activement à la vie associative locale.\n\n**Oetker Hotels**\nest une collection d’Hôtels d’Exception à travers le monde. Chaque propriété est un véritable chef d’œuvre. Situés dans des destinations exclusives, ces établissements sont synonymes d’une hôtellerie d’excellence alliée à un savoir-faire inégalable et un esprit de famille, des valeurs chères à Oetker Hotels. Perpétuant un héritage raffiné dans l’art de recevoir depuis 1872, notre mission est de préserver des standards de qualité élevés, et de les développer par l'acquisition et la gestion de propriétés uniques.\n  \n  \nLa collection comprend 12 hôtels,\n**Le Bristol Paris**\n,\n**Brenners Park-Hotel & Spa**\nà Baden-Baden,\n**Hôtel du Cap-Eden-Roc**\nà Antibes,\n**Château Saint-Martin & Spa**\nà Vence,\n**The Lanesborough London**\n,\n**L’Apogée Courchevel**\n,\n**Eden Rock - St Barths**\n,\n**Jumby Bay Island**\nà Antigua,\n**Palácio Tangará**\nà São Paulo,\n**Hotel La Palma**\nà Capri,\n**The Vineta Hotel**\nà Palm Beach, et plus de 150 villas privées dans le monde. En 2027, un nouvel hôtel ouvrira ses portes à\n**Saint Tropez**\n.",
+"date_posted": "2026-12-08",
+"contract": "fulltime",
+"distance_km": 17.8,
+"fp": "953feac1f376ea1c",
+"first_seen": "2026-12-12T23:13:34+00:00",
+"parts": {
+"cv": 0.296,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.144
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
 "id": "linkedin-4496685036",
 "source": "linkedin",
 "title": "Assistant Qualité H/F - Stage Grasse",
@@ -4024,17 +4053,17 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.28,
+"cv": 0.279,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.175
+"appris": 0.174
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 16
+"score": 15
 },
 {
 "id": "linkedin-4496624589",
@@ -4050,17 +4079,17 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.22,
+"cv": 0.219,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.19
+"appris": 0.189
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 16
+"score": 15
 },
 {
 "id": "linkedin-4496793684",
@@ -4076,7 +4105,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.357,
+"cv": 0.36,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4133,7 +4162,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.196
+"appris": 0.195
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4207,7 +4236,7 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.035,
+"cv": 0.034,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4233,7 +4262,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.158,
+"cv": 0.157,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4285,12 +4314,12 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.135,
+"cv": 0.134,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.14
+"appris": 0.139
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4311,12 +4340,12 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.231,
+"cv": 0.23,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.114
+"appris": 0.113
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4625,47 +4654,52 @@
 "indeed-973f456fbd96f4bf": "2026-12-12",
 "linkedin-4499526003": "2026-12-12",
 "linkedin-4500826646": "2026-12-12",
-"linkedin-4499220127": "2026-12-12"
+"linkedin-4499220127": "2026-12-12",
+"linkedin-4492986502": "2026-12-12",
+"linkedin-4489096615": "2026-12-12",
+"linkedin-4492807244": "2026-12-12",
+"linkedin-4477169372": "2026-12-12",
+"linkedin-4499781974": "2026-12-12"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-12T18:14"
+"at": "2026-12-12T23:13"
 },
 "Linkedin": {
 "ok": true,
-"message": "76 offres",
-"n": 76,
-"at": "2026-12-12T18:17"
+"message": "83 offres",
+"n": 83,
+"at": "2026-12-12T23:16"
 },
 "Indeed": {
 "ok": true,
-"message": "12 offres",
-"n": 12,
-"at": "2026-12-12T18:18"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-12T23:17"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-12T18:18"
+"at": "2026-12-12T23:18"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (19 vues)",
 "n": 0,
-"at": "2026-12-12T18:19"
+"at": "2026-12-12T23:18"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-12T18:19"
+"at": "2026-12-12T23:18"
 }
 },
-"updated": "2026-12-12T18:20:29+00:00",
+"updated": "2026-12-12T23:13:34+00:00",
 "apprentissage": {
 "n_avis": 24,
 "n_pos": 7,
@@ -4674,6 +4708,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-12T18:14:13+00:00",
-"last_added": 3
+"last_collect": "2026-12-12T23:13:34+00:00",
+"last_added": 2
 }
