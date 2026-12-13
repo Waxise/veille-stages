@@ -242,7 +242,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.467
+"appris": 0.466
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -335,7 +335,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.609
+"appris": 0.608
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -364,7 +364,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.697
+"appris": 0.696
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -648,7 +648,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.755
+"appris": 0.754
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -675,12 +675,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.654,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.407
+"appris": 0.408
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -705,12 +705,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.649,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.408
+"appris": 0.406
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -801,7 +801,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.524
+"appris": 0.523
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -880,12 +880,12 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.853,
+"cv": 0.857,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.599
+"appris": 0.6
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -906,12 +906,12 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.857,
+"cv": 0.853,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.6
+"appris": 0.599
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -1663,7 +1663,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.4
+"appris": 0.399
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -3509,7 +3509,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.263
+"appris": 0.264
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3769,7 +3769,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.234
+"appris": 0.235
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4185,7 +4185,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.17
+"appris": 0.171
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4717,40 +4717,40 @@
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-13T18:13"
+"at": "2026-12-13T23:17"
 },
 "Linkedin": {
 "ok": true,
-"message": "53 offres",
-"n": 53,
-"at": "2026-12-13T18:14"
+"message": "68 offres",
+"n": 68,
+"at": "2026-12-13T23:19"
 },
 "Indeed": {
 "ok": true,
-"message": "13 offres",
-"n": 13,
-"at": "2026-12-13T18:15"
+"message": "12 offres",
+"n": 12,
+"at": "2026-12-13T23:19"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-13T18:16"
+"at": "2026-12-13T23:20"
 },
 "HelloWork": {
 "ok": true,
-"message": "0 nouvelles offres (19 vues)",
+"message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-13T18:16"
+"at": "2026-12-13T23:20"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-13T18:16"
+"at": "2026-12-13T23:21"
 }
 },
-"updated": "2026-12-13T18:12:43+00:00",
+"updated": "2026-12-13T23:16:35+00:00",
 "apprentissage": {
 "n_avis": 26,
 "n_pos": 8,
@@ -4759,6 +4759,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-13T18:12:43+00:00",
+"last_collect": "2026-12-13T23:16:35+00:00",
 "last_added": 0
 }
