@@ -141,7 +141,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.553,
+"cv": 0.555,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -170,12 +170,12 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.621,
+"cv": 0.622,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.416
+"appris": 0.417
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -201,12 +201,12 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.33,
+"cv": 0.333,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.635
+"appris": 0.636
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -237,12 +237,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.696,
+"cv": 0.697,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.466
+"appris": 0.467
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -265,12 +265,12 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.41,
+"cv": 0.412,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.534
+"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -302,7 +302,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.68,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -330,12 +330,12 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.767,
+"cv": 0.768,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.608
+"appris": 0.609
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -359,7 +359,7 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.901,
+"cv": 0.902,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -393,7 +393,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.414
+"appris": 0.413
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -417,7 +417,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.772,
+"cv": 0.773,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -446,12 +446,12 @@
 "fp": "0081cb7603dc1cc4",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.399,
+"cv": 0.402,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.41
+"appris": 0.411
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -474,7 +474,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.674,
+"cv": 0.675,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -502,7 +502,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.627,
+"cv": 0.628,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -531,7 +531,7 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.601,
+"cv": 0.602,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -560,7 +560,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.638,
+"cv": 0.639,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -588,7 +588,7 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.74,
+"cv": 0.741,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
@@ -675,12 +675,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.651,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.408
+"appris": 0.407
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -705,12 +705,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.655,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.406
+"appris": 0.409
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -767,12 +767,12 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.306,
+"cv": 0.309,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.304
+"appris": 0.305
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -796,7 +796,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.819,
+"cv": 0.82,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -828,7 +828,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.841,
+"cv": 0.842,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -880,7 +880,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.857,
+"cv": 0.858,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -911,7 +911,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.599
+"appris": 0.598
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -933,12 +933,12 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.465,
+"cv": 0.467,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.291
+"appris": 0.292
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -967,7 +967,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.29
+"appris": 0.289
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -996,7 +996,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.363
+"appris": 0.362
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1045,7 +1045,7 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.873,
+"cv": 0.874,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1071,12 +1071,12 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.427,
+"cv": 0.429,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.293
+"appris": 0.294
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1100,12 +1100,12 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.329,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.33
+"appris": 0.331
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1129,12 +1129,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.596,
+"cv": 0.597,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.435
+"appris": 0.436
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1157,7 +1157,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.723,
+"cv": 0.724,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1183,7 +1183,7 @@
 "fp": "2d08a7f23e990c61",
 "first_seen": "2026-12-01T07:31:21+00:00",
 "parts": {
-"cv": 0.777,
+"cv": 0.778,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1242,7 +1242,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.54
+"appris": 0.539
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1263,7 +1263,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.708,
+"cv": 0.709,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
@@ -1298,7 +1298,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.589,
+"cv": 0.59,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -1326,7 +1326,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.791,
+"cv": 0.792,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -1352,7 +1352,7 @@
 "fp": "b560d9383704325e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.804,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1378,7 +1378,7 @@
 "fp": "73a982a6ed64eaa6",
 "first_seen": "2026-12-12T06:41:21+00:00",
 "parts": {
-"cv": 0.684,
+"cv": 0.685,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
@@ -1407,7 +1407,7 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.142,
+"cv": 0.141,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1441,7 +1441,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.835,
+"cv": 0.836,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1467,12 +1467,12 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.311,
+"cv": 0.314,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.288
+"appris": 0.289
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1496,7 +1496,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.615,
+"cv": 0.617,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1522,7 +1522,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.665,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -1550,7 +1550,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.535,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1576,12 +1576,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.191,
+"cv": 0.19,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.413
+"appris": 0.412
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1604,7 +1604,7 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.691,
+"cv": 0.692,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1632,12 +1632,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.56,
+"cv": 0.561,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.453
+"appris": 0.454
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1658,7 +1658,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.73,
+"cv": 0.731,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -1686,7 +1686,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.668,
+"cv": 0.669,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1712,7 +1712,7 @@
 "fp": "13bbff2c8f1a9847",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.755,
+"cv": 0.756,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -1746,7 +1746,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.734,
+"cv": 0.735,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -1775,7 +1775,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.607,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1801,7 +1801,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.543,
+"cv": 0.545,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -1829,7 +1829,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.83,
+"cv": 0.831,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -1855,7 +1855,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.702,
+"cv": 0.704,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -1884,7 +1884,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.782,
+"cv": 0.783,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1910,7 +1910,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.584,
+"cv": 0.586,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1936,7 +1936,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.809,
+"cv": 0.81,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1962,7 +1962,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.515,
+"cv": 0.517,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1990,7 +1990,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.658,
+"cv": 0.659,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2016,7 +2016,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.712,
+"cv": 0.713,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2042,7 +2042,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.475,
+"cv": 0.477,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2068,7 +2068,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.718,
+"cv": 0.719,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2094,7 +2094,7 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.633,
+"cv": 0.635,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2120,7 +2120,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.744,
+"cv": 0.745,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2172,7 +2172,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.575,
+"cv": 0.577,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -2228,7 +2228,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.335,
+"cv": 0.338,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -2261,7 +2261,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.61,
+"cv": 0.612,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -2289,12 +2289,12 @@
 "fp": "69079a920b529e6b",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.5,
+"cv": 0.502,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.427
+"appris": 0.428
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2341,7 +2341,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.548,
+"cv": 0.55,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -2370,7 +2370,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.538,
+"cv": 0.54,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2396,12 +2396,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.47,
+"cv": 0.473,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.395
+"appris": 0.396
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2422,7 +2422,7 @@
 "fp": "88098ee746b94296",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.45,
+"cv": 0.453,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2448,7 +2448,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.75,
+"cv": 0.751,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2503,7 +2503,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.362,
+"cv": 0.365,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2531,7 +2531,7 @@
 "fp": "d6d26573af8a40d4",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.798,
+"cv": 0.799,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2557,7 +2557,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.51,
+"cv": 0.512,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2585,7 +2585,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.485,
+"cv": 0.487,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2611,7 +2611,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.57,
+"cv": 0.572,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2637,7 +2637,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.645,
+"cv": 0.646,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2663,15 +2663,67 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.494,
+"cv": 0.496,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.343
+"appris": 0.344
 },
 "duree_txt": "",
 "debut_txt": "",
+"mots": [],
+"score": 25
+},
+{
+"id": "indeed-4f505204ca1963e3",
+"source": "indeed",
+"title": "Stage Communication Corporate & Digitale (H/F)",
+"company": "Virbac",
+"location": "Carros, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-30",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "925289b68011c663",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.419,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.355
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 25
+},
+{
+"id": "linkedin-4493031967",
+"source": "linkedin",
+"title": "Stage - Assistant Marketing - Nice",
+"company": "CAISSE D'EPARGNE COTE D'AZUR",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4493031967",
+"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "93a1f7d84e8b8885",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.458,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.24
+},
+"duree_txt": "4 à 6 mois",
+"debut_txt": "février",
 "mots": [],
 "score": 25
 },
@@ -2694,65 +2746,13 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.171
+"appris": 0.17
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
-"score": 25
-},
-{
-"id": "indeed-4f505204ca1963e3",
-"source": "indeed",
-"title": "Stage Communication Corporate & Digitale (H/F)",
-"company": "Virbac",
-"location": "Carros, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-30",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "925289b68011c663",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.417,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.354
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 24
-},
-{
-"id": "linkedin-4493031967",
-"source": "linkedin",
-"title": "Stage - Assistant Marketing - Nice",
-"company": "CAISSE D'EPARGNE COTE D'AZUR",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493031967",
-"description": "Description de l'entreprise\n  \n  \nVous être utile. Ça vous dit quelque chose ?\n  \n  \nBien plus que la promesse stimulante que nous faisons à nos clients, c’est surtout le sentiment que vous aurez chaque jour au sein de nos équipes, au sein d'une entreprise certifiée Great Place to Work.\n  \n  \nChez nous, vous aurez le regard tourné vers le futur et accompagné·e d’une équipe engagée, vous donnerez chaque jour du sens à votre métier.\n  \n  \nEn aidant votre région à grandir, vous grandirez avec elle !\n  \n  \nAvec la montagne et la mer pour horizon, forcément, on pense plus haut et on voit plus loin. Nous sommes à l’écoute de vos aspirations et mettons en place pour vous des moyens à la hauteur de vos ambitions, une politique RH stimulante et des formations qui vous permettent de grandir.\n  \n  \nVous allez apprendre à mieux vous connaître et, bonne nouvelle, vous allez vous découvrir des potentiels que vous ne soupçonniez même pas !\n  \n  \nVous partagez nos défis, notre énergie et nos valeurs ?\n  \n  \nAlors on vous voit bien chez nous.\n  \n  \nPoste et missions\n  \n  \nDirectement rattaché a l'unité Distribution, vous assisterez activement les Responsables de Projets ten participant à des projets visant à la transformation et à l’amélioration des canaux physiques et digitaux\n  \n  \nVous participerez également à leurs côtés a :\n  \n  \n\n* Réaliser des études géomarketing\n* Traiter les bases de données pour affecter les clients aux bons portefeuilles en fonction de leur segmentation.\n* Participer à des projets de conduite du changement\n\nCe que nous recherchons :\n  \n  \n\n* Connaissance approfondie du fonctionnement d'une banque\n* Aisance relationnelle et capacités d’adaptation\n* Esprit de synthèse et rigueur\n* Techniques de gestion de projet\n\nProfil et compétences requises\n  \n  \n\n* Vous êtes idéalement étudiant en Master 2 Gestion de projet / ou école de commerce\n* vous disposez de fortes qualités relationnelles\n* de nature rigoureuse et organisée, vous appréciez travailler en équipe\n* Vous connaissez l'environnement bancaire\n\nInformations complémentaires sur le poste\n  \n  \nNotre processus de recrutement :\n  \n  \n\n* Entretien téléphonique 15/20 minutes avec une chargée de recrutement\n* Entretien opérationnel 45min/1heure avec un manager\n\nPoste basé à Nice Arenas\n  \n  \nPoste à pourvoir à partir de fevrier 2027 pour une durée de 4 à 6 mois.",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "93a1f7d84e8b8885",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.455,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.24
-},
-"duree_txt": "4 à 6 mois",
-"debut_txt": "février",
-"mots": [],
 "score": 24
 },
 {
@@ -2769,12 +2769,12 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.489,
+"cv": 0.491,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.337
+"appris": 0.338
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2821,12 +2821,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.436,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.281
+"appris": 0.282
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -2847,7 +2847,7 @@
 "fp": "9d464305f4dbab49",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.461,
+"cv": 0.463,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2873,12 +2873,12 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.58,
+"cv": 0.581,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.205
+"appris": 0.206
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -2902,12 +2902,12 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.34,
+"cv": 0.342,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.349
+"appris": 0.35
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2928,17 +2928,17 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.505,
+"cv": 0.507,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.313
+"appris": 0.314
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 23
+"score": 24
 },
 {
 "id": "indeed-f4fb11a3eaa99056",
@@ -2954,7 +2954,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.48,
+"cv": 0.482,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2980,12 +2980,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.444,
+"cv": 0.446,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.318
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3006,7 +3006,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.395,
+"cv": 0.397,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3032,7 +3032,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.223,
+"cv": 0.222,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3044,7 +3044,7 @@
 "mots": [
 "vente"
 ],
-"score": 23
+"score": 22
 },
 {
 "id": "linkedin-4481247328",
@@ -3060,12 +3060,12 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.388,
+"cv": 0.391,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.308
+"appris": 0.309
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3086,12 +3086,12 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.527,
+"cv": 0.529,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.284
+"appris": 0.285
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3112,12 +3112,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.316,
+"cv": 0.319,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.322
+"appris": 0.323
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3138,7 +3138,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.521,
+"cv": 0.523,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3164,12 +3164,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.404,
+"cv": 0.407,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.296
+"appris": 0.297
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3195,7 +3195,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.132
+"appris": 0.131
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3218,12 +3218,12 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.265,
+"cv": 0.264,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.295
+"appris": 0.294
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3244,7 +3244,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.282,
+"cv": 0.281,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3270,12 +3270,12 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.422,
+"cv": 0.424,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.264
+"appris": 0.265
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3296,7 +3296,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.346,
+"cv": 0.349,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3322,12 +3322,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.565,
+"cv": 0.566,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.223
+"appris": 0.224
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3348,12 +3348,38 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.368,
+"cv": 0.37,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.249
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4495599373",
+"source": "linkedin",
+"title": "STAGE  TFE/PFE -  Assistant  Conducteur de travaux F/H",
+"company": "VINCI",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4495599373",
+"description": "",
+"date_posted": "2026-11-27",
+"contract": "",
+"distance_km": 0.0,
+"fp": "430a45cb6915478f",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.323,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.258
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3374,12 +3400,12 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.3,
+"cv": 0.303,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.245
+"appris": 0.246
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3400,38 +3426,12 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.272,
+"cv": 0.271,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.267
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4495599373",
-"source": "linkedin",
-"title": "STAGE  TFE/PFE -  Assistant  Conducteur de travaux F/H",
-"company": "VINCI",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4495599373",
-"description": "",
-"date_posted": "2026-11-27",
-"contract": "",
-"distance_km": 0.0,
-"fp": "430a45cb6915478f",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.32,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.258
+"appris": 0.266
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3452,38 +3452,12 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.26,
+"cv": 0.259,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.248
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4479647352",
-"source": "linkedin",
-"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4479647352",
-"description": "",
-"date_posted": "2026-11-28",
-"contract": "",
-"distance_km": 19.5,
-"fp": "4b6136dfcbad0192",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.207,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.257
+"appris": 0.247
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3504,17 +3478,43 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.233,
+"cv": 0.232,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.264
+"appris": 0.263
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 19
+},
+{
+"id": "linkedin-4479647352",
+"source": "linkedin",
+"title": "Software Engineering Intern – Workflow Monitoring and Analytics",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4479647352",
+"description": "",
+"date_posted": "2026-11-28",
+"contract": "",
+"distance_km": 19.5,
+"fp": "4b6136dfcbad0192",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.206,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.256
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
 },
 {
 "id": "linkedin-4488538317",
@@ -3530,7 +3530,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.287,
+"cv": 0.286,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3561,7 +3561,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.255
+"appris": 0.254
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3582,7 +3582,7 @@
 "fp": "4bcd208191f63344",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.439,
+"cv": 0.441,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3608,7 +3608,7 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.199,
+"cv": 0.198,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3634,7 +3634,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.243,
+"cv": 0.242,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3660,7 +3660,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.38,
+"cv": 0.383,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3686,7 +3686,7 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.129,
+"cv": 0.128,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3712,12 +3712,12 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.099,
+"cv": 0.098,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.249
+"appris": 0.248
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3738,12 +3738,12 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.212,
+"cv": 0.211,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.22
+"appris": 0.219
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3769,7 +3769,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.235
+"appris": 0.234
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3795,7 +3795,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.224
+"appris": 0.223
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3842,12 +3842,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.351,
+"cv": 0.354,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.168
+"appris": 0.169
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3868,12 +3868,38 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.378,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.161
+"appris": 0.162
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
+"id": "linkedin-4476830941",
+"source": "linkedin",
+"title": "Stagiaire Résidence",
+"company": "EF",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4476830941",
+"description": "",
+"date_posted": "2026-12-13",
+"contract": "",
+"distance_km": 0.0,
+"fp": "4b339411ded38f0e",
+"first_seen": "2026-12-14T07:16:09+00:00",
+"parts": {
+"cv": 0.291,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.172
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3894,12 +3920,12 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.249,
+"cv": 0.248,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.178
+"appris": 0.177
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3925,7 +3951,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.207
+"appris": 0.206
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3946,7 +3972,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.218,
+"cv": 0.217,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3977,33 +4003,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.194
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 15
-},
-{
-"id": "linkedin-4468383952",
-"source": "linkedin",
-"title": "Stage - Assistant Chef de Projet (H/F)",
-"company": "BASSETTI Group",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4468383952",
-"description": "",
-"date_posted": "2026-11-30",
-"contract": "",
-"distance_km": 0.0,
-"fp": "c237fdd38d1ac4b0",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.17,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.172
+"appris": 0.193
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4024,17 +4024,43 @@
 "fp": "953feac1f376ea1c",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.296,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.136
+"appris": 0.137
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 15
+},
+{
+"id": "linkedin-4468383952",
+"source": "linkedin",
+"title": "Stage - Assistant Chef de Projet (H/F)",
+"company": "BASSETTI Group",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4468383952",
+"description": "",
+"date_posted": "2026-11-30",
+"contract": "",
+"distance_km": 0.0,
+"fp": "c237fdd38d1ac4b0",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.169,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.172
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 14
 },
 {
 "id": "linkedin-4495523738",
@@ -4050,12 +4076,12 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.255,
+"cv": 0.254,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.155
+"appris": 0.154
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4076,7 +4102,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.147,
+"cv": 0.146,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4107,7 +4133,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.189
+"appris": 0.188
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4128,7 +4154,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.277,
+"cv": 0.276,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4154,7 +4180,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.357,
+"cv": 0.36,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4185,7 +4211,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.171
+"appris": 0.17
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4232,7 +4258,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.156,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4337,7 +4363,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.228,
+"cv": 0.227,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4394,7 +4420,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.125
+"appris": 0.124
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4710,47 +4736,49 @@
 "linkedin-4477169372": "2026-12-12",
 "linkedin-4499781974": "2026-12-12",
 "linkedin-4501367421": "2026-12-13",
-"linkedin-4500125550": "2026-12-13"
+"linkedin-4500125550": "2026-12-13",
+"linkedin-4466890637": "2026-12-14",
+"linkedin-4485672761": "2026-12-14"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-13T23:17"
+"at": "2026-12-14T07:16"
 },
 "Linkedin": {
 "ok": true,
-"message": "68 offres",
-"n": 68,
-"at": "2026-12-13T23:19"
+"message": "86 offres",
+"n": 86,
+"at": "2026-12-14T07:18"
 },
 "Indeed": {
 "ok": true,
 "message": "12 offres",
 "n": 12,
-"at": "2026-12-13T23:19"
+"at": "2026-12-14T07:19"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-13T23:20"
+"at": "2026-12-14T07:20"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (18 vues)",
 "n": 0,
-"at": "2026-12-13T23:20"
+"at": "2026-12-14T07:20"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (1 emails lus)",
 "n": 0,
-"at": "2026-12-13T23:21"
+"at": "2026-12-14T07:20"
 }
 },
-"updated": "2026-12-13T23:16:35+00:00",
+"updated": "2026-12-14T07:16:09+00:00",
 "apprentissage": {
 "n_avis": 26,
 "n_pos": 8,
@@ -4759,6 +4787,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-13T23:16:35+00:00",
-"last_added": 0
+"last_collect": "2026-12-14T07:16:09+00:00",
+"last_added": 1
 }
