@@ -901,12 +901,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.656,
+"cv": 0.652,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.425
+"appris": 0.424
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -931,12 +931,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.652,
+"cv": 0.656,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.424
+"appris": 0.425
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1021,12 +1021,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.649
+"appris": 0.65
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 44
+"score": 45
 },
 {
 "id": "linkedin-4480526788",
@@ -1166,7 +1166,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.613
+"appris": 0.614
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1363,7 +1363,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.498
+"appris": 0.499
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1823,7 +1823,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.426
+"appris": 0.427
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2210,7 +2210,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.26
+"appris": 0.259
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2372,7 +2372,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.326
+"appris": 0.327
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2802,7 +2802,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.34
+"appris": 0.341
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3486,32 +3486,6 @@
 "score": 24
 },
 {
-"id": "linkedin-4496722126",
-"source": "linkedin",
-"title": "Stage chef de projets télécom F/H",
-"company": "VINCI Energies",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496722126",
-"description": "",
-"date_posted": "2026-12-01",
-"contract": "",
-"distance_km": 11.4,
-"fp": "5996b5e14789a5ff",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.251,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.333
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 24
-},
-{
 "id": "linkedin-4501845977",
 "source": "linkedin",
 "title": "Stagiaire en données et intelligence artificielle",
@@ -3536,6 +3510,32 @@
 "debut_txt": "",
 "mots": [],
 "score": 24
+},
+{
+"id": "linkedin-4496722126",
+"source": "linkedin",
+"title": "Stage chef de projets télécom F/H",
+"company": "VINCI Energies",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496722126",
+"description": "",
+"date_posted": "2026-12-01",
+"contract": "",
+"distance_km": 11.4,
+"fp": "5996b5e14789a5ff",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.251,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.333
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 23
 },
 {
 "id": "linkedin-4496948592",
@@ -3761,12 +3761,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.414,
+"cv": 0.417,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.286
+"appris": 0.287
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3788,12 +3788,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.417,
+"cv": 0.414,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.287
+"appris": 0.286
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5051,7 +5051,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.147
+"appris": 0.146
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5077,7 +5077,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.148
+"appris": 0.147
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5103,7 +5103,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.153
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5520,47 +5520,53 @@
 "linkedin-4502329533": "2026-12-17",
 "linkedin-4502138988": "2026-12-17",
 "linkedin-4503070904": "2026-12-17",
-"linkedin-4501844064": "2026-12-17"
+"linkedin-4501844064": "2026-12-17",
+"linkedin-4502316748": "2026-12-17",
+"linkedin-4502354618": "2026-12-17",
+"linkedin-4502367479": "2026-12-17",
+"linkedin-4502366366": "2026-12-17",
+"linkedin-4498772491": "2026-12-17",
+"indeed-27e41096b1700bac": "2026-12-17"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-17T05:54"
+"at": "2026-12-17T11:52"
 },
 "Linkedin": {
 "ok": true,
-"message": "77 offres",
-"n": 77,
-"at": "2026-12-17T05:56"
+"message": "64 offres",
+"n": 64,
+"at": "2026-12-17T11:54"
 },
 "Indeed": {
 "ok": true,
-"message": "16 offres",
-"n": 16,
-"at": "2026-12-17T05:57"
+"message": "17 offres",
+"n": 17,
+"at": "2026-12-17T11:54"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-17T05:58"
+"at": "2026-12-17T11:55"
 },
 "HelloWork": {
 "ok": true,
-"message": "1 nouvelles offres (19 vues)",
-"n": 1,
-"at": "2026-12-17T05:58"
+"message": "0 nouvelles offres (18 vues)",
+"n": 0,
+"at": "2026-12-17T11:56"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-17T05:58"
+"at": "2026-12-17T11:56"
 }
 },
-"updated": "2026-12-17T05:54:16+00:00",
+"updated": "2026-12-17T11:51:58+00:00",
 "apprentissage": {
 "n_avis": 30,
 "n_pos": 9,
@@ -5569,6 +5575,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-17T05:54:16+00:00",
-"last_added": 7
+"last_collect": "2026-12-17T11:51:58+00:00",
+"last_added": 0
 }
