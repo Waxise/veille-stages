@@ -4278,12 +4278,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.405,
+"cv": 0.408,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.285
+"appris": 0.286
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4305,12 +4305,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.408,
+"cv": 0.405,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.286
+"appris": 0.285
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6289,47 +6289,49 @@
 "linkedin-4504344412": "2026-12-19",
 "linkedin-4504168570": "2026-12-19",
 "linkedin-4504345119": "2026-12-19",
-"indeed-315b9b2292aeda87": "2026-12-19"
+"indeed-315b9b2292aeda87": "2026-12-19",
+"linkedin-4503375616": "2026-12-19",
+"linkedin-4504355218": "2026-12-19"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-19T11:45"
+"at": "2026-12-19T17:42"
 },
 "Linkedin": {
 "ok": true,
-"message": "92 offres",
-"n": 92,
-"at": "2026-12-19T11:49"
+"message": "91 offres",
+"n": 91,
+"at": "2026-12-19T17:45"
 },
 "Indeed": {
 "ok": true,
-"message": "25 offres",
-"n": 25,
-"at": "2026-12-19T11:49"
+"message": "24 offres",
+"n": 24,
+"at": "2026-12-19T17:46"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-19T11:50"
+"at": "2026-12-19T17:47"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-19T11:50"
+"at": "2026-12-19T17:47"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-19T11:50"
+"at": "2026-12-19T17:47"
 }
 },
-"updated": "2026-12-19T11:44:41+00:00",
+"updated": "2026-12-19T17:42:08+00:00",
 "apprentissage": {
 "n_avis": 30,
 "n_pos": 9,
@@ -6338,6 +6340,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-19T11:44:41+00:00",
-"last_added": 1
+"last_collect": "2026-12-19T17:42:08+00:00",
+"last_added": 0
 }
