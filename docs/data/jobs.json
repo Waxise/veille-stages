@@ -112,7 +112,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.604,
+"cv": 0.602,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -145,7 +145,7 @@
 "fp": "907905d1bdca3ad2",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.549,
+"cv": 0.547,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -183,12 +183,12 @@
 "fp": "d6ac507599d2ffb4",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.73,
+"cv": 0.731,
 "domaine": 0.743,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.765
+"appris": 0.766
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -218,7 +218,7 @@
 }
 ],
 "parts": {
-"cv": 0.511,
+"cv": 0.51,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
@@ -248,7 +248,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.329,
+"cv": 0.328,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -284,7 +284,7 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.417,
+"cv": 0.416,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
@@ -379,7 +379,7 @@
 "fp": "a0838c4267db9635",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.314,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.1,
@@ -392,7 +392,7 @@
 "logistique",
 "achats"
 ],
-"score": 59,
+"score": 60,
 "autres_sources": [
 {
 "source": "indeed",
@@ -414,7 +414,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.619,
+"cv": 0.62,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -474,7 +474,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.693,
+"cv": 0.694,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -557,7 +557,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.68,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -585,12 +585,12 @@
 "fp": "64e7497e5fe87760",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.345,
+"cv": 0.344,
 "domaine": 0.722,
 "titre": 1.0,
 "debut": 0.45,
 "duree": 0.6,
-"appris": 0.419
+"appris": 0.42
 },
 "duree_txt": "",
 "debut_txt": "dès que possible",
@@ -672,7 +672,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.431,
+"cv": 0.43,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -701,7 +701,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.838,
+"cv": 0.839,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -727,7 +727,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.675,
+"cv": 0.676,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -760,7 +760,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.423
+"appris": 0.424
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -783,7 +783,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.307,
+"cv": 0.306,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -839,7 +839,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.628,
+"cv": 0.629,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -894,7 +894,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.637,
+"cv": 0.638,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -922,7 +922,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.816,
+"cv": 0.817,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -954,12 +954,12 @@
 "fp": "45242db83ae28bc6",
 "first_seen": "2026-12-19T22:43:23+00:00",
 "parts": {
-"cv": 0.168,
+"cv": 0.167,
 "domaine": 0.585,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.46
+"appris": 0.461
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -984,7 +984,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.325,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -1013,7 +1013,7 @@
 "fp": "3df929bd61e43d7c",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.623,
+"cv": 0.624,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.6,
@@ -1042,7 +1042,7 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.6,
+"cv": 0.598,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -1100,7 +1100,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.465,
+"cv": 0.464,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -1129,7 +1129,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.767,
+"cv": 0.768,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -1186,7 +1186,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.656,
+"cv": 0.657,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1216,7 +1216,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.652,
+"cv": 0.653,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1246,12 +1246,12 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.738,
+"cv": 0.739,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.417
+"appris": 0.416
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1308,7 +1308,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.35
+"appris": 0.351
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1331,12 +1331,12 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.718,
+"cv": 0.719,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.474
+"appris": 0.475
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1357,7 +1357,7 @@
 "fp": "b7033cbf7dc0f145",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.453,
+"cv": 0.451,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.1,
@@ -1390,7 +1390,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.465
+"appris": 0.464
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1412,7 +1412,7 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.615,
+"cv": 0.612,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1438,7 +1438,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.76,
+"cv": 0.761,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1521,7 +1521,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.423
+"appris": 0.422
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1548,7 +1548,7 @@
 "fp": "50359014da33f032",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.368,
+"cv": 0.367,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1608,7 +1608,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.671,
+"cv": 0.672,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -1664,12 +1664,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.561,
+"cv": 0.559,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.438
+"appris": 0.437
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1690,7 +1690,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.607,
+"cv": 0.605,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1716,7 +1716,7 @@
 "fp": "e52635cd631d1623",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.781,
+"cv": 0.782,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 1.0,
@@ -1744,12 +1744,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.596,
+"cv": 0.594,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.328
+"appris": 0.327
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1772,7 +1772,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.473,
+"cv": 0.471,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1804,7 +1804,7 @@
 }
 ],
 "parts": {
-"cv": 0.642,
+"cv": 0.643,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.45,
@@ -1833,7 +1833,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.537,
+"cv": 0.535,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1859,12 +1859,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.179,
+"cv": 0.178,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.331
+"appris": 0.332
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1887,12 +1887,12 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.772,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.317
+"appris": 0.316
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1921,7 +1921,7 @@
 }
 ],
 "parts": {
-"cv": 0.576,
+"cv": 0.574,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 1.0,
@@ -1947,7 +1947,7 @@
 "fp": "63315217d084fcce",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.646,
+"cv": 0.647,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
@@ -2003,12 +2003,12 @@
 "fp": "4fa57b36eaf01ba3",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.869,
+"cv": 0.87,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.279
+"appris": 0.278
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -2060,7 +2060,7 @@
 "fp": "8f1982c1587a0d15",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.59,
+"cv": 0.588,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -2114,12 +2114,12 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.531,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.339
+"appris": 0.338
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2140,7 +2140,7 @@
 "fp": "1d106d75c51f757e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.702,
+"cv": 0.703,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.5,
@@ -2180,7 +2180,7 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.28
+"appris": 0.281
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -2204,7 +2204,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.664,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -2232,12 +2232,12 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.689,
+"cv": 0.69,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.296
+"appris": 0.295
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2260,7 +2260,7 @@
 "fp": "338446ca2af54eaa",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.372,
+"cv": 0.371,
 "domaine": 0.244,
 "titre": 0.0,
 "debut": 0.3,
@@ -2288,7 +2288,7 @@
 "fp": "56483238b86505ad",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.398,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.8,
@@ -2317,7 +2317,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.422,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2343,7 +2343,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.698,
+"cv": 0.699,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -2398,7 +2398,7 @@
 "fp": "5c60070570467a5a",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.311,
+"cv": 0.31,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -2432,7 +2432,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.275
+"appris": 0.274
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -2441,6 +2441,32 @@
 },
 {
 "id": "linkedin-4502446084",
+"source": "linkedin",
+"title": "Stage – Data analyst – Pilotage des activités Services – F/H",
+"company": "Schneider Electric",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4502446084",
+"description": "",
+"date_posted": "2026-12-17",
+"contract": "",
+"distance_km": 11.4,
+"fp": "2e1fbc0265f4cdac",
+"first_seen": "2026-12-17T17:48:51+00:00",
+"parts": {
+"cv": 0.843,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.336
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 29
+},
+{
+"id": "linkedin-4478151481",
 "source": "linkedin",
 "title": "Stage – Data analyst – Pilotage des activités Services – F/H",
 "company": "Schneider Electric",
@@ -2466,32 +2492,6 @@
 "score": 29
 },
 {
-"id": "linkedin-4478151481",
-"source": "linkedin",
-"title": "Stage – Data analyst – Pilotage des activités Services – F/H",
-"company": "Schneider Electric",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4502446084",
-"description": "",
-"date_posted": "2026-12-17",
-"contract": "",
-"distance_km": 11.4,
-"fp": "2e1fbc0265f4cdac",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.842,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.337
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 29
-},
-{
 "id": "linkedin-4475228201",
 "source": "linkedin",
 "title": "STAGE- ASSISTANT SECURITE FINANCIERE (H/F)",
@@ -2505,7 +2505,7 @@
 "fp": "97d6d0890cdcac19",
 "first_seen": "2026-12-20T22:56:28+00:00",
 "parts": {
-"cv": 0.457,
+"cv": 0.456,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2531,12 +2531,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.469,
+"cv": 0.468,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.361
+"appris": 0.36
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2557,7 +2557,7 @@
 "fp": "56ae3e74f4cf6ebd",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.706,
+"cv": 0.707,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2583,12 +2583,12 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.587,
+"cv": 0.585,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.336
+"appris": 0.335
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2609,7 +2609,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.659,
+"cv": 0.66,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2668,7 +2668,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.506,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2696,7 +2696,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.54,
+"cv": 0.538,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -2724,7 +2724,7 @@
 "fp": "25d691256deda8b8",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.494,
+"cv": 0.493,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.6,
@@ -2753,7 +2753,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.668,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2779,7 +2779,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.365,
+"cv": 0.363,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2807,7 +2807,7 @@
 "fp": "4fe8907f4a05773c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.557,
+"cv": 0.555,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2839,7 +2839,7 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.633,
+"cv": 0.634,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2865,7 +2865,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.734,
+"cv": 0.735,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -2894,7 +2894,7 @@
 "fp": "b04285659ae3e4b2",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.722,
+"cv": 0.723,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2921,12 +2921,12 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.611,
+"cv": 0.609,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.28
+"appris": 0.279
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -2949,7 +2949,7 @@
 "fp": "9d01f174155f0637",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.553,
+"cv": 0.551,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2975,7 +2975,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.833,
+"cv": 0.834,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3001,7 +3001,7 @@
 "fp": "a6e712f385528329",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.38,
+"cv": 0.379,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3027,12 +3027,12 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.437,
+"cv": 0.435,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.283
+"appris": 0.282
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -3053,7 +3053,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.524,
+"cv": 0.522,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3079,7 +3079,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.333,
+"cv": 0.332,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -3138,7 +3138,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.829,
+"cv": 0.83,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3164,7 +3164,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.543,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3219,7 +3219,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.58,
+"cv": 0.578,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -3247,7 +3247,7 @@
 "fp": "63543db99b40dfaf",
 "first_seen": "2026-12-19T11:44:41+00:00",
 "parts": {
-"cv": 0.515,
+"cv": 0.513,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.1,
@@ -3279,7 +3279,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.448,
+"cv": 0.447,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3331,7 +3331,7 @@
 "fp": "ede2d0f24141915a",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.569,
+"cv": 0.567,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -3426,35 +3426,6 @@
 "score": 23
 },
 {
-"id": "indeed-4c545a2081c71cfd",
-"source": "indeed",
-"title": "Stage – Assistant(e) Marketing & Communication Digitale F/H",
-"company": "Sheraton Nice",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=4c545a2081c71cfd",
-"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Tes missions**\n----------------\n\nRattaché(e) au sales externe, tu participeras activement à la stratégie de visibilité de l’hôtel et à la conquête de nouveaux clients.\n\n**Community Management :**\n\n* Animer nos réseaux sociaux (Instagram, Facebook, TikTok, LinkedIn)\n* Créer des contenus immersifs (réels, stories, photos lifestyle, posts…)\n* Mettre en avant les coulisses de l’hôtel, l’équipe, les événements, les offres spéciales…\n* Répondre aux messages/commentaires et fédérer une communauté engagée\n\n**Brand & Communication :**\n\n* Participer au développement de notre image de marque\n* Proposer des idées de campagnes (influence, événements, partenariats locaux…)\n* Contribuer à la création de supports de communication (brochures, visuels, emailing, newsletter …)\n\n**Commercial & Relation Client :**\n\n* Appuyer l’équipe commerciale dans la prospection B2B (séminaires, entreprises, agences)\n* Participer à l’élaboration d’offres commerciales et de présentations clients\n* Assister à l’organisation d’événements (inaugurations, soirées partenaires, etc.)\n* Suivre les leads et contribuer à l’analyse des performances\n* Alimenter et mettre à jour la base de données\n  \n‍\n  \n\n**Profil recherché**\n\n* Étudiant(e) en Bac +3 à Bac +5 (école de commerce, communication, marketing digital, hôtellerie…)\n* Créatif(ve), curieux(se), organisé(e) et autonome\n* Bon relationnel, sens de l’hospitalité et esprit d’initiative\n* À l’aise avec les réseaux sociaux, les outils de création (Canva, Photoshop, etc.)\n* Excellentes compétences rédactionnelles (français et anglais obligatoire)\n  \n\n  \n\n**Avantages**\n-------------\n\n* Accès salle de sport (pour préparer le body summer ou décompresser après le boulot)\n* Nuit d'hôtel offerte (pour tester le produit)\n* Programme Marriott Bonvoy (des formations mais aussi des codes promos pour voyager ou se restaurer)",
-"date_posted": "2026-12-14",
-"contract": "fulltime",
-"distance_km": 0.0,
-"fp": "f4f14ac1f40c0595",
-"first_seen": "2026-12-14T18:37:10+00:00",
-"parts": {
-"cv": 0.477,
-"domaine": 0.356,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.198
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"commerciale",
-"sales"
-],
-"score": 23
-},
-{
 "id": "indeed-579e452ec04512a6",
 "source": "indeed",
 "title": "Offre de stage - Projets de digitalisation et création de contenus",
@@ -3494,7 +3465,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.573,
+"cv": 0.571,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3505,6 +3476,61 @@
 "debut_txt": "",
 "mots": [],
 "score": 23
+},
+{
+"id": "linkedin-4505437546",
+"source": "linkedin",
+"title": "Stage Marketing",
+"company": "Givaudan",
+"location": "Vallauris, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4505437546",
+"description": "Join us and celebrate the beauty of human experience. Create for happier, healthier lives, with love for nature. Together, with passion and imagination, we deliver food innovations, craft inspired fragrances and develop beauty and wellbeing solutions. There’s much to learn and many to learn from, with more than 17,000 employees around the world to explore ideas and ambitions with.\n  \n  \nIn France, discover the empowered passionate professionals who made history creating our legendary perfumery school. Feel the heritage. Acquire knowledge and experience, gained in our renowned European Creation Centre, or from any of our 17 innovative sites across the country. Every day, your commitment, your humility, and your risk-taking will shape our future. Every essence of you enriches our world. We are Givaudan. Human by nature.\n  \n  \nOffre de stage – Marketing\n  \n  \nIntitulé du poste : Stage Marketing\n  \n  \nType de contrat : Stage\n  \n  \nDurée : 6 mois (à partir de mi-Février)\n  \n  \nService : Marketing – Givaudan Fragrance Ingredients Business\n  \n  \nLieu : Vallauris\n  \n  \nAu sein de l'équipe Marketing de Givaudan Fragrance Ingredients Business, nous accompagnons le développement et la valorisation d'un portefeuille d'ingrédients synthétiques et naturels destinés à l'industrie de la parfumerie.\n  \n  \nDans un environnement international en constante évolution, nous recherchons un(e) stagiaire pour contribuer à nos activités de veille concurrentielle, d'analyse de marché et de suivi des tendances du secteur de la fragrance. Le stage offrira également l'opportunité de participer à différents projets marketing, notamment la création de contenus et l'organisation d'événements professionnels.\n  \n  \nMission principale - Études de marché et veille concurrentielle\n  \n  \n\n* Participer au projet « Promotion 2028 » en apportant un support aux analyses des tendances du marché de la parfumerie et à l'évaluation de l'environnement concurrentiel.\n* Collecter, analyser et synthétiser des informations issues de sources variées (sites spécialisés, presse professionnelle, rapports de marché, communications des concurrents) afin de suivre les évolutions du marché des ingrédients pour la fragrance, les lancements de produits et les stratégies des principaux acteurs du secteur.\n* Contribuer à l'élaboration de présentations destinées aux équipes commerciales.\n\n**Missions Complémentaires**\n\n* Participer à l'identification et à la sélection des salons professionnels pertinents pour nos activités.\n* Contribuer à l'organisation opérationnelle des missions du service liés à de l’évènementiel.\n* Soutenir l'équipe marketing dans la création de contenus marketing et la réalisation de newsletters externes.\n* Participer ponctuellement à d'autres projets de développement marketing en fonction des priorités de l'équipe.\n\n**Profil Recherché**\n\n* Bac +4/5 où des compétences en marketing et gestion de projet sont développées.\n* Une appétence pour les domaines scientifiques (chimie, matières premières, ingrédients) sera appréciée afin de faciliter la compréhension du portefeuille produits et de son environnement concurrentiel.\n* Bon niveau d'anglais requis, tant à l'écrit qu'à l'oral.\n\nAt Givaudan, you contribute to delightful taste and scent experiences that touch people’s lives.\n  \n  \nWe value the different perspectives that come from diverse cultures, backgrounds, and experiences.\n  \n  \nEveryone — regardless of race, gender identity, sexual orientation, age, disability, culture, religion, or any personal circumstances — is warmly welcomed at Givaudan, a place where we all love to be and grow.\n  \n  \nEvery essence of you enriches our world. Join us in making a difference together.",
+"date_posted": "2026-12-22",
+"contract": "internship",
+"distance_km": 22.0,
+"fp": "5e97c127ee7e8677",
+"first_seen": "2026-12-22T22:50:00+00:00",
+"parts": {
+"cv": 0.617,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.194
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
+"score": 23
+},
+{
+"id": "indeed-4c545a2081c71cfd",
+"source": "indeed",
+"title": "Stage – Assistant(e) Marketing & Communication Digitale F/H",
+"company": "Sheraton Nice",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=4c545a2081c71cfd",
+"description": "**L'entreprise**\n----------------\n\nSitué au cœur de la Côte d'Azur, le Sheraton Nice bénéficie d'une position privilégiée à proximité de l'aéroport international de Nice-Côte d'Azur et des magnifiques plages de la promenade des anglais.  \n  \nSon emplacement stratégique en fait un lieu de choix pour les voyageurs d'affaires et de loisirs. Offrant une vue panoramique sur la mer Méditerranée et les Alpes depuis son rooftop.\n  \n  \nOuvert en mai 2022, le Sheraton Nice propose une infrastructure haut de gamme comprenant 234 chambres spacieuses et confortables, des espaces de réunion modulables pour les événements professionnels, deux restaurants offrant une cuisine locale et internationale, ainsi qu'une gamme de services dédiés au bien-être et à la détente, comme une salle de fitness et une piscine.\n\nAu quatre coins du monde, les hôtels Sheraton organisent des évènements hebdomadaires visant à inspirer les clients et les habitants de la région avec les histoires et la culture des communautés locales. Soigneusement conçues pour aider nos clients à profiter au mieux de leur voyage, ces expériences sont axées autour des thèmes de l'enrichissement, du renouveau et du patrimoine local.\n\nEn tant que franchise du groupe Marriott, nos équipes bénéficient de formations adaptées à leurs métiers et d'un accompagnement privilégié. Constituant le plus important portefeuille du secteur hôtelier avec plus de 30 enseignes phares et comptant près de 9 100 établissements répartis dans 142 pays et territoires, qui offrent davantage d'opportunités de se retrouver, de vivre des moments privilégiés et de tisser des liens.\n\n**Tes missions**\n----------------\n\nRattaché(e) au sales externe, tu participeras activement à la stratégie de visibilité de l’hôtel et à la conquête de nouveaux clients.\n\n**Community Management :**\n\n* Animer nos réseaux sociaux (Instagram, Facebook, TikTok, LinkedIn)\n* Créer des contenus immersifs (réels, stories, photos lifestyle, posts…)\n* Mettre en avant les coulisses de l’hôtel, l’équipe, les événements, les offres spéciales…\n* Répondre aux messages/commentaires et fédérer une communauté engagée\n\n**Brand & Communication :**\n\n* Participer au développement de notre image de marque\n* Proposer des idées de campagnes (influence, événements, partenariats locaux…)\n* Contribuer à la création de supports de communication (brochures, visuels, emailing, newsletter …)\n\n**Commercial & Relation Client :**\n\n* Appuyer l’équipe commerciale dans la prospection B2B (séminaires, entreprises, agences)\n* Participer à l’élaboration d’offres commerciales et de présentations clients\n* Assister à l’organisation d’événements (inaugurations, soirées partenaires, etc.)\n* Suivre les leads et contribuer à l’analyse des performances\n* Alimenter et mettre à jour la base de données\n  \n‍\n  \n\n**Profil recherché**\n\n* Étudiant(e) en Bac +3 à Bac +5 (école de commerce, communication, marketing digital, hôtellerie…)\n* Créatif(ve), curieux(se), organisé(e) et autonome\n* Bon relationnel, sens de l’hospitalité et esprit d’initiative\n* À l’aise avec les réseaux sociaux, les outils de création (Canva, Photoshop, etc.)\n* Excellentes compétences rédactionnelles (français et anglais obligatoire)\n  \n\n  \n\n**Avantages**\n-------------\n\n* Accès salle de sport (pour préparer le body summer ou décompresser après le boulot)\n* Nuit d'hôtel offerte (pour tester le produit)\n* Programme Marriott Bonvoy (des formations mais aussi des codes promos pour voyager ou se restaurer)",
+"date_posted": "2026-12-14",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "f4f14ac1f40c0595",
+"first_seen": "2026-12-14T18:37:10+00:00",
+"parts": {
+"cv": 0.475,
+"domaine": 0.356,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.197
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"commerciale",
+"sales"
+],
+"score": 22
 },
 {
 "id": "linkedin-4475217572",
@@ -3520,7 +3546,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.484,
+"cv": 0.482,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3598,12 +3624,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.911,
+"cv": 0.914,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.172
+"appris": 0.173
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -3624,12 +3650,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.914,
+"cv": 0.911,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.173
+"appris": 0.172
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -3650,7 +3676,7 @@
 "fp": "d69a5b949ce8dd07",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.2,
+"cv": 0.199,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -3678,7 +3704,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.504,
+"cv": 0.502,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -3734,7 +3760,7 @@
 "fp": "8656c90df3a5108b",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.403,
+"cv": 0.402,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3788,7 +3814,7 @@
 "fp": "729148e6f9346846",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.44,
+"cv": 0.439,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -3840,7 +3866,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.302,
+"cv": 0.301,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3866,7 +3892,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.405,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3892,7 +3918,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.461,
+"cv": 0.46,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3918,7 +3944,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.278,
+"cv": 0.277,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3944,7 +3970,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.488,
+"cv": 0.486,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3970,12 +3996,12 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.583,
+"cv": 0.581,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.153
+"appris": 0.152
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -4051,7 +4077,7 @@
 "fp": "18b47c530deb8bcf",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.808,
+"cv": 0.809,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4077,12 +4103,12 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.427,
+"cv": 0.426,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.221
+"appris": 0.22
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4103,7 +4129,7 @@
 "fp": "1ec94fcdebc2474e",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.265,
+"cv": 0.264,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4129,7 +4155,7 @@
 "fp": "d93f308fa819d190",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.297,
+"cv": 0.296,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4155,7 +4181,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.526,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4181,7 +4207,7 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.337,
+"cv": 0.335,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4207,12 +4233,12 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.48,
+"cv": 0.479,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.148
+"appris": 0.147
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -4233,7 +4259,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.318,
+"cv": 0.317,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4259,7 +4285,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.491,
+"cv": 0.489,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4285,7 +4311,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.349,
+"cv": 0.348,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4339,7 +4365,7 @@
 "fp": "fc9d7333274a2e43",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.293,
+"cv": 0.292,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4391,7 +4417,7 @@
 "fp": "fcc7bf2da9517276",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.444,
+"cv": 0.442,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4417,7 +4443,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.412,
+"cv": 0.411,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4443,7 +4469,7 @@
 "fp": "841f015ad840c082",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.385,
+"cv": 0.384,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -4469,7 +4495,7 @@
 "fp": "d5a775af48de9bf5",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.285,
+"cv": 0.284,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4500,7 +4526,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.177
+"appris": 0.178
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4521,7 +4547,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.746,
+"cv": 0.747,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4547,7 +4573,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.355,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4573,7 +4599,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.235,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -4599,7 +4625,7 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.27,
+"cv": 0.269,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4625,12 +4651,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.565,
+"cv": 0.563,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.15
+"appris": 0.149
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4677,7 +4703,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.65,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4703,7 +4729,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.249,
+"cv": 0.248,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4782,7 +4808,7 @@
 "fp": "b67807ab76cd7259",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.261,
+"cv": 0.26,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4808,7 +4834,7 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.11,
+"cv": 0.109,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4886,7 +4912,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.5,
+"cv": 0.498,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4912,7 +4938,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.321,
+"cv": 0.32,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4938,7 +4964,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.281,
+"cv": 0.28,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4964,7 +4990,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.158,
+"cv": 0.157,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4990,7 +5016,7 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.143,
+"cv": 0.142,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5016,7 +5042,7 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.253,
+"cv": 0.252,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5042,7 +5068,7 @@
 "fp": "cbb660e27a90a44c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.341,
+"cv": 0.34,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5068,12 +5094,12 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.375,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.138
+"appris": 0.137
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5094,7 +5120,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.519,
+"cv": 0.518,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5198,7 +5224,7 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.241,
+"cv": 0.24,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5224,7 +5250,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.393,
+"cv": 0.392,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5250,7 +5276,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.353,
+"cv": 0.352,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5276,7 +5302,7 @@
 "fp": "4399d575c122ad38",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.683,
+"cv": 0.684,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5354,7 +5380,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.361,
+"cv": 0.36,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5407,7 +5433,7 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.39,
+"cv": 0.388,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5752,7 +5778,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.22,
+"cv": 0.219,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5804,7 +5830,7 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.076,
+"cv": 0.075,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6272,47 +6298,55 @@
 "linkedin-4504448027": "2026-12-22",
 "indeed-5d18906a6c15b392": "2026-12-22",
 "linkedin-4459167493": "2026-12-22",
-"indeed-d1ed1ccdb8a3eb4c": "2026-12-22"
+"indeed-d1ed1ccdb8a3eb4c": "2026-12-22",
+"linkedin-4505440749": "2026-12-22",
+"linkedin-4505422770": "2026-12-22",
+"linkedin-4504454751": "2026-12-22",
+"linkedin-4499243488": "2026-12-22",
+"linkedin-4505404684": "2026-12-22",
+"linkedin-4505177295": "2026-12-22",
+"linkedin-4504472515": "2026-12-22",
+"indeed-be9bfb50bb954bcb": "2026-12-22"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-22T17:55"
+"at": "2026-12-22T22:50"
 },
 "Linkedin": {
 "ok": true,
-"message": "65 offres",
-"n": 65,
-"at": "2026-12-22T17:58"
+"message": "100 offres",
+"n": 100,
+"at": "2026-12-22T22:55"
 },
 "Indeed": {
 "ok": true,
-"message": "26 offres",
-"n": 26,
-"at": "2026-12-22T17:58"
+"message": "25 offres",
+"n": 25,
+"at": "2026-12-22T22:55"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-22T17:59"
+"at": "2026-12-22T22:56"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-22T17:59"
+"at": "2026-12-22T22:56"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-22T17:59"
+"at": "2026-12-22T22:56"
 }
 },
-"updated": "2026-12-22T19:39:27+00:00",
+"updated": "2026-12-22T22:50:00+00:00",
 "apprentissage": {
 "n_avis": 50,
 "n_pos": 16,
@@ -6321,6 +6355,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-22T17:55:03+00:00",
-"last_added": 3
+"last_collect": "2026-12-22T22:50:00+00:00",
+"last_added": 1
 }
