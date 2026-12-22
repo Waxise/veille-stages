@@ -161,6 +161,44 @@
 "score": 74
 },
 {
+"id": "linkedin-4504590726",
+"source": "linkedin",
+"title": "Stage Prévisionniste / Demand Planner H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4504590726",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n\n**EA Pharma** est une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à **Motion Equity Partners**, fonds de private equity européen de référence.\n\nAvec **+38% en 2023, +46% en 2024 et +34% en 2025,** EA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de **4ᵉ laboratoire du secteur.**\n\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues : **Granions, Eafit et Punch Power.**\n\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n\nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n\nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n\nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C’est dans ce cadre, que nous recrutons **un(e) Stagiaire Prévisionniste / Demand Planner H/F**\n\nAvantages :\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Tickets restaurants\n* Congés autorisés\n\n**Les chiffres vous parlent ? Vous aimez décrypter ce qui se cache derrière une tendance et travailler avec de nombreuses équipes ?**  \nCe stage est fait pour vous !\n\nAu cœur de la Supply Chain, vous serez aux premières loges pour **anticiper la demande** et **éclairer les décisions de l'entreprise**.\n\nVos missions s’articuleront autour des axes suivants :\n\n* **Imaginer les ventes de demain**  \n  Vous construisez les prévisions de ventes à court et moyen terme dans un outil de prévision dédié. Vous nettoyez l'historique, analysez les ventes passées, choisissez le modèle statistique le plus pertinent et affinez par des ajustements manuels.\n* **Prendre les commandes des promotions**  \n  En collaboration avec l'équipe Marketing, vous pilotez les volumes promotionnels, vous les suivez de près et vous les mettez à jour.\n* **Traquer les écarts**  \n  Vous mesurez et décryptez les écarts entre prévisions et ventes réelles. Objectif : mieux comprendre pour mieux anticiper.\n* **Mener les réunions**  \n  Vous animez les réunions mensuelles consacrées au E-commerce et au Sport.\n* **Faire parler les données**  \n  Vous créez des analyses et des reportings percutants (Excel, Power BI) et vous faites avancer l'amélioration continue.\n* **Avoir un temps d'avance**  \n  Main dans la main avec le service Approvisionnements, vous anticipez les changements à venir.\n\n**Vos atouts techniques**\n\n* Excel avancé et PowerPoint\n* Maîtrise du processus MRP (idéalement sous SAP)\n* Connaissance des méthodes statistiques\n* Une expérience en Supply Chain (supply, demand, achats ou service client) et une bonne vision d'ensemble du processus de prévision des ventes\n\n**Les vrais plus**\n\n* Connaissance de Power BI\n* Une forte appétence pour les outils d'IA, et idéalement une maîtrise approfondie de plusieurs d'entre eux\n\n**Votre état d'esprit**\n\n* Rigoureux(se), organisé(e) et méthodique\n* Fédérateur(trice), vous prenez plaisir à animer des réunions\n* Vous faites preuve d'un leadership persévérant et bienveillant\n* Force de proposition, vous aimez prendre des initiatives\n\n  **Ce qui fera la différence :**\n\n  Vous adorez manier les chiffres et aller au fond des choses… et vous aimez tout autant échanger avec les nombreux services de l'entreprise ?\n\n  **Envie de transformer des chiffres en décisions ? On attend votre candidature.**",
+"date_posted": "2026-12-21",
+"contract": "",
+"distance_km": 24.6,
+"fp": "907905d1bdca3ad2",
+"first_seen": "2026-12-21T17:53:36+00:00",
+"parts": {
+"cv": 0.545,
+"domaine": 0.939,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.757
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"supply chain",
+"supply",
+"achats",
+"demand planner",
+"prévisionniste"
+],
+"score": 74,
+"autres_sources": [
+{
+"source": "indeed",
+"url": "https://fr.indeed.com/viewjob?jk=5d18906a6c15b392"
+}
+]
+},
+{
 "id": "linkedin-4502535648",
 "source": "linkedin",
 "title": "Stage - Assistant Logistique (F/H)",
@@ -180,12 +218,12 @@
 }
 ],
 "parts": {
-"cv": 0.511,
+"cv": 0.508,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.637
+"appris": 0.636
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -231,35 +269,6 @@
 "url": "https://www.hellowork.com/fr-fr/emplois/85823436.html"
 }
 ]
-},
-{
-"id": "linkedin-4504590726",
-"source": "linkedin",
-"title": "Stage Prévisionniste / Demand Planner H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4504590726",
-"description": "",
-"date_posted": "2026-12-21",
-"contract": "",
-"distance_km": 24.6,
-"fp": "907905d1bdca3ad2",
-"first_seen": "2026-12-21T17:53:36+00:00",
-"parts": {
-"cv": 0.496,
-"domaine": 0.865,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.64
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"demand planner",
-"prévisionniste"
-],
-"score": 66
 },
 {
 "id": "indeed-501a1cefad48afd1",
@@ -559,7 +568,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.405
+"appris": 0.406
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -870,7 +879,8 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 45
+"score": 45,
+"autres_sources": []
 },
 {
 "id": "linkedin-4496985063",
@@ -891,7 +901,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.503
+"appris": 0.504
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1302,7 +1312,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.458
+"appris": 0.459
 },
 "duree_txt": "6 mois",
 "debut_txt": "avril",
@@ -1331,7 +1341,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.35
+"appris": 0.351
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1359,7 +1369,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.356
+"appris": 0.357
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2176,12 +2186,12 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.529,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.389
+"appris": 0.388
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2314,7 +2324,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.536,
+"cv": 0.533,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2556,7 +2566,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.346
+"appris": 0.345
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "septembre",
@@ -2577,12 +2587,12 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.54,
+"cv": 0.536,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.294
+"appris": 0.293
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2662,7 +2672,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.356
+"appris": 0.357
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -2931,7 +2941,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.508,
+"cv": 0.504,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3153,7 +3163,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.54,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3286,7 +3296,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.504,
+"cv": 0.501,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -3314,7 +3324,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.523,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3371,7 +3381,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.275
+"appris": 0.276
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3559,7 +3569,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.914,
+"cv": 0.911,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -3569,7 +3579,7 @@
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
 "mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4503487658",
@@ -3585,7 +3595,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.911,
+"cv": 0.914,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -3644,7 +3654,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.292
+"appris": 0.293
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3806,7 +3816,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.208
+"appris": 0.207
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3910,7 +3920,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.266
+"appris": 0.267
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4013,7 +4023,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.527,
+"cv": 0.524,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4223,7 +4233,7 @@
 "fp": "63543db99b40dfaf",
 "first_seen": "2026-12-19T11:44:41+00:00",
 "parts": {
-"cv": 0.515,
+"cv": 0.511,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.1,
@@ -4366,7 +4376,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.204
+"appris": 0.205
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4517,7 +4527,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.5,
+"cv": 0.497,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4909,7 +4919,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.519,
+"cv": 0.516,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5148,7 +5158,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.176
+"appris": 0.177
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5305,7 +5315,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5753,7 +5763,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.122
+"appris": 0.123
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6369,47 +6379,50 @@
 "linkedin-4504068840": "2026-12-21",
 "linkedin-4504409619": "2026-12-22",
 "linkedin-4504079605": "2026-12-22",
-"linkedin-4504185899": "2026-12-22"
+"linkedin-4504185899": "2026-12-22",
+"linkedin-4504072784": "2026-12-22",
+"linkedin-4504448027": "2026-12-22",
+"indeed-5d18906a6c15b392": "2026-12-22"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-22T05:59"
+"at": "2026-12-22T11:55"
 },
 "Linkedin": {
 "ok": true,
-"message": "76 offres",
-"n": 76,
-"at": "2026-12-22T06:02"
+"message": "79 offres",
+"n": 79,
+"at": "2026-12-22T11:59"
 },
 "Indeed": {
 "ok": true,
 "message": "26 offres",
 "n": 26,
-"at": "2026-12-22T06:03"
+"at": "2026-12-22T12:00"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-22T06:04"
+"at": "2026-12-22T12:00"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-22T06:04"
+"at": "2026-12-22T12:00"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-22T06:04"
+"at": "2026-12-22T12:00"
 }
 },
-"updated": "2026-12-22T05:59:10+00:00",
+"updated": "2026-12-22T11:55:32+00:00",
 "apprentissage": {
 "n_avis": 42,
 "n_pos": 12,
@@ -6418,6 +6431,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-22T05:59:10+00:00",
-"last_added": 1
+"last_collect": "2026-12-22T11:55:32+00:00",
+"last_added": 0
 }
