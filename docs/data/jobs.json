@@ -928,12 +928,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.652,
+"cv": 0.649,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.403
+"appris": 0.402
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -942,7 +942,7 @@
 "sourcing",
 "international"
 ],
-"score": 44
+"score": 43
 },
 {
 "id": "linkedin-4496981086",
@@ -1131,7 +1131,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.652,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1395,7 +1395,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.488
+"appris": 0.487
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1639,7 +1639,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.759,
+"cv": 0.755,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1665,7 +1665,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.755,
+"cv": 0.759,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1696,7 +1696,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.321
+"appris": 0.32
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1725,7 +1725,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.365
+"appris": 0.364
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -1917,7 +1917,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.336
+"appris": 0.337
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2180,7 +2180,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.236
+"appris": 0.235
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2433,7 +2433,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.332
+"appris": 0.331
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2782,7 +2782,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.219
+"appris": 0.22
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2979,7 +2979,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.194
+"appris": 0.195
 },
 "duree_txt": "4 à 5 mois",
 "debut_txt": "avril",
@@ -3152,7 +3152,7 @@
 "titre": 0.6,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.183
+"appris": 0.182
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -3827,12 +3827,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.908,
+"cv": 0.911,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.14
+"appris": 0.141
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -3853,12 +3853,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.911,
+"cv": 0.908,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.141
+"appris": 0.14
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -4199,7 +4199,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.172
+"appris": 0.171
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4930,7 +4930,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.15
+"appris": 0.151
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5039,7 +5039,8 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 14
+"score": 14,
+"autres_sources": []
 },
 {
 "id": "linkedin-4475228199",
@@ -5320,7 +5321,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.128
+"appris": 0.129
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6383,47 +6384,51 @@
 "linkedin-4504611933": "2026-12-23",
 "linkedin-4504697606": "2026-12-23",
 "indeed-36dcd77a3b35cec9": "2026-12-23",
-"indeed-a81cbaa1474c0b8b": "2026-12-23"
+"indeed-a81cbaa1474c0b8b": "2026-12-23",
+"linkedin-4504930068": "2026-12-23",
+"linkedin-4503851471": "2026-12-23",
+"linkedin-4503838934": "2026-12-23",
+"linkedin-4503841705": "2026-12-23"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-23T17:56"
+"at": "2026-12-23T22:52"
 },
 "Linkedin": {
 "ok": true,
-"message": "107 offres",
-"n": 107,
-"at": "2026-12-23T18:01"
+"message": "85 offres",
+"n": 85,
+"at": "2026-12-23T22:54"
 },
 "Indeed": {
 "ok": true,
 "message": "25 offres",
 "n": 25,
-"at": "2026-12-23T18:02"
+"at": "2026-12-23T22:55"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-23T18:03"
+"at": "2026-12-23T22:56"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-23T18:03"
+"at": "2026-12-23T22:56"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-23T18:03"
+"at": "2026-12-23T22:56"
 }
 },
-"updated": "2026-12-23T17:56:02+00:00",
+"updated": "2026-12-23T22:51:43+00:00",
 "apprentissage": {
 "n_avis": 54,
 "n_pos": 17,
@@ -6432,6 +6437,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-23T17:56:02+00:00",
-"last_added": 2
+"last_collect": "2026-12-23T22:51:43+00:00",
+"last_added": 0
 }
