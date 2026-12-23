@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.873
+"appris": 0.876
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -49,7 +49,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.857
+"appris": 0.86
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -86,7 +86,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.846
+"appris": 0.85
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "juin",
@@ -117,7 +117,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.837
+"appris": 0.842
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -150,7 +150,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.818
+"appris": 0.823
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -188,7 +188,7 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.777
+"appris": 0.781
 },
 "duree_txt": "",
 "debut_txt": "janvier",
@@ -219,7 +219,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.783
+"appris": 0.788
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -227,7 +227,7 @@
 "adv",
 "administration des ventes"
 ],
-"score": 74
+"score": 75
 },
 {
 "id": "linkedin-4502535648",
@@ -254,7 +254,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.684
+"appris": 0.691
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -263,7 +263,7 @@
 "logistique",
 "flux"
 ],
-"score": 72
+"score": 73
 },
 {
 "id": "indeed-95e9ba7669f0c337",
@@ -284,7 +284,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.711
+"appris": 0.716
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -320,7 +320,7 @@
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.74
+"appris": 0.747
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -330,7 +330,7 @@
 "flux",
 "planning"
 ],
-"score": 68,
+"score": 69,
 "autres_sources": [
 {
 "source": "indeed",
@@ -357,7 +357,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.561
+"appris": 0.567
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -387,7 +387,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.508
+"appris": 0.51
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -415,7 +415,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.606
+"appris": 0.611
 },
 "duree_txt": "4 mois",
 "debut_txt": "juin",
@@ -450,7 +450,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.425
+"appris": 0.43
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -460,7 +460,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 58
+"score": 59
 },
 {
 "id": "linkedin-4485786317",
@@ -481,7 +481,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.616
+"appris": 0.621
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -489,7 +489,7 @@
 "operations",
 "opérations"
 ],
-"score": 57
+"score": 58
 },
 {
 "id": "linkedin-4482103218",
@@ -510,7 +510,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.347
+"appris": 0.348
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -538,7 +538,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.449
+"appris": 0.455
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -546,7 +546,7 @@
 "développement commercial",
 "commercial"
 ],
-"score": 50
+"score": 51
 },
 {
 "id": "indeed-651d6b14e2d028a2",
@@ -567,7 +567,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.655
+"appris": 0.66
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -593,7 +593,7 @@
 "titre": 1.0,
 "debut": 0.45,
 "duree": 0.6,
-"appris": 0.438
+"appris": 0.441
 },
 "duree_txt": "",
 "debut_txt": "dès que possible",
@@ -622,7 +622,7 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.306
+"appris": 0.307
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -650,7 +650,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.536
+"appris": 0.541
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -658,7 +658,7 @@
 "approvisionnements",
 "flux"
 ],
-"score": 47
+"score": 48
 },
 {
 "id": "linkedin-4504301311",
@@ -679,7 +679,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.529
+"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -708,7 +708,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.431
+"appris": 0.434
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -737,7 +737,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.594
+"appris": 0.597
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -763,7 +763,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.42
+"appris": 0.425
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -791,7 +791,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.495
+"appris": 0.502
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -801,34 +801,6 @@
 "vente"
 ],
 "score": 46
-},
-{
-"id": "linkedin-4496630526",
-"source": "linkedin",
-"title": "Stage Finance Business Partner H/F",
-"company": "Olyos Group",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496630526",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\nAvantages :\n  \n  \n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes principales missions :**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses de ROI / recommandations d'améliorations :**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis :**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton profil :**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le grand plus :**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "98811b1d8e6fecf9",
-"first_seen": "2026-12-01T19:01:41+00:00",
-"parts": {
-"cv": 0.674,
-"domaine": 0.302,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.514
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"commerciale"
-],
-"score": 45
 },
 {
 "id": "linkedin-4494714463",
@@ -849,7 +821,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.384
+"appris": 0.388
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -857,8 +829,36 @@
 "commercial",
 "commerciale"
 ],
-"score": 45,
+"score": 46,
 "autres_sources": []
+},
+{
+"id": "linkedin-4496630526",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "Olyos Group",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496630526",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\nAvantages :\n  \n  \n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes principales missions :**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses de ROI / recommandations d'améliorations :**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis :**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton profil :**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le grand plus :**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "98811b1d8e6fecf9",
+"first_seen": "2026-12-01T19:01:41+00:00",
+"parts": {
+"cv": 0.674,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.518
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 45
 },
 {
 "id": "linkedin-4498098912",
@@ -879,7 +879,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.576
+"appris": 0.58
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -905,7 +905,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.482
+"appris": 0.485
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -934,13 +934,70 @@
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.367
+"appris": 0.37
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "operations",
 "opérations"
+],
+"score": 44
+},
+{
+"id": "linkedin-4496726825",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496726825",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "58f34303b5c1fb4f",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.636,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.499
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 44
+},
+{
+"id": "hellowork-84186048",
+"source": "hellowork",
+"title": "Stagiaire Assistant Transport et Logistique H/F",
+"company": "Banana Moon",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/84186048.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "befd7ae584107f32",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.065,
+"domaine": 0.753,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.379
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique",
+"transport"
 ],
 "score": 44
 },
@@ -963,39 +1020,11 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.531
+"appris": 0.535
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 43
-},
-{
-"id": "linkedin-4496726825",
-"source": "linkedin",
-"title": "Stage Finance Business Partner H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496726825",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "58f34303b5c1fb4f",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.636,
-"domaine": 0.302,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.495
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"commerciale"
-],
 "score": 43
 },
 {
@@ -1017,7 +1046,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.448
+"appris": 0.451
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1027,35 +1056,6 @@
 "flux",
 "développement commercial",
 "commercial"
-],
-"score": 43
-},
-{
-"id": "hellowork-84186048",
-"source": "hellowork",
-"title": "Stagiaire Assistant Transport et Logistique H/F",
-"company": "Banana Moon",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/84186048.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "befd7ae584107f32",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.065,
-"domaine": 0.753,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.375
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique",
-"transport"
 ],
 "score": 43
 },
@@ -1078,7 +1078,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.321
+"appris": 0.323
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -1106,7 +1106,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.391
+"appris": 0.394
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1136,7 +1136,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.39
+"appris": 0.394
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1166,7 +1166,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.393
+"appris": 0.399
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1174,7 +1174,7 @@
 "operations",
 "opérations"
 ],
-"score": 42
+"score": 43
 },
 {
 "id": "indeed-55c56e1dcd21fe50",
@@ -1195,7 +1195,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.475
+"appris": 0.48
 },
 "duree_txt": "6 mois",
 "debut_txt": "avril",
@@ -1224,7 +1224,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.464
+"appris": 0.467
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1253,7 +1253,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.439
+"appris": 0.442
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1282,7 +1282,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.375
+"appris": 0.379
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1310,7 +1310,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.405
+"appris": 0.407
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1339,7 +1339,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.362
+"appris": 0.367
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1367,40 +1367,14 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.4
+"appris": 0.403
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "janvier",
 "mots": [
 "logistique"
 ],
-"score": 38
-},
-{
-"id": "linkedin-4480526788",
-"source": "linkedin",
-"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4480526788",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-11-28",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "35637fff1eaba6ae",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.717,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.45
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 38
+"score": 39
 },
 {
 "id": "linkedin-4505433385",
@@ -1421,14 +1395,14 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.307
+"appris": 0.308
 },
 "duree_txt": "",
 "debut_txt": "décembre",
 "mots": [
 "sales"
 ],
-"score": 38
+"score": 39
 },
 {
 "id": "linkedin-4502418516",
@@ -1449,13 +1423,39 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.471
+"appris": 0.474
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 38,
+"score": 39,
 "autres_sources": []
+},
+{
+"id": "linkedin-4480526788",
+"source": "linkedin",
+"title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4480526788",
+"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Thales Alenia Space Cannes**\n, au sein de la Direction d’ingénierie de la Business Line Telecom, vous rejoindrez les équipes afin de développer des outils à base d’IA.\n  \n  \nAu sein du développement d’un programme satellite, vous les accompagnerez dans la recherche d’efficacité et productivité, en développant des outils innovants.\n  \n  \nDans le cadre de vos missions, vous serez en charge d’accompagner les équipes afin d’optimiser leur efficacité grâce à l’automatisation de tâches grâce à l’IA.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n\n* Evaluation des besoins des équipes d’ingénierie\n\n+ Challenger le besoin\n+ Etablir la balance entre le coût du développement d’outil et le gain escompté\n\n* Développement des outils\n* Déploiement dans les équipes\n* Coordination avec la cellule IA centrale pour industrialisation des outils développés\n\n**Votre profil**\n**Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Informatique et/ou généraliste,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez un intérêt pour les algorithmes IA, l’amélioration des processus et des activités.?\n* Vous avez une aisance dans la manipulation et la présentation de données ?\n* Vous avez une bonne maitrise des outils à base d’IA ?\n* Vous avez de bonnes qualités relationnelles et capacité à interagir avec des interlocuteurs variés ?\n* Votre niveau d’anglais vous permet de lire, écrire et parler avec des termes techniques ?\n\n**Rigueur, fiabilité, bonne capacité d’analyse**\n,\n**autonomie**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\nLe rôle de l’ingénierie est de développer des satellites de télécommunications. Votre rôle est de les aider à le faire plus vite.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre notre équipe d’experts et participer à nos activités innovantes dans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
+"date_posted": "2026-11-28",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "35637fff1eaba6ae",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.717,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.454
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 38
 },
 {
 "id": "indeed-c12707e84870f459",
@@ -1476,7 +1476,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.441
+"appris": 0.443
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1502,7 +1502,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.426
+"appris": 0.43
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1536,7 +1536,7 @@
 "titre": 0.6,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.287
+"appris": 0.284
 },
 "duree_txt": "",
 "debut_txt": "février",
@@ -1564,7 +1564,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.426
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1590,7 +1590,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.425
+"appris": 0.427
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1616,7 +1616,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.412
+"appris": 0.415
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1642,7 +1642,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.476
+"appris": 0.481
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -1668,7 +1668,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.344
+"appris": 0.347
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1697,7 +1697,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.378
+"appris": 0.383
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -1724,7 +1724,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.397
+"appris": 0.399
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1756,7 +1756,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.421
+"appris": 0.424
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1782,7 +1782,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.389
+"appris": 0.39
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1836,7 +1836,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.388
+"appris": 0.39
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1863,7 +1863,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.396
+"appris": 0.402
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1889,7 +1889,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.339
+"appris": 0.341
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1917,7 +1917,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.313
+"appris": 0.318
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1945,13 +1945,45 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.321
+"appris": 0.323
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "trade"
 ],
+"score": 32
+},
+{
+"id": "linkedin-4502533725",
+"source": "linkedin",
+"title": "Stage - Assistant Production (F/H)",
+"company": "Gemmyo",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4502533725",
+"description": "****Présentation générale****\n\nGemmyo est une Maison de joaillerie indépendante qui développe une nouvelle vision du luxe, ancrée dans son époque.\n\nLes créations sont conçues et fabriquées en France à la commande et proposées dans une vaste sélection de pierres et de métaux précieux. La marque se distingue par une expérience client personnalisée, un modèle largement digital, une distribution 100% intégrée, et des prix toujours respectueux.\n\nPlus de la moitié des ventes sont réalisées sur le site internet Gemmyo et le reste à travers les 9 boutiques de la marque, situées à Paris (2 boutiques), Lyon, Aix-en-Provence, Bordeaux, Toulouse, Genève, Bruxelles et Tokyo. La Maison est également présente via une Résidence (boutique éphémère) à Zurich depuis juillet 2024.\n\nLa Maison d’une centaine de collaborateurs est aujourd’hui référente pour une clientèle francophone exigeante.\n\n**Contexte de recrutement**\n\nEntreprise autofinancée et rentable, Gemmyo souhaite accélérer son développement à l’international. Dans cette optique, elle vise à s’entourer de talents qui partagent cette ambition, avec un goût pour le beau, désireux de contribuer dans la durée à la construction d’une grande Maison de joaillerie indépendante.\n\nAujourd’hui, Gemmyo dispose aujourd’hui de solides actifs :\n\n* Une notoriété importante sur ses marchés français, japonais, suisse et belge, et un accueil enthousiaste par ses clients\n* Une équipe structurée autour d’un Directeur Général et de 4 pôles : Marketing, Finance & Digital, Opérations & Retail, Secrétariat Général\n* Une compétence unique dans le domaine du luxe digital\n* Une trésorerie confortable\n\n****Vos missions****\n\nAu sein de notre équipe Production Joaillière, véritable trait d’union entre la Maison et nos ateliers partenaires, vous jouerez un rôle central dans le suivi et la coordination de la production de nos pièces de joaillerie. En lien direct avec les équipes internes (retail, service client, production) et nos artisans, vous contribuerez chaque jour à la fluidité des opérations, au respect des délais et à la qualité irréprochable de nos créations. L’assistant(e) Production rapportera à Chargé de Production.\n\n**Vos principales missions seront :**\n\n* Préparer les commandes destinées aux ateliers et assurer leur envoi\n* Assurer le suivi de production et relancer nos ateliers lorsque nécessaire\n* Réceptionner et traiter les retours SAV\n* Réaliser les opérations de contrôle qualité des bijoux\n* Intégrer les pièces de joaillerie et les pierres précieuses en stock dans l’ERP\n* Coordonner les besoins avec les équipes retail, le service client et les pôles internes\n* Gérer les réapprovisionnements de pierres pour le retail.\n\n****Votre profil****\n\nCe poste s’adresse à une personne rigoureuse, organisée et dotée d’un excellent sens du détail, capable de jongler entre précision opérationnelle et coordination d’équipe, tout en ayant un réel intérêt pour les métiers de la joaillerie et de la production.\n\n* Vous êtes actuellement étudiant.e en bachelor ou master avec la possibilité d'effectuer une stage conventionné de 6 mois à partir du 1er mars 2027\n* À l’aise avec les outils informatiques et les environnements digitaux\n* La connaissance d’un ERP constitue un véritable atout\n* Grande minutie et sens du détail\n* Rigueur et fiabilité dans l’exécution des missions\n* Forte appétence pour le produit et sensibilité à l’univers de la joaillerie\n* Autonomie dans l’organisation du travail et gestion des priorités\n* Esprit d’équipe et aisance dans le travail collaboratif\n\n**Avantages**\n\n* Environnement de travail bienveillant et méritocratique\n* Opportunité de travailler dans une Maison de luxe indépendante à forte croissance Internationale",
+"date_posted": "2026-12-18",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "df7543ab353aa125",
+"first_seen": "2026-12-18T17:45:49+00:00",
+"autres_sources": [
+{
+"source": "indeed",
+"url": "https://fr.indeed.com/viewjob?jk=2b2acdecb6aec7fd"
+}
+],
+"parts": {
+"cv": 0.574,
+"domaine": 0.113,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.327
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [],
 "score": 32
 },
 {
@@ -1979,7 +2011,7 @@
 "titre": 0.0,
 "debut": 0.45,
 "duree": 1.0,
-"appris": 0.307
+"appris": 0.309
 },
 "duree_txt": "6 mois",
 "debut_txt": "dès que possible",
@@ -2008,42 +2040,10 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.388
+"appris": 0.39
 },
 "duree_txt": "",
 "debut_txt": "",
-"mots": [],
-"score": 31
-},
-{
-"id": "linkedin-4502533725",
-"source": "linkedin",
-"title": "Stage - Assistant Production (F/H)",
-"company": "Gemmyo",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4502533725",
-"description": "****Présentation générale****\n\nGemmyo est une Maison de joaillerie indépendante qui développe une nouvelle vision du luxe, ancrée dans son époque.\n\nLes créations sont conçues et fabriquées en France à la commande et proposées dans une vaste sélection de pierres et de métaux précieux. La marque se distingue par une expérience client personnalisée, un modèle largement digital, une distribution 100% intégrée, et des prix toujours respectueux.\n\nPlus de la moitié des ventes sont réalisées sur le site internet Gemmyo et le reste à travers les 9 boutiques de la marque, situées à Paris (2 boutiques), Lyon, Aix-en-Provence, Bordeaux, Toulouse, Genève, Bruxelles et Tokyo. La Maison est également présente via une Résidence (boutique éphémère) à Zurich depuis juillet 2024.\n\nLa Maison d’une centaine de collaborateurs est aujourd’hui référente pour une clientèle francophone exigeante.\n\n**Contexte de recrutement**\n\nEntreprise autofinancée et rentable, Gemmyo souhaite accélérer son développement à l’international. Dans cette optique, elle vise à s’entourer de talents qui partagent cette ambition, avec un goût pour le beau, désireux de contribuer dans la durée à la construction d’une grande Maison de joaillerie indépendante.\n\nAujourd’hui, Gemmyo dispose aujourd’hui de solides actifs :\n\n* Une notoriété importante sur ses marchés français, japonais, suisse et belge, et un accueil enthousiaste par ses clients\n* Une équipe structurée autour d’un Directeur Général et de 4 pôles : Marketing, Finance & Digital, Opérations & Retail, Secrétariat Général\n* Une compétence unique dans le domaine du luxe digital\n* Une trésorerie confortable\n\n****Vos missions****\n\nAu sein de notre équipe Production Joaillière, véritable trait d’union entre la Maison et nos ateliers partenaires, vous jouerez un rôle central dans le suivi et la coordination de la production de nos pièces de joaillerie. En lien direct avec les équipes internes (retail, service client, production) et nos artisans, vous contribuerez chaque jour à la fluidité des opérations, au respect des délais et à la qualité irréprochable de nos créations. L’assistant(e) Production rapportera à Chargé de Production.\n\n**Vos principales missions seront :**\n\n* Préparer les commandes destinées aux ateliers et assurer leur envoi\n* Assurer le suivi de production et relancer nos ateliers lorsque nécessaire\n* Réceptionner et traiter les retours SAV\n* Réaliser les opérations de contrôle qualité des bijoux\n* Intégrer les pièces de joaillerie et les pierres précieuses en stock dans l’ERP\n* Coordonner les besoins avec les équipes retail, le service client et les pôles internes\n* Gérer les réapprovisionnements de pierres pour le retail.\n\n****Votre profil****\n\nCe poste s’adresse à une personne rigoureuse, organisée et dotée d’un excellent sens du détail, capable de jongler entre précision opérationnelle et coordination d’équipe, tout en ayant un réel intérêt pour les métiers de la joaillerie et de la production.\n\n* Vous êtes actuellement étudiant.e en bachelor ou master avec la possibilité d'effectuer une stage conventionné de 6 mois à partir du 1er mars 2027\n* À l’aise avec les outils informatiques et les environnements digitaux\n* La connaissance d’un ERP constitue un véritable atout\n* Grande minutie et sens du détail\n* Rigueur et fiabilité dans l’exécution des missions\n* Forte appétence pour le produit et sensibilité à l’univers de la joaillerie\n* Autonomie dans l’organisation du travail et gestion des priorités\n* Esprit d’équipe et aisance dans le travail collaboratif\n\n**Avantages**\n\n* Environnement de travail bienveillant et méritocratique\n* Opportunité de travailler dans une Maison de luxe indépendante à forte croissance Internationale",
-"date_posted": "2026-12-18",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "df7543ab353aa125",
-"first_seen": "2026-12-18T17:45:49+00:00",
-"autres_sources": [
-{
-"source": "indeed",
-"url": "https://fr.indeed.com/viewjob?jk=2b2acdecb6aec7fd"
-}
-],
-"parts": {
-"cv": 0.574,
-"domaine": 0.113,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.325
-},
-"duree_txt": "6 mois",
-"debut_txt": "mars",
 "mots": [],
 "score": 31
 },
@@ -2066,7 +2066,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.278
+"appris": 0.279
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2095,7 +2095,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.297
+"appris": 0.3
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -2152,7 +2152,7 @@
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.28
+"appris": 0.285
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -2181,11 +2181,66 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.3
+"appris": 0.302
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
 "mots": [
+"commerciale"
+],
+"score": 30
+},
+{
+"id": "linkedin-4498310018",
+"source": "linkedin",
+"title": "INGENIEUR QUALITÉ SYSTÈMES H/F - STAGE",
+"company": "AVANTIS",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4498310018",
+"description": "**À propos de nous**\nC'est en intervenant depuis plus de 20 ans sur des projets majeurs et toujours plus complexes que nous encourageons le dépassement de soi afin de relever les défis techniques de grands donneurs d'ordres dans les secteurs de l'aérospatial, des énergies, de la défense, du naval, du ferroviaire ou encore du sport automobile.\n  \n  \n**AVANTIS**\nrésulte d'une envie profonde de ses créateurs d'être une véritable référence dans le domaine de l'ingénierie mécanique. Nos équipes, composées d'experts passionnés et dévoués sont le moteur de notre entreprise et s'engagent à offrir à nos clients une expérience unique, basée sur la qualité et la fiabilité de notre savoir-faire. En tant qu'acteur important du développement de solutions innovantes, nous accompagnons aujourd'hui les leaders des industries de pointe.\n  \n  \nBâtir une relation durable et garantir la satisfaction de nos clients avec une technologie innovante et une exigence qualité, tels sont les objectifs des 300 collaborateurs du groupe. Ensemble, nous nous efforçons de développer des relations authentiques et durables, fondées sur la confiance, le respect et la transparence.\n  \n  \nDans un monde où les défis sont nombreux et complexes, nous croyons fermement que la capacité à penser de manière créative et à innover est essentielle pour réussir.\n***Rejoindre AVANTIS, c'est la possibilité d'imaginer la conception de solutions innovantes à partir d'une feuille blanche et aboutir à des résultats performants.***\nAujourd'hui, nos 11 sites en France et à l'étranger dont notre usine de fabrication et notre centre R&D nous permettent d'optimiser la conception et la fabrication de structures/pièces mécaniques et de réduire notre impact environnemental en intégrant tous les moyens de production permettant de réaliser les produits de A à Z.\n  \n  \n***Situé en plein cœur de la côte d’Azur, notre site de Grasse (06) intervient auprès de clients dans les secteurs du spatial, du nucléaire, du naval, de l’Offshore autour de projets de conception d’outillages, de machines de tests et de pièces de vol.***\nDans la continuité de notre développement, nous recherchons :\n  \n  \n**Mission**\n**UN INGENIEUR QUALITÉ SYSTÈMES H/F - STAGE**\nRattaché au directeur qualité groupe, vous interviendrez dans le déploiement du système de management de la qualité entre les différents sites du groupe et les partenaires externes.\n  \n  \n**À Ce Titre, Vous Aurez Pour Missions Principales**\n\n* La rédaction, la mise à jour et la formalisation des procédures issues du SMQ groupe en maintenant les exigences normatives et techniques en fonction des certifications ;\n* La mise en œuvre d’indicateurs et d’outils de reporting afin d’assurer le suivi du SMQ ;\n* La préparation et la participation aux audits de qualité et en assurer le suivi des constats et des actions correctives ;\n* Le déploiement et le suivi des plans d’actions auprès des différents services afin d'assurer le retour à la conformité (tableaux de bord, rapports d'audit, préconisations) ;\n* La présentation de plans d’amélioration ;\n* L’accompagnement des équipes opérationnelles dans l’application des procédures et la mise en conformité de leurs pratiques.\n\n**Profil**\nÉtudiant en dernière année\n**de formation supérieure de niveau BAC+5**\n(école d’ingénieurs ou université)\n**dans le domaine de la qualité**\n,\n**en management des organisations ou en génie industriel,**\nvous justifiez d'une première expérience (stage ou alternance) en management de la qualité dans l'industrie aérospatiale, dans la défense ou dans l’industrie nucléaire.\n  \n  \nVous détenez déjà de bonnes connaissances de la\n**norme ISO 9001,**\nen\n**gestion documentaire**\n(procédures, processus, instructions…) ainsi que dans la mise en œuvre d’un système qualité.\n  \n  \n**Un niveau d'anglais B2**\nainsi qu'une bonne maîtrise du\n**Pack Office et d'Excel VBA**\nsont indispensables à ce poste.\n  \n  \nDe nature rigoureuse et organisée, vous savez travailler en autonomie et êtes capable d'assurer un suivi structuré de vos actions engagées. Aussi, vous disposez de bonnes capacités rédactionnelles et d'un excellent esprit d'analyse.\n  \n  \nVotre aisance relationnelle et votre capacité d'écoute vous permettent de communiquer efficacement et de travailler avec les interlocuteurs variés des fonctions transverses de la société.\n  \n  \nEnfin, votre réactivité, votre adaptabilité et votre force de proposition vous permettent d'être persuasif et de prendre des initiatives.\n  \n  \n**Stage conventionné d’une durée de 6 mois**\n**à pourvoir à partir de janvier 2027**\nau sein de notre siège social de\n**Grasse (06).**\nGratification suivant taux minimum légal en vigueur.\n  \n  \nRéférence de l'offre : qwdbg5asw1",
+"date_posted": "2026-12-09",
+"contract": "internship",
+"distance_km": 28.0,
+"fp": "33332ef7335f9697",
+"first_seen": "2026-12-10T07:01:06+00:00",
+"parts": {
+"cv": 0.528,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.334
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [],
+"score": 30
+},
+{
+"id": "linkedin-4503501683",
+"source": "linkedin",
+"title": "Stagiaire Commercial(e) – Call Center Investisseurs h/f - Stage 6 mois",
+"company": "Tokimo",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4503501683",
+"description": "Tokimo est une plateforme de crowdfunding immobilier née d'un constat simple : la formation seule ne suffit pas à faire passer les gens à l'action. Notre mission ? Rendre l'investissement immobilier\n**simple, ludique et accessible à tous**\n, en quelques clics depuis un smartphone, dès 100 €.\n\nFort d'une communauté de dizaines de milliers de personnes formées et d'une image forte sur les réseaux sociaux, Tokimo connecte investisseurs particuliers et professionnels de l'immobilier pour financer des projets concrets.\n\n**Vos missions**\n\nVous intégrez l'équipe commerciale et êtes en première ligne sur l'acquisition et le développement de notre base investisseurs, avec une\n**rémunération variable indexée sur vos résultats**\n.\n\n* **Business development :**\n  prospection téléphonique d'un flux de leads qualifiés et entrants, présentation de nos opérations immobilières et conversion en investisseurs actifs.\n* **Closing :**\n  découverte du profil investisseur, traitement des objections et accompagnement jusqu'à la signature de la première souscription.\n* **Account management :**\n  développement du portefeuille existant, upsell et réinvestissement à chaque nouvelle levée de fonds.\n\n**Profil recherché**\n\n* Étudiant(e) en école de commerce, business school, BTS NDRC / MCO, ou formation en vente / gestion de patrimoine\n* Vous avez\n  **l'âme d'un(e) commercial(e)**\n  : goût du challenge, de la négociation et du résultat\n* Très à l'aise au téléphone, avec une excellente élocution et un vrai sens de la persuasion\n* Résilient(e), persévérant(e) et motivé(e) par les objectifs chiffrés\n* Intérêt pour l'investissement, la finance ou l'immobilier\n* Une première expérience en vente, téléprospection ou relation client est un plus\n\n**Infos pratiques**\n\n* **Démarrage :**\n  janvier 2027\n* **Durée :**\n  stage de 6 mois maximum (convention de stage obligatoire)\n* **Lieu :**\n  Grasse (Côte d'Azur), sur site\n\n**Avantages**\n\n* **Gratification de stage + primes sur performance**\n  : plus vous convertissez, plus vous gagnez\n* Une formation complète à la vente et aux produits d'investissement immobilier\n* L'opportunité de participer au lancement d'un call center et d'évoluer rapidement\n* Une immersion au cœur d'une\n  **fintech immobilière en pleine croissance**\n* Une équipe jeune, ambitieuse et bienveillante, sur la Côte d'Azur\n\nVous avez la fibre commerciale et l'envie de performer ? Rejoignez l'aventure Tokimo et participez à démocratiser l'investissement immobilier en France ! 🚀",
+"date_posted": "2026-12-22",
+"contract": "internship",
+"distance_km": 28.0,
+"fp": "56483238b86505ad",
+"first_seen": "2026-12-22T17:55:03+00:00",
+"parts": {
+"cv": 0.396,
+"domaine": 0.429,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.267
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"flux",
 "commerciale"
 ],
 "score": 30
@@ -2209,33 +2264,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.293
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [],
-"score": 29
-},
-{
-"id": "linkedin-4498310018",
-"source": "linkedin",
-"title": "INGENIEUR QUALITÉ SYSTÈMES H/F - STAGE",
-"company": "AVANTIS",
-"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4498310018",
-"description": "**À propos de nous**\nC'est en intervenant depuis plus de 20 ans sur des projets majeurs et toujours plus complexes que nous encourageons le dépassement de soi afin de relever les défis techniques de grands donneurs d'ordres dans les secteurs de l'aérospatial, des énergies, de la défense, du naval, du ferroviaire ou encore du sport automobile.\n  \n  \n**AVANTIS**\nrésulte d'une envie profonde de ses créateurs d'être une véritable référence dans le domaine de l'ingénierie mécanique. Nos équipes, composées d'experts passionnés et dévoués sont le moteur de notre entreprise et s'engagent à offrir à nos clients une expérience unique, basée sur la qualité et la fiabilité de notre savoir-faire. En tant qu'acteur important du développement de solutions innovantes, nous accompagnons aujourd'hui les leaders des industries de pointe.\n  \n  \nBâtir une relation durable et garantir la satisfaction de nos clients avec une technologie innovante et une exigence qualité, tels sont les objectifs des 300 collaborateurs du groupe. Ensemble, nous nous efforçons de développer des relations authentiques et durables, fondées sur la confiance, le respect et la transparence.\n  \n  \nDans un monde où les défis sont nombreux et complexes, nous croyons fermement que la capacité à penser de manière créative et à innover est essentielle pour réussir.\n***Rejoindre AVANTIS, c'est la possibilité d'imaginer la conception de solutions innovantes à partir d'une feuille blanche et aboutir à des résultats performants.***\nAujourd'hui, nos 11 sites en France et à l'étranger dont notre usine de fabrication et notre centre R&D nous permettent d'optimiser la conception et la fabrication de structures/pièces mécaniques et de réduire notre impact environnemental en intégrant tous les moyens de production permettant de réaliser les produits de A à Z.\n  \n  \n***Situé en plein cœur de la côte d’Azur, notre site de Grasse (06) intervient auprès de clients dans les secteurs du spatial, du nucléaire, du naval, de l’Offshore autour de projets de conception d’outillages, de machines de tests et de pièces de vol.***\nDans la continuité de notre développement, nous recherchons :\n  \n  \n**Mission**\n**UN INGENIEUR QUALITÉ SYSTÈMES H/F - STAGE**\nRattaché au directeur qualité groupe, vous interviendrez dans le déploiement du système de management de la qualité entre les différents sites du groupe et les partenaires externes.\n  \n  \n**À Ce Titre, Vous Aurez Pour Missions Principales**\n\n* La rédaction, la mise à jour et la formalisation des procédures issues du SMQ groupe en maintenant les exigences normatives et techniques en fonction des certifications ;\n* La mise en œuvre d’indicateurs et d’outils de reporting afin d’assurer le suivi du SMQ ;\n* La préparation et la participation aux audits de qualité et en assurer le suivi des constats et des actions correctives ;\n* Le déploiement et le suivi des plans d’actions auprès des différents services afin d'assurer le retour à la conformité (tableaux de bord, rapports d'audit, préconisations) ;\n* La présentation de plans d’amélioration ;\n* L’accompagnement des équipes opérationnelles dans l’application des procédures et la mise en conformité de leurs pratiques.\n\n**Profil**\nÉtudiant en dernière année\n**de formation supérieure de niveau BAC+5**\n(école d’ingénieurs ou université)\n**dans le domaine de la qualité**\n,\n**en management des organisations ou en génie industriel,**\nvous justifiez d'une première expérience (stage ou alternance) en management de la qualité dans l'industrie aérospatiale, dans la défense ou dans l’industrie nucléaire.\n  \n  \nVous détenez déjà de bonnes connaissances de la\n**norme ISO 9001,**\nen\n**gestion documentaire**\n(procédures, processus, instructions…) ainsi que dans la mise en œuvre d’un système qualité.\n  \n  \n**Un niveau d'anglais B2**\nainsi qu'une bonne maîtrise du\n**Pack Office et d'Excel VBA**\nsont indispensables à ce poste.\n  \n  \nDe nature rigoureuse et organisée, vous savez travailler en autonomie et êtes capable d'assurer un suivi structuré de vos actions engagées. Aussi, vous disposez de bonnes capacités rédactionnelles et d'un excellent esprit d'analyse.\n  \n  \nVotre aisance relationnelle et votre capacité d'écoute vous permettent de communiquer efficacement et de travailler avec les interlocuteurs variés des fonctions transverses de la société.\n  \n  \nEnfin, votre réactivité, votre adaptabilité et votre force de proposition vous permettent d'être persuasif et de prendre des initiatives.\n  \n  \n**Stage conventionné d’une durée de 6 mois**\n**à pourvoir à partir de janvier 2027**\nau sein de notre siège social de\n**Grasse (06).**\nGratification suivant taux minimum légal en vigueur.\n  \n  \nRéférence de l'offre : qwdbg5asw1",
-"date_posted": "2026-12-09",
-"contract": "internship",
-"distance_km": 28.0,
-"fp": "33332ef7335f9697",
-"first_seen": "2026-12-10T07:01:06+00:00",
-"parts": {
-"cv": 0.528,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.33
+"appris": 0.295
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2261,7 +2290,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.269
+"appris": 0.27
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2296,41 +2325,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.297
+"appris": 0.299
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
 "mots": [
 "commercial"
-],
-"score": 29
-},
-{
-"id": "linkedin-4503501683",
-"source": "linkedin",
-"title": "Stagiaire Commercial(e) – Call Center Investisseurs h/f - Stage 6 mois",
-"company": "Tokimo",
-"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4503501683",
-"description": "Tokimo est une plateforme de crowdfunding immobilier née d'un constat simple : la formation seule ne suffit pas à faire passer les gens à l'action. Notre mission ? Rendre l'investissement immobilier\n**simple, ludique et accessible à tous**\n, en quelques clics depuis un smartphone, dès 100 €.\n\nFort d'une communauté de dizaines de milliers de personnes formées et d'une image forte sur les réseaux sociaux, Tokimo connecte investisseurs particuliers et professionnels de l'immobilier pour financer des projets concrets.\n\n**Vos missions**\n\nVous intégrez l'équipe commerciale et êtes en première ligne sur l'acquisition et le développement de notre base investisseurs, avec une\n**rémunération variable indexée sur vos résultats**\n.\n\n* **Business development :**\n  prospection téléphonique d'un flux de leads qualifiés et entrants, présentation de nos opérations immobilières et conversion en investisseurs actifs.\n* **Closing :**\n  découverte du profil investisseur, traitement des objections et accompagnement jusqu'à la signature de la première souscription.\n* **Account management :**\n  développement du portefeuille existant, upsell et réinvestissement à chaque nouvelle levée de fonds.\n\n**Profil recherché**\n\n* Étudiant(e) en école de commerce, business school, BTS NDRC / MCO, ou formation en vente / gestion de patrimoine\n* Vous avez\n  **l'âme d'un(e) commercial(e)**\n  : goût du challenge, de la négociation et du résultat\n* Très à l'aise au téléphone, avec une excellente élocution et un vrai sens de la persuasion\n* Résilient(e), persévérant(e) et motivé(e) par les objectifs chiffrés\n* Intérêt pour l'investissement, la finance ou l'immobilier\n* Une première expérience en vente, téléprospection ou relation client est un plus\n\n**Infos pratiques**\n\n* **Démarrage :**\n  janvier 2027\n* **Durée :**\n  stage de 6 mois maximum (convention de stage obligatoire)\n* **Lieu :**\n  Grasse (Côte d'Azur), sur site\n\n**Avantages**\n\n* **Gratification de stage + primes sur performance**\n  : plus vous convertissez, plus vous gagnez\n* Une formation complète à la vente et aux produits d'investissement immobilier\n* L'opportunité de participer au lancement d'un call center et d'évoluer rapidement\n* Une immersion au cœur d'une\n  **fintech immobilière en pleine croissance**\n* Une équipe jeune, ambitieuse et bienveillante, sur la Côte d'Azur\n\nVous avez la fibre commerciale et l'envie de performer ? Rejoignez l'aventure Tokimo et participez à démocratiser l'investissement immobilier en France ! 🚀",
-"date_posted": "2026-12-22",
-"contract": "internship",
-"distance_km": 28.0,
-"fp": "56483238b86505ad",
-"first_seen": "2026-12-22T17:55:03+00:00",
-"parts": {
-"cv": 0.396,
-"domaine": 0.429,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.263
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"flux",
-"commerciale"
 ],
 "score": 29
 },
@@ -2382,7 +2382,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.331
+"appris": 0.333
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2408,7 +2408,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.206
+"appris": 0.208
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2437,7 +2437,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.264
+"appris": 0.266
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -2445,7 +2445,59 @@
 "score": 29
 },
 {
-"id": "linkedin-4502446084",
+"id": "linkedin-4502875798",
+"source": "linkedin",
+"title": "Assistant(e) Marketing - Stagiaire - H/F",
+"company": "Micromania",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4502875798",
+"description": "Lancé il y a 40 ans, Micromania s'est vite imposé comme le leader dans la distribution des jeux vidéo en France. 2017 marque le début d'une nouvelle et grande aventure. Nous partons à la conquête d'un marché plus large dépassant le jeu vidéo : l'univers de la Pop Culture, avec l'ambition d'en devenir le numéro 1.\n  \n  \nEt pour mener à bien ce projet, nous transformons l'entreprise au service d'une nouvelle vision : libérer le pouvoir de l'imagination !Parce qu'il n'y a pas d'âge pour enfiler un masque de Spiderman, brandir un sabre laser ou affronter démons et dragons, aujourd'hui tous les fans de la Pop Culture ont enfin l'enseigne qui leur permet de vivre pleinement leurs passions.\n  \n  \n1200 collaborateurs, plus de 300 magasins, un site e-commerce, une appli mobile, 10000 références de produits issus des plus grandes licences (Star Wars, Marvel, Nintendo....), 3.4 millions de clients actifs et une communauté qui ne cesse de croître. Notre culture entrepreneuriale focalisée autour de l'action et des résultats, l'encadrement terrain structuré, la performance et la réactivité de notre logistique, ainsi que notre forte présence dans le e-commerce et le digital, sont autant d'atouts que nous cultivons chaque instant.\n  \n  \nMais notre vraie force, c'est d'être proche de nos clients, de partager leurs passions et d'avoir la volonté de répondre à leurs attentes les plus folles en matière de jeux vidéo et de Pop Culture.\n  \n  \nTous nos emplois sont ouverts aux personnes en situation de handicap, quel que soit le type de contrat et quel que soit le type de handicap, sous réserve que le candidat possède les compétences, le savoir-être et les aptitudes requis pour le poste.\n  \n  \n**Le Poste**\nRattaché(e) aux Responsables Marketing, vous participerez aux temps forts de l’enseigne (lancements de jeux, nouvelles extensions TCG, soldes, opérations commerciales…) et aurez pour principales missions :\n  \n  \n\n* Participer à la planification et à la création des supports de communication (print, digital, vidéo, réseaux sociaux) ;\n* Concevoir des outils d’aide à la vente pour le réseau de magasins (newsletters, présentations de lancement, fiches produits) ;\n* Réaliser les reportings et bilans de campagnes à destination des éditeurs et ayants droit ;\n* Coordonner et suivre les animations en magasin (reporting, contenus photo et vidéo).\n\n**Profil Recherché**\n**Formation :**\nM1 / M2 en école de commerce ou à l’université, spécialisation Marketing\n  \n  \n**Expérience :**\nune première expérience en marketing ou en communication (stage, alternance, projet associatif) est un plus\n  \n  \n**Compétences Recherchées**\n\n* Forte appétence pour le jeu vidéo, le TCG et la pop culture : vous suivez les sorties et savez ce qui fait réagir les fans ;\n* Intérêt prononcé pour le marketing et la créativité ;\n* Capacité à gérer des projets en autonomie, avec proactivité et rigueur ;\n* Bonnes capacités d’analyse et de synthèse ;\n* Très bonne maîtrise de la communication écrite et orale, orthographe irréprochable ;\n* Sens relationnel, pour travailler avec de nombreux services et collaborateurs.\n\n**Outils Informatiques**\n\n* Maîtrise du pack Microsoft Office, en particulier PowerPoint et Excel ;\n* Pratique des outils d’IA générative (rédaction, visuels, synthèse) ;\n* Appréciés : Canva, Suite Adobe (Photoshop, Premiere Pro) ou CapCut.\n\n**Informations pratiques**\n**Lieu :**\nsiège social de l’entreprise, Valbonne / Sophia-Antipolis (06)\n  \n  \n**Durée :**\n6 mois, à partir de début mars 2027\n  \n  \n**Recrutement :**\nentretiens au siège social ou en visioconférence\n  \n  \n**Pour postuler**\nEnvoyez votre CV, accompagné d’une lettre de motivation qui mettra en avant, en quelques lignes, votre dernier coup de cœur jeu vidéo ou pop culture (et d’un portfolio si vous en avez un).",
+"date_posted": "2026-12-21",
+"contract": "fulltime",
+"distance_km": 21.8,
+"fp": "56ae3e74f4cf6ebd",
+"first_seen": "2026-12-21T17:53:36+00:00",
+"parts": {
+"cv": 0.705,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.254
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [],
+"score": 29
+},
+{
+"id": "indeed-4f505204ca1963e3",
+"source": "indeed",
+"title": "Stage Communication Corporate & Digitale (H/F)",
+"company": "Virbac",
+"location": "Carros, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-30",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "925289b68011c663",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.419,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.369
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 29
+},
+{
+"id": "linkedin-4478151481",
 "source": "linkedin",
 "title": "Stage – Data analyst – Pilotage des activités Services – F/H",
 "company": "Schneider Electric",
@@ -2471,30 +2523,30 @@
 "score": 29
 },
 {
-"id": "linkedin-4502875798",
+"id": "linkedin-4502446084",
 "source": "linkedin",
-"title": "Assistant(e) Marketing - Stagiaire - H/F",
-"company": "Micromania",
-"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4502875798",
-"description": "Lancé il y a 40 ans, Micromania s'est vite imposé comme le leader dans la distribution des jeux vidéo en France. 2017 marque le début d'une nouvelle et grande aventure. Nous partons à la conquête d'un marché plus large dépassant le jeu vidéo : l'univers de la Pop Culture, avec l'ambition d'en devenir le numéro 1.\n  \n  \nEt pour mener à bien ce projet, nous transformons l'entreprise au service d'une nouvelle vision : libérer le pouvoir de l'imagination !Parce qu'il n'y a pas d'âge pour enfiler un masque de Spiderman, brandir un sabre laser ou affronter démons et dragons, aujourd'hui tous les fans de la Pop Culture ont enfin l'enseigne qui leur permet de vivre pleinement leurs passions.\n  \n  \n1200 collaborateurs, plus de 300 magasins, un site e-commerce, une appli mobile, 10000 références de produits issus des plus grandes licences (Star Wars, Marvel, Nintendo....), 3.4 millions de clients actifs et une communauté qui ne cesse de croître. Notre culture entrepreneuriale focalisée autour de l'action et des résultats, l'encadrement terrain structuré, la performance et la réactivité de notre logistique, ainsi que notre forte présence dans le e-commerce et le digital, sont autant d'atouts que nous cultivons chaque instant.\n  \n  \nMais notre vraie force, c'est d'être proche de nos clients, de partager leurs passions et d'avoir la volonté de répondre à leurs attentes les plus folles en matière de jeux vidéo et de Pop Culture.\n  \n  \nTous nos emplois sont ouverts aux personnes en situation de handicap, quel que soit le type de contrat et quel que soit le type de handicap, sous réserve que le candidat possède les compétences, le savoir-être et les aptitudes requis pour le poste.\n  \n  \n**Le Poste**\nRattaché(e) aux Responsables Marketing, vous participerez aux temps forts de l’enseigne (lancements de jeux, nouvelles extensions TCG, soldes, opérations commerciales…) et aurez pour principales missions :\n  \n  \n\n* Participer à la planification et à la création des supports de communication (print, digital, vidéo, réseaux sociaux) ;\n* Concevoir des outils d’aide à la vente pour le réseau de magasins (newsletters, présentations de lancement, fiches produits) ;\n* Réaliser les reportings et bilans de campagnes à destination des éditeurs et ayants droit ;\n* Coordonner et suivre les animations en magasin (reporting, contenus photo et vidéo).\n\n**Profil Recherché**\n**Formation :**\nM1 / M2 en école de commerce ou à l’université, spécialisation Marketing\n  \n  \n**Expérience :**\nune première expérience en marketing ou en communication (stage, alternance, projet associatif) est un plus\n  \n  \n**Compétences Recherchées**\n\n* Forte appétence pour le jeu vidéo, le TCG et la pop culture : vous suivez les sorties et savez ce qui fait réagir les fans ;\n* Intérêt prononcé pour le marketing et la créativité ;\n* Capacité à gérer des projets en autonomie, avec proactivité et rigueur ;\n* Bonnes capacités d’analyse et de synthèse ;\n* Très bonne maîtrise de la communication écrite et orale, orthographe irréprochable ;\n* Sens relationnel, pour travailler avec de nombreux services et collaborateurs.\n\n**Outils Informatiques**\n\n* Maîtrise du pack Microsoft Office, en particulier PowerPoint et Excel ;\n* Pratique des outils d’IA générative (rédaction, visuels, synthèse) ;\n* Appréciés : Canva, Suite Adobe (Photoshop, Premiere Pro) ou CapCut.\n\n**Informations pratiques**\n**Lieu :**\nsiège social de l’entreprise, Valbonne / Sophia-Antipolis (06)\n  \n  \n**Durée :**\n6 mois, à partir de début mars 2027\n  \n  \n**Recrutement :**\nentretiens au siège social ou en visioconférence\n  \n  \n**Pour postuler**\nEnvoyez votre CV, accompagné d’une lettre de motivation qui mettra en avant, en quelques lignes, votre dernier coup de cœur jeu vidéo ou pop culture (et d’un portfolio si vous en avez un).",
-"date_posted": "2026-12-21",
-"contract": "fulltime",
-"distance_km": 21.8,
-"fp": "56ae3e74f4cf6ebd",
-"first_seen": "2026-12-21T17:53:36+00:00",
+"title": "Stage – Data analyst – Pilotage des activités Services – F/H",
+"company": "Schneider Electric",
+"location": "Carros, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4502446084",
+"description": "",
+"date_posted": "2026-12-17",
+"contract": "",
+"distance_km": 11.4,
+"fp": "2e1fbc0265f4cdac",
+"first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.705,
-"domaine": 0.181,
+"cv": 0.84,
+"domaine": 0.0,
 "titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.252
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.325
 },
-"duree_txt": "6 mois",
-"debut_txt": "mars",
+"duree_txt": "",
+"debut_txt": "",
 "mots": [],
-"score": 29
+"score": 28
 },
 {
 "id": "linkedin-4504143506",
@@ -2515,65 +2567,13 @@
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.302
+"appris": 0.303
 },
 "duree_txt": "6 mois",
 "debut_txt": "mai",
 "mots": [
 "logistique"
 ],
-"score": 28
-},
-{
-"id": "indeed-4f505204ca1963e3",
-"source": "indeed",
-"title": "Stage Communication Corporate & Digitale (H/F)",
-"company": "Virbac",
-"location": "Carros, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-30",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "925289b68011c663",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.419,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.365
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 28
-},
-{
-"id": "linkedin-4478151481",
-"source": "linkedin",
-"title": "Stage – Data analyst – Pilotage des activités Services – F/H",
-"company": "Schneider Electric",
-"location": "Carros, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4502446084",
-"description": "",
-"date_posted": "2026-12-17",
-"contract": "",
-"distance_km": 11.4,
-"fp": "2e1fbc0265f4cdac",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.84,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.324
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
 "score": 28
 },
 {
@@ -2595,7 +2595,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.329
+"appris": 0.333
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2621,7 +2621,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.353
+"appris": 0.354
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2647,7 +2647,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.336
+"appris": 0.337
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2673,7 +2673,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.259
+"appris": 0.261
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2701,7 +2701,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.197
+"appris": 0.196
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2729,7 +2729,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.312
+"appris": 0.314
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2755,7 +2755,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.321
+"appris": 0.323
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2781,7 +2781,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.293
+"appris": 0.294
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -2809,7 +2809,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.272
+"appris": 0.275
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2835,7 +2835,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.242
+"appris": 0.244
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -2868,7 +2868,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.215
+"appris": 0.214
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2896,42 +2896,13 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.213
+"appris": 0.214
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [],
 "score": 26,
 "autres_sources": []
-},
-{
-"id": "indeed-5a8ab3317f127972",
-"source": "indeed",
-"title": "Stage – Bras droit Yacht Broker (H/F)",
-"company": "Bedboat",
-"location": "Antibes, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=5a8ab3317f127972",
-"description": "Lieu : Antibes (sur site) · Contrat : convention de stage, 4 à 5 mois · Période : avril à fin août 2027\n\nÀ propos de The Yacht Bliss\n\nThe Yacht Bliss est une agence de charter et de gestion de flotte de bateaux qui redéfinit l'expérience nautique sur la Côte d'Azur, avec une équipe jeune et dynamique, et des process digitalisés. Notre mission est simple : créer des moments d'exception. Nous proposons des locations à la journée et des séjours sur mesure, à bord de superbes unités de 50 pieds à 25 mètres. Bien plus qu'une simple location de bateau, nous offrons une multitude de services pour faire vivre à nos clients des sorties en mer inoubliables.\n\nPour accélérer notre croissance cette saison, nous cherchons une fibre commerciale redoutable pour seconder directement notre responsable commercial.\n\nTa mission\n\nEn tant que bras droit sales, tu as un impact direct sur le chiffre d'affaires de la saison. Au bureau, tu travailles main dans la main avec le responsable commercial, ton tuteur, et tu gagnes en autonomie au fil du stage.\n\n- Gestion commerciale : traitement des demandes de réservation, devis personnalisés sur mesure et closing des ventes.\n\n- Click&Boat et OTA : gestion et optimisation des ventes sur Click&Boat et des autres plateformes de location.\n\n- Onboarding et upsells : appel des clients après la réservation pour valider la logistique et proposer nos services additionnels (catering, transferts, Seabob, extras).\n\n- Développement de partenariats : démarchage et mise en place de partenariats pour enrichir notre offre (hôtels de luxe, location de Seabob, conciergeries).\n\nTon projet de stage\n\nConstruire notre kit de vente : réponses types, modèles de devis et script d'appel d'onboarding, puis mesurer ce qu'ils changent sur le taux de conversion et le panier moyen.\n\nCe que tu vas apprendre\n\nUn cycle de vente complet dans le yachting haut de gamme, la gestion d'une marketplace, la négociation et le pilotage par indicateurs.\n\nProfil recherché\n\n- Étudiant en école de commerce, BTS NDRC ou MCO, licence ou master tourisme.\n\n- Tu as un vrai sens du contact et tu es à l'aise à l'oral.\n\n- Tu as le goût du challenge et tu aimes atteindre tes objectifs.\n\n- Tu aimes travailler en équipe, tout en sachant être autonome.\n\n- Tu maîtrises l'anglais conversationnel et professionnel, un impératif pour notre clientèle internationale.\n\n- Tu as un petit grain de folie, beaucoup de bonne humeur et l'envie d'apprendre vite.\n\nPour postuler\n\nPostule directement sur Indeed ou envoie ton CV, tes dates de stage et quelques lignes sur toi à luke@theyachtbliss.com.\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-17",
-"contract": "internship",
-"distance_km": 17.8,
-"fp": "25d691256deda8b8",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.489,
-"domaine": 0.405,
-"titre": 0.0,
-"debut": 0.6,
-"duree": 1.0,
-"appris": 0.205
-},
-"duree_txt": "4 à 5 mois",
-"debut_txt": "avril",
-"mots": [
-"logistique",
-"commerciale"
-],
-"score": 25
 },
 {
 "id": "linkedin-4475218579",
@@ -2952,12 +2923,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.278
+"appris": 0.28
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 25,
+"score": 26,
 "autres_sources": [
 {
 "source": "indeed",
@@ -2984,12 +2955,41 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.216
+"appris": 0.217
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "commercial",
+"commerciale"
+],
+"score": 26
+},
+{
+"id": "indeed-5a8ab3317f127972",
+"source": "indeed",
+"title": "Stage – Bras droit Yacht Broker (H/F)",
+"company": "Bedboat",
+"location": "Antibes, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=5a8ab3317f127972",
+"description": "Lieu : Antibes (sur site) · Contrat : convention de stage, 4 à 5 mois · Période : avril à fin août 2027\n\nÀ propos de The Yacht Bliss\n\nThe Yacht Bliss est une agence de charter et de gestion de flotte de bateaux qui redéfinit l'expérience nautique sur la Côte d'Azur, avec une équipe jeune et dynamique, et des process digitalisés. Notre mission est simple : créer des moments d'exception. Nous proposons des locations à la journée et des séjours sur mesure, à bord de superbes unités de 50 pieds à 25 mètres. Bien plus qu'une simple location de bateau, nous offrons une multitude de services pour faire vivre à nos clients des sorties en mer inoubliables.\n\nPour accélérer notre croissance cette saison, nous cherchons une fibre commerciale redoutable pour seconder directement notre responsable commercial.\n\nTa mission\n\nEn tant que bras droit sales, tu as un impact direct sur le chiffre d'affaires de la saison. Au bureau, tu travailles main dans la main avec le responsable commercial, ton tuteur, et tu gagnes en autonomie au fil du stage.\n\n- Gestion commerciale : traitement des demandes de réservation, devis personnalisés sur mesure et closing des ventes.\n\n- Click&Boat et OTA : gestion et optimisation des ventes sur Click&Boat et des autres plateformes de location.\n\n- Onboarding et upsells : appel des clients après la réservation pour valider la logistique et proposer nos services additionnels (catering, transferts, Seabob, extras).\n\n- Développement de partenariats : démarchage et mise en place de partenariats pour enrichir notre offre (hôtels de luxe, location de Seabob, conciergeries).\n\nTon projet de stage\n\nConstruire notre kit de vente : réponses types, modèles de devis et script d'appel d'onboarding, puis mesurer ce qu'ils changent sur le taux de conversion et le panier moyen.\n\nCe que tu vas apprendre\n\nUn cycle de vente complet dans le yachting haut de gamme, la gestion d'une marketplace, la négociation et le pilotage par indicateurs.\n\nProfil recherché\n\n- Étudiant en école de commerce, BTS NDRC ou MCO, licence ou master tourisme.\n\n- Tu as un vrai sens du contact et tu es à l'aise à l'oral.\n\n- Tu as le goût du challenge et tu aimes atteindre tes objectifs.\n\n- Tu aimes travailler en équipe, tout en sachant être autonome.\n\n- Tu maîtrises l'anglais conversationnel et professionnel, un impératif pour notre clientèle internationale.\n\n- Tu as un petit grain de folie, beaucoup de bonne humeur et l'envie d'apprendre vite.\n\nPour postuler\n\nPostule directement sur Indeed ou envoie ton CV, tes dates de stage et quelques lignes sur toi à luke@theyachtbliss.com.\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-17",
+"contract": "internship",
+"distance_km": 17.8,
+"fp": "25d691256deda8b8",
+"first_seen": "2026-12-17T17:48:51+00:00",
+"parts": {
+"cv": 0.489,
+"domaine": 0.405,
+"titre": 0.0,
+"debut": 0.6,
+"duree": 1.0,
+"appris": 0.207
+},
+"duree_txt": "4 à 5 mois",
+"debut_txt": "avril",
+"mots": [
+"logistique",
 "commerciale"
 ],
 "score": 25
@@ -3013,7 +3013,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.302
+"appris": 0.304
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3039,7 +3039,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.236
+"appris": 0.235
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -3065,7 +3065,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.288
+"appris": 0.29
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -3091,7 +3091,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.182
+"appris": 0.18
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3103,7 +3103,7 @@
 "approvisionneur",
 "commercial"
 ],
-"score": 25
+"score": 24
 },
 {
 "id": "linkedin-4503206963",
@@ -3124,7 +3124,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.223
+"appris": 0.221
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -3150,7 +3150,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.255
+"appris": 0.257
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -3176,7 +3176,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.266
+"appris": 0.267
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3228,7 +3228,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.209
+"appris": 0.208
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3254,7 +3254,7 @@
 "titre": 0.6,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.168
+"appris": 0.166
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -3282,7 +3282,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.268
+"appris": 0.269
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3308,7 +3308,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.196
+"appris": 0.197
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3336,7 +3336,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.186
+"appris": 0.185
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -3362,7 +3362,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.222
+"appris": 0.219
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -3445,7 +3445,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.266
+"appris": 0.264
 },
 "duree_txt": "",
 "debut_txt": "août",
@@ -3477,7 +3477,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.236
+"appris": 0.237
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3503,7 +3503,7 @@
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.214
+"appris": 0.216
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -3529,7 +3529,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.248
+"appris": 0.249
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3555,7 +3555,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.184
+"appris": 0.185
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -3587,7 +3587,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.196
+"appris": 0.195
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3616,7 +3616,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.232
+"appris": 0.233
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3668,12 +3668,40 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.207
+"appris": 0.206
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
 "mots": [
 "vente"
+],
+"score": 22
+},
+{
+"id": "linkedin-4501720537",
+"source": "linkedin",
+"title": "Service Civique : Nice -  Participe à une ressourcerie engagée contre les violences conjugales",
+"company": "TrouveTaMission.gouv.fr",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4501720537",
+"description": "Mission de service civique proposée par Unis-Cité.\n  \n  \n**EN QUELQUES MOTS**\nUne Voix pour Elles est une association qui apporte une aide matérielle et logistique aux femmes victimes de violences conjugales en région Sud : déménagements d’urgence, kits de première nécessité et rééquipement.\n  \n  \n**VOTRE MISSION DE SERVICE CIVIQUE**\n**Objectifs**\nPromouvoir l'égalité et lutter contre les violences.\n  \n  \n**Actions**\nActions\n  \n  \n\n* Participer à la coordination et à la gestion de la ressourcerie\n* Participer à la préparation et à la livraison des kits de première urgence (produits d'hygiène, alimentaire..)\n* Etre un appui à l'organisation et à l'animation de collectes de produits d'hygiène ou alimentaires\n* Soutenir les interventions d'aide au déménagement pour personnes victimes de violences conjugales\n* Participer aux temps forts de l'antenne (rencontres bénévoles, temps festifs, tenue de stands ou ateliers)\n\nEtre disponible 4 jours/ semaine\n  \n  \n**VOTRE ENVIRONNEMENT**\n**Formations obligatoires proposées**\n1 Formation PSC1 à réaliser pendant le Service civique 2 Formations Civiques et Citoyennes à suivre pendant le service civique 1 JMR /mois\n  \n  \n**Conditions d'éligibilité**\n**Pour Postuler à Un Service Civique, Vous Devez Obligatoirement**\n\n* Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap)\n* Être ressortissant français, UE (ou hors UE avec titre de séjour valide)\n\n**L'indemnité mensuelle s'élève à 619,83 € nets**\n(non imposable), avec une majoration possible selon votre situation.\n  \n  \nLe Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+"date_posted": "2026-12-19",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "d69a5b949ce8dd07",
+"first_seen": "2026-12-21T11:57:10+00:00",
+"parts": {
+"cv": 0.198,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.243
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique"
 ],
 "score": 22
 },
@@ -3696,7 +3724,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.35,
-"appris": 0.192
+"appris": 0.191
 },
 "duree_txt": "3 mois",
 "debut_txt": "juin",
@@ -3724,7 +3752,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.216
+"appris": 0.215
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3733,32 +3761,6 @@
 },
 {
 "id": "linkedin-4464306037",
-"source": "linkedin",
-"title": "Stage : Vente, accueil & animation d’ateliers – Maison de parfumerie de niche",
-"company": "Studio Nolte",
-"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4503487658",
-"description": "📍 \n**Grasse (06)**\n\n🗓 \n**Période : avril à octobre 2027.**\n\n⏳ \n**Durée : 2 à 6 mois (adaptable)**\n\n*Plusieurs stages sont à pourvoir tout au long de cette période, avec différentes dates de début et durées.*\n\n*À propos de la maison*\n\nEt si vous participiez aux premiers chapitres d’une nouvelle Maison de parfumerie ?\n\nÀ l’occasion de son \n**lancement officiel en avril 2027**\n, Nolte, Maison de parfumerie de niche indépendante née à Grasse, recherche plusieurs stagiaires passionnés pour rejoindre l’aventure et accompagner le développement de sa boutique.\n\nÀ la croisée de la\n**parfumerie, de l’art et de la littérature**\n, Nolte imagine chacune de ses créations comme une invitation à ressentir, à se souvenir et à collectionner les émotions.\n\nCe stage s’inscrit dans une période particulièrement stimulante de l’histoire de la Maison : son lancement officiel. Vous serez pleinement impliqué(e)\n dans la mise en place et l’évolution de la structure, avec de réelles\n**perspectives d’évolution**\n\npar la suite.\n\n*Missions*\n\nEncadré(e) directement par l'équipe fondatrice, vous participerez activement à la vie de la boutique :\n\n**Commerce & conseils**\n\n* Accueillir et conseiller une clientèle française et internationale.\n* Accompagner les clients dans la découverte et le choix de leur parfum.\n* Transmettre l’histoire des créations, des matières premières et du savoir-faire grassois.\n* Participer au développement des ventes et à la fidélisation de la clientèle.\n\n**Animation & expérience**\n\n* Animer et co-animer des ateliers de parfumerie : initiation, découverte et création.\n* Transmettre vos connaissances olfactives auprès de publics variés.\n* Accompagner les visiteurs dans une expérience immersive, sensorielle et pédagogique.\n* Contribution à l’ambiance et à l’excellence de l’accueil\n\n**Vie de la boutique**\n\n* Participer à l’organisation quotidienne et à la mise en valeur de la boutique.\n* Contribuer à l’élaboration des discours de vente, des procédures et des parcours clients.\n* Participer à des projets transversaux selon vos appétences : événementiel, création de contenu, développement de nouvelles expériences.\n\n*Profil recherché*\n\n* Étudiant(e) issu(e) d’une\n  **école de parfumerie**\n  ou d’une formation spécialisée en parfumerie.\n* À l’aise avec la relation client et doté(e) d’un excellent sens du contact\n* Intérêt fort pour le parfum, l’artisanat, le luxe et le savoir-faire\n* Maîtrise du\n  **français et de l’anglais**\n  indispensable. La maîtrise de l’allemand ou de toute autre langue étrangère constitue un véritable atout.\n* Aisance relationnelle, curiosité, dynamisme et goût pour la transmission.\n* Autonomie, rigueur et esprit d’initiative.\n\n**Pourquoi nous rejoindre ?**\n\nBien plus qu’un stage en boutique, nous vous proposons de vivre de l’intérieur la naissance d’une Maison de parfumerie indépendante.\n\nAu cœur de Grasse, capitale mondiale du parfum, vous évoluerez au sein d’une équipe à taille humaine, passionnée et ambitieuse, dans un environnement où se rencontrent création, transmission et entrepreneuriat.\n\n*Rejoindre Nolte c'est :*\n\n* Une expérience terrain complète, responsabilisante et formatrice\n* Un apprentissage direct auprès de l'équipe fondatrice, fonctionnement start-up\n* Une immersion dans l’univers du parfum de niche et du retail expérientiel\n* La possibilité de participer à la construction et à l’évolution de la maison\n* De réelles perspectives d’évolution à l’issue du stage\n\nNous recherchons avant tout des personnalités passionnées, curieuses et enthousiastes, désireuses de s’investir dans une aventure collective et de laisser leur empreinte dans les premiers chapitres de notre histoire.\n\nAu plaisir de vous rencontrer et d’écrire ensemble les premières pages de Nolte !",
-"date_posted": "2026-12-17",
-"contract": "internship",
-"distance_km": 28.0,
-"fp": "a26f824d4b1d7c58",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.908,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.6,
-"duree": 1.0,
-"appris": 0.155
-},
-"duree_txt": "2 à 6 mois",
-"debut_txt": "avril",
-"mots": [],
-"score": 21
-},
-{
-"id": "linkedin-4503487658",
 "source": "linkedin",
 "title": "Stage : Vente, accueil & animation d’ateliers – Maison de parfumerie de niche",
 "company": "Studio Nolte",
@@ -3784,31 +3786,29 @@
 "score": 21
 },
 {
-"id": "linkedin-4501720537",
+"id": "linkedin-4503487658",
 "source": "linkedin",
-"title": "Service Civique : Nice -  Participe à une ressourcerie engagée contre les violences conjugales",
-"company": "TrouveTaMission.gouv.fr",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4501720537",
-"description": "Mission de service civique proposée par Unis-Cité.\n  \n  \n**EN QUELQUES MOTS**\nUne Voix pour Elles est une association qui apporte une aide matérielle et logistique aux femmes victimes de violences conjugales en région Sud : déménagements d’urgence, kits de première nécessité et rééquipement.\n  \n  \n**VOTRE MISSION DE SERVICE CIVIQUE**\n**Objectifs**\nPromouvoir l'égalité et lutter contre les violences.\n  \n  \n**Actions**\nActions\n  \n  \n\n* Participer à la coordination et à la gestion de la ressourcerie\n* Participer à la préparation et à la livraison des kits de première urgence (produits d'hygiène, alimentaire..)\n* Etre un appui à l'organisation et à l'animation de collectes de produits d'hygiène ou alimentaires\n* Soutenir les interventions d'aide au déménagement pour personnes victimes de violences conjugales\n* Participer aux temps forts de l'antenne (rencontres bénévoles, temps festifs, tenue de stands ou ateliers)\n\nEtre disponible 4 jours/ semaine\n  \n  \n**VOTRE ENVIRONNEMENT**\n**Formations obligatoires proposées**\n1 Formation PSC1 à réaliser pendant le Service civique 2 Formations Civiques et Citoyennes à suivre pendant le service civique 1 JMR /mois\n  \n  \n**Conditions d'éligibilité**\n**Pour Postuler à Un Service Civique, Vous Devez Obligatoirement**\n\n* Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap)\n* Être ressortissant français, UE (ou hors UE avec titre de séjour valide)\n\n**L'indemnité mensuelle s'élève à 619,83 € nets**\n(non imposable), avec une majoration possible selon votre situation.\n  \n  \nLe Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-"date_posted": "2026-12-19",
+"title": "Stage : Vente, accueil & animation d’ateliers – Maison de parfumerie de niche",
+"company": "Studio Nolte",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4503487658",
+"description": "📍 \n**Grasse (06)**\n\n🗓 \n**Période : avril à octobre 2027.**\n\n⏳ \n**Durée : 2 à 6 mois (adaptable)**\n\n*Plusieurs stages sont à pourvoir tout au long de cette période, avec différentes dates de début et durées.*\n\n*À propos de la maison*\n\nEt si vous participiez aux premiers chapitres d’une nouvelle Maison de parfumerie ?\n\nÀ l’occasion de son \n**lancement officiel en avril 2027**\n, Nolte, Maison de parfumerie de niche indépendante née à Grasse, recherche plusieurs stagiaires passionnés pour rejoindre l’aventure et accompagner le développement de sa boutique.\n\nÀ la croisée de la\n**parfumerie, de l’art et de la littérature**\n, Nolte imagine chacune de ses créations comme une invitation à ressentir, à se souvenir et à collectionner les émotions.\n\nCe stage s’inscrit dans une période particulièrement stimulante de l’histoire de la Maison : son lancement officiel. Vous serez pleinement impliqué(e)\n dans la mise en place et l’évolution de la structure, avec de réelles\n**perspectives d’évolution**\n\npar la suite.\n\n*Missions*\n\nEncadré(e) directement par l'équipe fondatrice, vous participerez activement à la vie de la boutique :\n\n**Commerce & conseils**\n\n* Accueillir et conseiller une clientèle française et internationale.\n* Accompagner les clients dans la découverte et le choix de leur parfum.\n* Transmettre l’histoire des créations, des matières premières et du savoir-faire grassois.\n* Participer au développement des ventes et à la fidélisation de la clientèle.\n\n**Animation & expérience**\n\n* Animer et co-animer des ateliers de parfumerie : initiation, découverte et création.\n* Transmettre vos connaissances olfactives auprès de publics variés.\n* Accompagner les visiteurs dans une expérience immersive, sensorielle et pédagogique.\n* Contribution à l’ambiance et à l’excellence de l’accueil\n\n**Vie de la boutique**\n\n* Participer à l’organisation quotidienne et à la mise en valeur de la boutique.\n* Contribuer à l’élaboration des discours de vente, des procédures et des parcours clients.\n* Participer à des projets transversaux selon vos appétences : événementiel, création de contenu, développement de nouvelles expériences.\n\n*Profil recherché*\n\n* Étudiant(e) issu(e) d’une\n  **école de parfumerie**\n  ou d’une formation spécialisée en parfumerie.\n* À l’aise avec la relation client et doté(e) d’un excellent sens du contact\n* Intérêt fort pour le parfum, l’artisanat, le luxe et le savoir-faire\n* Maîtrise du\n  **français et de l’anglais**\n  indispensable. La maîtrise de l’allemand ou de toute autre langue étrangère constitue un véritable atout.\n* Aisance relationnelle, curiosité, dynamisme et goût pour la transmission.\n* Autonomie, rigueur et esprit d’initiative.\n\n**Pourquoi nous rejoindre ?**\n\nBien plus qu’un stage en boutique, nous vous proposons de vivre de l’intérieur la naissance d’une Maison de parfumerie indépendante.\n\nAu cœur de Grasse, capitale mondiale du parfum, vous évoluerez au sein d’une équipe à taille humaine, passionnée et ambitieuse, dans un environnement où se rencontrent création, transmission et entrepreneuriat.\n\n*Rejoindre Nolte c'est :*\n\n* Une expérience terrain complète, responsabilisante et formatrice\n* Un apprentissage direct auprès de l'équipe fondatrice, fonctionnement start-up\n* Une immersion dans l’univers du parfum de niche et du retail expérientiel\n* La possibilité de participer à la construction et à l’évolution de la maison\n* De réelles perspectives d’évolution à l’issue du stage\n\nNous recherchons avant tout des personnalités passionnées, curieuses et enthousiastes, désireuses de s’investir dans une aventure collective et de laisser leur empreinte dans les premiers chapitres de notre histoire.\n\nAu plaisir de vous rencontrer et d’écrire ensemble les premières pages de Nolte !",
+"date_posted": "2026-12-17",
 "contract": "internship",
-"distance_km": 0.0,
-"fp": "d69a5b949ce8dd07",
-"first_seen": "2026-12-21T11:57:10+00:00",
+"distance_km": 28.0,
+"fp": "a26f824d4b1d7c58",
+"first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.198,
-"domaine": 0.181,
+"cv": 0.908,
+"domaine": 0.077,
 "titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.24
+"debut": 0.6,
+"duree": 1.0,
+"appris": 0.155
 },
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
+"duree_txt": "2 à 6 mois",
+"debut_txt": "avril",
+"mots": [],
 "score": 21
 },
 {
@@ -3884,7 +3884,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.237
+"appris": 0.238
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3936,7 +3936,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.227
+"appris": 0.23
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -3962,7 +3962,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.183
+"appris": 0.182
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3988,7 +3988,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.227
+"appris": 0.231
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4040,7 +4040,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.235
+"appris": 0.237
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4066,7 +4066,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.238
+"appris": 0.239
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4092,7 +4092,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.21
+"appris": 0.209
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4118,7 +4118,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.206
+"appris": 0.205
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4173,7 +4173,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.15
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4199,7 +4199,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.169
+"appris": 0.168
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4225,7 +4225,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.203
+"appris": 0.202
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4251,7 +4251,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.223
+"appris": 0.224
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4355,7 +4355,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.184
+"appris": 0.186
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4381,7 +4381,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.162
+"appris": 0.161
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4459,7 +4459,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.209
+"appris": 0.211
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4565,7 +4565,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.144
+"appris": 0.145
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4591,7 +4591,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.183
+"appris": 0.185
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4643,7 +4643,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.132
+"appris": 0.131
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4669,7 +4669,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.171
+"appris": 0.17
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4721,7 +4721,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.183
+"appris": 0.184
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4773,7 +4773,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.133
+"appris": 0.132
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4799,7 +4799,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.174
+"appris": 0.175
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4825,7 +4825,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.127
+"appris": 0.126
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4851,7 +4851,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.161
+"appris": 0.162
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4956,7 +4956,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.162
+"appris": 0.163
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5008,7 +5008,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.152
+"appris": 0.151
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5034,7 +5034,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.176
+"appris": 0.177
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5060,7 +5060,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.164
+"appris": 0.163
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5086,7 +5086,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.146
+"appris": 0.147
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5138,7 +5138,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.158
+"appris": 0.159
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5216,7 +5216,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.09
+"appris": 0.089
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -5242,7 +5242,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.156
+"appris": 0.157
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5268,7 +5268,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.152
+"appris": 0.153
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5294,7 +5294,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.123
+"appris": 0.122
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5346,7 +5346,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.079
+"appris": 0.074
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5372,7 +5372,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.103
+"appris": 0.102
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5398,7 +5398,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.129
+"appris": 0.13
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5450,7 +5450,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.096
+"appris": 0.095
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5476,7 +5476,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.091
+"appris": 0.09
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5607,7 +5607,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.116
+"appris": 0.115
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5633,7 +5633,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.111
+"appris": 0.112
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5659,7 +5659,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.087
+"appris": 0.086
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5738,7 +5738,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.105
+"appris": 0.104
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5764,7 +5764,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.091
+"appris": 0.09
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5790,7 +5790,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.104
+"appris": 0.103
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5816,7 +5816,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
+"appris": 0.092
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5848,7 +5848,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.074
+"appris": 0.073
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5874,7 +5874,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.088
+"appris": 0.087
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6418,11 +6418,11 @@
 "at": "2026-12-23T12:00"
 }
 },
-"updated": "2026-12-23T14:20:30+00:00",
+"updated": "2026-12-23T15:29:19+00:00",
 "apprentissage": {
-"n_avis": 51,
+"n_avis": 52,
 "n_pos": 17,
-"n_neg": 34,
+"n_neg": 35,
 "poids_appris": 0.6,
 "methode": "embeddings"
 },
