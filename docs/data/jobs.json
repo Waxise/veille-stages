@@ -19,7 +19,7 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.883
+"appris": 0.887
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -49,7 +49,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.87
+"appris": 0.874
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -59,7 +59,7 @@
 "achats",
 "approvisionnement"
 ],
-"score": 87
+"score": 88
 },
 {
 "id": "hellowork-84220546",
@@ -86,7 +86,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.861
+"appris": 0.865
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "juin",
@@ -117,7 +117,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.855
+"appris": 0.859
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -150,7 +150,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.837
+"appris": 0.84
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -188,7 +188,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.805
+"appris": 0.809
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -217,7 +217,7 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.782
+"appris": 0.787
 },
 "duree_txt": "",
 "debut_txt": "janvier",
@@ -227,7 +227,7 @@
 "commercial",
 "commerciale"
 ],
-"score": 75
+"score": 76
 },
 {
 "id": "linkedin-4502535648",
@@ -254,7 +254,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.68
+"appris": 0.687
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -284,7 +284,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.725
+"appris": 0.728
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -320,7 +320,7 @@
 "titre": 0.6,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.744
+"appris": 0.749
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -357,7 +357,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.573
+"appris": 0.583
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -387,14 +387,14 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.495
+"appris": 0.508
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [
 "commercial"
 ],
-"score": 63
+"score": 64
 },
 {
 "id": "linkedin-4504182950",
@@ -415,7 +415,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.616
+"appris": 0.621
 },
 "duree_txt": "4 mois",
 "debut_txt": "juin",
@@ -423,7 +423,7 @@
 "logistique",
 "achats"
 ],
-"score": 59,
+"score": 60,
 "autres_sources": [
 {
 "source": "indeed",
@@ -450,7 +450,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.43
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -460,7 +460,7 @@
 "commercial",
 "trade marketing"
 ],
-"score": 58
+"score": 59
 },
 {
 "id": "linkedin-4485786317",
@@ -481,7 +481,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.634
+"appris": 0.637
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -489,7 +489,7 @@
 "operations",
 "opérations"
 ],
-"score": 58
+"score": 59
 },
 {
 "id": "linkedin-4482103218",
@@ -510,7 +510,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.332
+"appris": 0.335
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -538,7 +538,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.451
+"appris": 0.449
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -567,7 +567,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.666
+"appris": 0.668
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -593,7 +593,7 @@
 "titre": 1.0,
 "debut": 0.45,
 "duree": 0.6,
-"appris": 0.442
+"appris": 0.436
 },
 "duree_txt": "",
 "debut_txt": "dès que possible",
@@ -622,14 +622,14 @@
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.291
+"appris": 0.299
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "sales"
 ],
-"score": 47
+"score": 48
 },
 {
 "id": "linkedin-4487021917",
@@ -679,7 +679,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.441
+"appris": 0.439
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -707,7 +707,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.449
+"appris": 0.45
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -736,7 +736,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.516
+"appris": 0.518
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -766,7 +766,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.533
+"appris": 0.534
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -795,7 +795,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.598
+"appris": 0.601
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -821,7 +821,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.396
+"appris": 0.398
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -851,7 +851,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.59
+"appris": 0.587
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -877,7 +877,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.512
+"appris": 0.514
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -905,7 +905,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.332
+"appris": 0.329
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -933,7 +933,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.403
+"appris": 0.407
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -963,7 +963,7 @@
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.365
+"appris": 0.373
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -971,7 +971,69 @@
 "operations",
 "opérations"
 ],
-"score": 43
+"score": 44
+},
+{
+"id": "indeed-9f1fb57647001b33",
+"source": "indeed",
+"title": "Chargé(e) d'affaires – métaux précieux H/F",
+"company": "SAAMP",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=9f1fb57647001b33",
+"description": "**L'or se pèse, s'analyse et se fond avant de se négocier.**\n\nMaison familiale française de tradition, SAAMP affine, analyse et transforme les métaux précieux pour les professionnels de la bijouterie-joaillerie depuis 1959.\n\nSon laboratoire, accrédité COFRAC, est agréé par la Douane pour garantir le titre des ouvrages en métaux.\n\n**Chargé(e) d’affaires de notre agence de Nice,** vous représentez cette maison auprès des bijoutiers, artisans, fabricants de haute joaillerie et comptoirs d’achat d’or de votre région. Après un parcours de formation de 5 à 6 semaines, vous y développez votre portefeuille en alliant conseil technique, prospection et négociation.\n\n**Votre métier : quatre facettes, un objectif, faire grandir l’agence**\n\n* **Développer votre portefeuille.** Vous identifiez les besoins de vos clients et leur ouvrez toute l’offre SAAMP : affinage, demi-produits et apprêts sur mesure, compte-poids et opérations sur le marché des métaux. Vous négociez et fidélisez dans la durée.\n* **Conquérir votre territoire.** Dès les premiers mois, vous prospectez votre région et faites de l’agence l’interlocuteur privilégié des professionnels.\n* **Maîtriser l’expertise technique.** Formé(e) par nos spécialistes, vous déterminez le titre des métaux à la pierre de touche et au spectromètre, et participez à la fonte et au poinçonnage. Cette maîtrise fonde votre crédibilité.\n* **Piloter l’activité de l’agence.** Avec son responsable, vous suivez les résultats et organisez les flux de matières et de commandes, dans un cadre réglementaire exigeant. Vous vous préparez ainsi à prendre des responsabilités.\n\n**Ce que SAAMP vous apporte**\n\n* La légitimité d’une maison reconnue par l’État et par la profession.\n* Une expertise rare, du laboratoire à la négociation.\n* Un parcours de formation de 5 à 6 semaines : 3 à 4 semaines en agence, puis 2 semaines sur le terrain aux côtés de votre mentor commercial.\n* De l’autonomie et des perspectives d’évolution dans un réseau de sept agences.\n* La solidité d’une entreprise familiale qui fabrique en France.\n* Une prime de vacances d’environ 1 500 € bruts par an, des tickets-restaurant et les avantages du CSE.\n\n**Votre profil**\n\n* Diplômé(e) d’un Bac+4/5 (école de commerce, master en commerce, gestion ou management), vous avez une première expérience réussie en développement commercial ou en conseil B2B, idéalement dans le luxe, la banque ou un secteur technique : alternance, stage long ou premier poste.\n* Esprit structuré et analytique, vous êtes orienté(e) business : vous aimez construire, convaincre et mesurer vos résultats.\n* Les métaux précieux vous attirent : vous voulez comprendre ce que vous vendez.\n* Rigueur, intégrité et discrétion font partie de vos réflexes : ici, chaque gramme compte.\n* Aucune connaissance du secteur n’est requise : nous vous formons.\n* Le permis B est indispensable pour vos déplacements professionnels.\n\n**Envie d’un métier d’expertise qui a de la valeur ?**\n\nPostulez sur Indeed ou envoyez votre CV et votre lettre de motivation.\n\nDécouvrez SAAMP : www.saamp.com\n\nRémunération : 30 000,00€ à 40 000,00€ par an\n\nCapacité à faire le trajet ou à déménager:\n\n* Nice (06): Faire le trajet sans problème ou prévoir un déménagement avant de prendre son poste (Requis)\n\nFormation:\n\n* Bac +4 (Maîtrise) (Requis)\n\nExpérience:\n\n* gestion commerciale: 3 ans (Requis)\n\nLangue:\n\n* Français (Requis)\n\nPermis/certification:\n\n* Permis B (Requis)\n\nDisposition à l'égard des déplacements professionnels:\n\n* 50 % (Requis)\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-03",
+"contract": "fulltime",
+"distance_km": 0.0,
+"fp": "27e8d02f7b76e1dd",
+"first_seen": "2026-12-03T13:29:42+00:00",
+"parts": {
+"cv": 0.816,
+"domaine": 0.66,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.462
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"achat",
+"douane",
+"flux",
+"développement commercial",
+"commercial"
+],
+"score": 44
+},
+{
+"id": "linkedin-4497819912",
+"source": "linkedin",
+"title": "International Talent Acquisition Officer (F/H)",
+"company": "Mouratoglou Tennis Center",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4497522884",
+"description": "Dans le cadre de notre développement et de notre stratégie de recrutement, nous recherchons un(e)\n**stagiaire International Talent Acquisition Officer (F/H)**\npour rejoindre notre équipe et contribuer activement à l’attractivité de nos centres à l’international.\n  \n  \n**MISSIONS**\nEn support du service RH, vos principales missions seront les suivantes :\n  \n  \n**Sourcing & gestion des talents**\n\n* Identifier, approcher et qualifier des profils en adéquation avec les besoins de l’entreprise\n* Réaliser le sourcing et analyser les candidatures reçues\n* Développer et animer un vivier de candidats qualifiés\n\n**Recrutement & expérience candidat**\n\n* Garantir une expérience candidat fluide, positive et qualitative tout au long du processus\n* Organiser et coordonner les entretiens avec les équipes concernées\n* Assurer le suivi des candidatures et maintenir une communication régulière avec les candidats\n\n**Support & coordination internationale**\n\n* Collaborer étroitement avec les managers et les équipes internationales\n* Support administratif et logistique pour la gestion RH internationale\n\n**Profil Recherché**\n**VOTRE PROFIL**\n\n* Étudiant(e) Bac+3/4/5 en ressources humaines, management, commerce ou équivalent\n* Première expérience en recrutement appréciée\n* Maîtrise des outils de sourcing / ATS\n* Organisé(e), proactif(ve), bon relationnel\n* Français & anglais courants, une autre langue serait un plus\n\n**CE QUE NOUS VOUS OFFRONS**\n\n* Un cadre de vie et de travail exceptionnel, avec des infrastructures sportives premium en libre accès : 34 courts de Tennis & 4 terrains de Padel, une salle de sport\n* Opportunités potentielles de déplacements à l’international dans le cadre des projets en cours\n* Restaurant d’entreprise",
+"date_posted": "2026-12-04",
+"contract": "internship",
+"distance_km": 16.0,
+"fp": "0f3e7fcac664e66c",
+"first_seen": "2026-12-05T06:13:26+00:00",
+"parts": {
+"cv": 0.654,
+"domaine": 0.551,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.407
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique",
+"sourcing",
+"international"
+],
+"score": 44
 },
 {
 "id": "linkedin-4496726825",
@@ -992,7 +1054,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.493
+"appris": 0.494
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1020,7 +1082,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.377
+"appris": 0.374
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1049,7 +1111,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.535
+"appris": 0.534
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1075,75 +1137,13 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.479
+"appris": 0.48
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
 "adv",
 "export"
-],
-"score": 43
-},
-{
-"id": "indeed-9f1fb57647001b33",
-"source": "indeed",
-"title": "Chargé(e) d'affaires – métaux précieux H/F",
-"company": "SAAMP",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=9f1fb57647001b33",
-"description": "**L'or se pèse, s'analyse et se fond avant de se négocier.**\n\nMaison familiale française de tradition, SAAMP affine, analyse et transforme les métaux précieux pour les professionnels de la bijouterie-joaillerie depuis 1959.\n\nSon laboratoire, accrédité COFRAC, est agréé par la Douane pour garantir le titre des ouvrages en métaux.\n\n**Chargé(e) d’affaires de notre agence de Nice,** vous représentez cette maison auprès des bijoutiers, artisans, fabricants de haute joaillerie et comptoirs d’achat d’or de votre région. Après un parcours de formation de 5 à 6 semaines, vous y développez votre portefeuille en alliant conseil technique, prospection et négociation.\n\n**Votre métier : quatre facettes, un objectif, faire grandir l’agence**\n\n* **Développer votre portefeuille.** Vous identifiez les besoins de vos clients et leur ouvrez toute l’offre SAAMP : affinage, demi-produits et apprêts sur mesure, compte-poids et opérations sur le marché des métaux. Vous négociez et fidélisez dans la durée.\n* **Conquérir votre territoire.** Dès les premiers mois, vous prospectez votre région et faites de l’agence l’interlocuteur privilégié des professionnels.\n* **Maîtriser l’expertise technique.** Formé(e) par nos spécialistes, vous déterminez le titre des métaux à la pierre de touche et au spectromètre, et participez à la fonte et au poinçonnage. Cette maîtrise fonde votre crédibilité.\n* **Piloter l’activité de l’agence.** Avec son responsable, vous suivez les résultats et organisez les flux de matières et de commandes, dans un cadre réglementaire exigeant. Vous vous préparez ainsi à prendre des responsabilités.\n\n**Ce que SAAMP vous apporte**\n\n* La légitimité d’une maison reconnue par l’État et par la profession.\n* Une expertise rare, du laboratoire à la négociation.\n* Un parcours de formation de 5 à 6 semaines : 3 à 4 semaines en agence, puis 2 semaines sur le terrain aux côtés de votre mentor commercial.\n* De l’autonomie et des perspectives d’évolution dans un réseau de sept agences.\n* La solidité d’une entreprise familiale qui fabrique en France.\n* Une prime de vacances d’environ 1 500 € bruts par an, des tickets-restaurant et les avantages du CSE.\n\n**Votre profil**\n\n* Diplômé(e) d’un Bac+4/5 (école de commerce, master en commerce, gestion ou management), vous avez une première expérience réussie en développement commercial ou en conseil B2B, idéalement dans le luxe, la banque ou un secteur technique : alternance, stage long ou premier poste.\n* Esprit structuré et analytique, vous êtes orienté(e) business : vous aimez construire, convaincre et mesurer vos résultats.\n* Les métaux précieux vous attirent : vous voulez comprendre ce que vous vendez.\n* Rigueur, intégrité et discrétion font partie de vos réflexes : ici, chaque gramme compte.\n* Aucune connaissance du secteur n’est requise : nous vous formons.\n* Le permis B est indispensable pour vos déplacements professionnels.\n\n**Envie d’un métier d’expertise qui a de la valeur ?**\n\nPostulez sur Indeed ou envoyez votre CV et votre lettre de motivation.\n\nDécouvrez SAAMP : www.saamp.com\n\nRémunération : 30 000,00€ à 40 000,00€ par an\n\nCapacité à faire le trajet ou à déménager:\n\n* Nice (06): Faire le trajet sans problème ou prévoir un déménagement avant de prendre son poste (Requis)\n\nFormation:\n\n* Bac +4 (Maîtrise) (Requis)\n\nExpérience:\n\n* gestion commerciale: 3 ans (Requis)\n\nLangue:\n\n* Français (Requis)\n\nPermis/certification:\n\n* Permis B (Requis)\n\nDisposition à l'égard des déplacements professionnels:\n\n* 50 % (Requis)\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-03",
-"contract": "fulltime",
-"distance_km": 0.0,
-"fp": "27e8d02f7b76e1dd",
-"first_seen": "2026-12-03T13:29:42+00:00",
-"parts": {
-"cv": 0.816,
-"domaine": 0.66,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.455
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"achat",
-"douane",
-"flux",
-"développement commercial",
-"commercial"
-],
-"score": 43
-},
-{
-"id": "linkedin-4497819912",
-"source": "linkedin",
-"title": "International Talent Acquisition Officer (F/H)",
-"company": "Mouratoglou Tennis Center",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497522884",
-"description": "Dans le cadre de notre développement et de notre stratégie de recrutement, nous recherchons un(e)\n**stagiaire International Talent Acquisition Officer (F/H)**\npour rejoindre notre équipe et contribuer activement à l’attractivité de nos centres à l’international.\n  \n  \n**MISSIONS**\nEn support du service RH, vos principales missions seront les suivantes :\n  \n  \n**Sourcing & gestion des talents**\n\n* Identifier, approcher et qualifier des profils en adéquation avec les besoins de l’entreprise\n* Réaliser le sourcing et analyser les candidatures reçues\n* Développer et animer un vivier de candidats qualifiés\n\n**Recrutement & expérience candidat**\n\n* Garantir une expérience candidat fluide, positive et qualitative tout au long du processus\n* Organiser et coordonner les entretiens avec les équipes concernées\n* Assurer le suivi des candidatures et maintenir une communication régulière avec les candidats\n\n**Support & coordination internationale**\n\n* Collaborer étroitement avec les managers et les équipes internationales\n* Support administratif et logistique pour la gestion RH internationale\n\n**Profil Recherché**\n**VOTRE PROFIL**\n\n* Étudiant(e) Bac+3/4/5 en ressources humaines, management, commerce ou équivalent\n* Première expérience en recrutement appréciée\n* Maîtrise des outils de sourcing / ATS\n* Organisé(e), proactif(ve), bon relationnel\n* Français & anglais courants, une autre langue serait un plus\n\n**CE QUE NOUS VOUS OFFRONS**\n\n* Un cadre de vie et de travail exceptionnel, avec des infrastructures sportives premium en libre accès : 34 courts de Tennis & 4 terrains de Padel, une salle de sport\n* Opportunités potentielles de déplacements à l’international dans le cadre des projets en cours\n* Restaurant d’entreprise",
-"date_posted": "2026-12-04",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "0f3e7fcac664e66c",
-"first_seen": "2026-12-05T06:13:26+00:00",
-"parts": {
-"cv": 0.654,
-"domaine": 0.551,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.402
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique",
-"sourcing",
-"international"
 ],
 "score": 43
 },
@@ -1166,7 +1166,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.387
+"appris": 0.392
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1195,7 +1195,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.46
+"appris": 0.459
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1224,7 +1224,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.477
+"appris": 0.48
 },
 "duree_txt": "6 mois",
 "debut_txt": "avril",
@@ -1253,35 +1253,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.386
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique"
-],
-"score": 42
-},
-{
-"id": "hellowork-84260001",
-"source": "hellowork",
-"title": "Stage - Assistant Sécurité et Logistique H/F",
-"company": "CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
-"location": "Nice - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/84260001.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 0.0,
-"fp": "621476ae3b993c4f",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.045,
-"domaine": 0.632,
-"titre": 1.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.369
+"appris": 0.382
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1309,7 +1281,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.428
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1317,7 +1289,62 @@
 "supply",
 "flux"
 ],
+"score": 41
+},
+{
+"id": "hellowork-84260001",
+"source": "hellowork",
+"title": "Stage - Assistant Sécurité et Logistique H/F",
+"company": "CAISSE D'EPARGNE PRÉVOYANCE - COTE D'AZUR",
+"location": "Nice - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/84260001.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 0.0,
+"fp": "621476ae3b993c4f",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.045,
+"domaine": 0.632,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.364
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique"
+],
 "score": 40
+},
+{
+"id": "linkedin-4502418516",
+"source": "linkedin",
+"title": "Chargé(e) de recrutement - STAGE",
+"company": "ALTEN",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4502418516",
+"description": "Leader de l’Ingénierie et des IT Services, présent dans plus de 30 pays, le groupe ALTEN accompagne la stratégie de développement de ses clients dans les domaines de l’innovation, de la R&D et des systèmes d'information technologiques.\n  \n  \n  \n  \nPlus qu’un poste, découvrez l’aventure qui vous attend au sein d’une entreprise engagée.\n\n**Description du poste**\n\nRattaché(e) au Responsable Recrutement de la région et véritable soutien sur l’ensemble du processus de recrutement de nos futurs ingénieurs, vous êtes en charge de plusieurs missions :\n  \n  \n- Définition des profils recherchés en collaboration avec les Business Managers\n  \n  \n- Rédaction et diffusion des offres d’emplois\n  \n  \n- Identification des candidats via les jobboards, réseaux sociaux et autres moyens de recrutement\n  \n  \n- Identification et préqualification téléphonique des candidats\n  \n  \n- Planification des entretiens auprès des Business Manager\n  \n  \n- Suivi des candidatures\n  \n  \n- Réunions opérationnelles\n\n**Qualifications**\n\nEtudiant(e) en master, vous êtes à la recherche d'un stage de fin d'études et le monde du recrutement vous attire.\n  \n  \nUne familiarisation avec le monde informatique et une connaissance de la langue anglaise sont un plus.\n  \n  \nVotre curiosité, votre sens du service, votre dynamisme et votre forte capacité de travail sont des atouts importants pour réussir dans cette fonction.\n\nContrat : stage\n  \n  \nPoste basé à Sophia Antipolis\n\n**Informations supplémentaires**\n\nTickets restaurant à 10€, pris en charge à 60%",
+"date_posted": "2026-12-17",
+"contract": "internship",
+"distance_km": 21.8,
+"fp": "3a4adb8336de7633",
+"first_seen": "2026-12-17T17:48:51+00:00",
+"parts": {
+"cv": 0.964,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.489
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 40,
+"autres_sources": []
 },
 {
 "id": "indeed-bf4be77f8ab9e9cb",
@@ -1338,7 +1365,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.382
+"appris": 0.38
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1367,7 +1394,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.311
 },
 "duree_txt": "",
 "debut_txt": "décembre",
@@ -1375,33 +1402,6 @@
 "sales"
 ],
 "score": 39
-},
-{
-"id": "linkedin-4502418516",
-"source": "linkedin",
-"title": "Chargé(e) de recrutement - STAGE",
-"company": "ALTEN",
-"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4502418516",
-"description": "Leader de l’Ingénierie et des IT Services, présent dans plus de 30 pays, le groupe ALTEN accompagne la stratégie de développement de ses clients dans les domaines de l’innovation, de la R&D et des systèmes d'information technologiques.\n  \n  \n  \n  \nPlus qu’un poste, découvrez l’aventure qui vous attend au sein d’une entreprise engagée.\n\n**Description du poste**\n\nRattaché(e) au Responsable Recrutement de la région et véritable soutien sur l’ensemble du processus de recrutement de nos futurs ingénieurs, vous êtes en charge de plusieurs missions :\n  \n  \n- Définition des profils recherchés en collaboration avec les Business Managers\n  \n  \n- Rédaction et diffusion des offres d’emplois\n  \n  \n- Identification des candidats via les jobboards, réseaux sociaux et autres moyens de recrutement\n  \n  \n- Identification et préqualification téléphonique des candidats\n  \n  \n- Planification des entretiens auprès des Business Manager\n  \n  \n- Suivi des candidatures\n  \n  \n- Réunions opérationnelles\n\n**Qualifications**\n\nEtudiant(e) en master, vous êtes à la recherche d'un stage de fin d'études et le monde du recrutement vous attire.\n  \n  \nUne familiarisation avec le monde informatique et une connaissance de la langue anglaise sont un plus.\n  \n  \nVotre curiosité, votre sens du service, votre dynamisme et votre forte capacité de travail sont des atouts importants pour réussir dans cette fonction.\n\nContrat : stage\n  \n  \nPoste basé à Sophia Antipolis\n\n**Informations supplémentaires**\n\nTickets restaurant à 10€, pris en charge à 60%",
-"date_posted": "2026-12-17",
-"contract": "internship",
-"distance_km": 21.8,
-"fp": "3a4adb8336de7633",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.964,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.487
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 39,
-"autres_sources": []
 },
 {
 "id": "indeed-2612051dc2168ecf",
@@ -1422,13 +1422,39 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.387
+"appris": 0.389
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "janvier",
 "mots": [
 "logistique"
 ],
+"score": 38
+},
+{
+"id": "indeed-c12707e84870f459",
+"source": "indeed",
+"title": "Stage Assistant Chef de produits - pharmaceutique (H/F)",
+"company": "Virbac",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=c12707e84870f459",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nChez Virbac, nous sommes convaincus que la santé animale, la santé humaine et l'environnement sont intimement liés. C'est l'essence même de l'approche « One Health ».\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'Élevage.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur les différentes gammes One Health et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Participer à la veille de l'actualité pharmaceutique et concurrentielle et faire de l'analyse marché.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-24",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "171645933be7a052",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.614,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.437
+},
+"duree_txt": "6 mois",
+"debut_txt": "février",
+"mots": [],
 "score": 38
 },
 {
@@ -1450,14 +1476,14 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.432
+"appris": 0.425
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "planning"
 ],
-"score": 38,
+"score": 37,
 "autres_sources": [
 {
 "source": "indeed",
@@ -1484,36 +1510,10 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.447
+"appris": 0.439
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
-"mots": [],
-"score": 37
-},
-{
-"id": "indeed-c12707e84870f459",
-"source": "indeed",
-"title": "Stage Assistant Chef de produits - pharmaceutique (H/F)",
-"company": "Virbac",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=c12707e84870f459",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nChez Virbac, nous sommes convaincus que la santé animale, la santé humaine et l'environnement sont intimement liés. C'est l'essence même de l'approche « One Health ».\n\nSi vous souhaitez mettre votre profil scientifique et analytique au service d'une stratégie marketing concrète et impactante, ce stage est fait pour vous.\n\nAu sein de la Direction Marketing Virbac France et rattaché(e) à un chef de produits, vous participerez à l'élaboration et à la mise en œuvre de la stratégie et des plans d'actions marketing sur le marché des Animaux d'Élevage.\n\nVos missions :\n\n* Participer à l'élaboration et à l'exécution des campagnes marketing, sur les différentes gammes One Health et à destination des vétérinaires et/ou des éleveurs.\n* Élaborer et coordonner la production des outils de campagne, dont les outils d'aide à la vente (print et digital), en collaboration avec les agences externes, et gérer le circuit de validation interne, dans le respect des contraintes réglementaires.\n* Participer à la veille de l'actualité pharmaceutique et concurrentielle et faire de l'analyse marché.\n* Suivre le déroulement des dépôts auprès de l'Agence Nationale du Médicament Vétérinaire (ANMV).\n* Contribuer à la préparation des séminaires.\n* Interagir quotidiennement avec différents services internes (Affaires Réglementaires, force de vente, Technique, Communication) pour assurer la bonne exécution des plans d'action.\n* Apporter des idées nouvelles et être force de proposition.\n\n**Votre profil ?**\n------------------\n\n* De formation scientifique de niveau Bac+4 ou Bac+5, vous préparez idéalement un master en marketing.\n* Une première expérience sur des produits en santé animale serait un plus.\n* Votre curiosité et votre envie d'apprendre seront de véritables atouts pour la réussite de vos missions.\n* Vous êtes rigoureux(se) dans le respect des process et l'organisation du travail.\n* Bonne maîtrise des outils informatiques et bureautiques.\n* Vous savez travailler en équipe et êtes capable de piloter plusieurs projets en lien avec des interlocuteurs variés.\n* Autonomie et sens de l'initiative.\n\n**Stage basé à Nice Saint-Isidore (06) – 6 mois à partir de février/mars 2027**\n-------------------------------------------------------------------------------\n\n**Pourquoi pas vous ?**\n-----------------------\n\nTous les jours, chez Virbac, nous accueillons des talents en devenir comme vous. Nous accompagnons vos premiers pas dans la vie professionnelle en favorisant le partage de savoir-faire, de connaissances et de nouvelles idées.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-24",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "171645933be7a052",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.614,
-"domaine": 0.039,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.435
-},
-"duree_txt": "6 mois",
-"debut_txt": "février",
 "mots": [],
 "score": 37
 },
@@ -1536,7 +1536,7 @@
 "titre": 0.6,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.287
+"appris": 0.289
 },
 "duree_txt": "",
 "debut_txt": "février",
@@ -1564,7 +1564,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.488
+"appris": 0.491
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -1590,7 +1590,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.356
+"appris": 0.355
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1618,7 +1618,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.414
+"appris": 0.412
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1644,12 +1644,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.415
+"appris": 0.407
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
 "mots": [],
-"score": 36
+"score": 35
 },
 {
 "id": "linkedin-4496561421",
@@ -1670,12 +1670,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.415
+"appris": 0.408
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
 "mots": [],
-"score": 36
+"score": 35
 },
 {
 "id": "linkedin-4501217422",
@@ -1784,7 +1784,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.423
+"appris": 0.421
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1810,7 +1810,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.382
+"appris": 0.383
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1836,7 +1836,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.396
+"appris": 0.398
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1863,7 +1863,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.338
+"appris": 0.337
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -1897,7 +1897,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.402
+"appris": 0.394
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1923,7 +1923,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.336
+"appris": 0.33
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1951,7 +1951,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.406
+"appris": 0.405
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1977,7 +1977,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.306
+"appris": 0.302
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2005,7 +2005,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.307
+"appris": 0.304
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2039,7 +2039,7 @@
 "titre": 0.0,
 "debut": 0.45,
 "duree": 1.0,
-"appris": 0.297
+"appris": 0.3
 },
 "duree_txt": "6 mois",
 "debut_txt": "dès que possible",
@@ -2048,6 +2048,35 @@
 "achats"
 ],
 "score": 31
+},
+{
+"id": "linkedin-4399149603",
+"source": "linkedin",
+"title": "STAGE - Assistant(e) de vente été 2023",
+"company": "CHANEL",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4399149603",
+"description": "Visionnaire, entrepreneuse et intrépide, Gabrielle Chanel a fait de la création son maître mot, cultivant l'art de se réinventer à chaque collection. Ce désir d'audace et de nouveauté s'est ancré dans l'ADN de CHANEL et nourrit encore aujourd'hui la tension permanente entre héritage et modernité.\n  \n  \nL'organisation de CHANEL repose sur le maillage de 3 divisions - la Mode, les Parfums Beauté, l'Horlogerie Joaillerie – de fonctions globales et d'une présence dans plus de 110 pays.\n  \n  \nMultinationale et décentralisée, la maison CHANEL offre de nombreuses possibilités de réalisation de soi à travers l'exercice de son métier.\n  \n  \nVos Missions :\n  \n  \nIntégré(e ) au sein de l’une de nos boutiques Mode :\n  \n  \n  \n\n* Vous vous appropriez et partagez le style unique de la maison CHANEL au sein d’un point de vente parisien\n* Vous garantissez l’excellence de l’expérience client en lien avec les valeurs de la Maison auprès d’une clientèle locale et internationale\n* Vous accompagnez chaque client en le mettant en confiance, lui offrant un service personnalisé et une attention sincère\n* Vous suscitez l’intérêt du client sur tous l’univers Mode de la Maison\n* Vous tissez une relation client à long terme\n* Vous participez à l’esprit d’équipe et à la performance du point de vente avec élégance, enthousiasme, modestie et ouverture d’esprit.\n\nProfil recherché :\n  \n  \n  \n\n* Issu (e) d’une formation supérieure (de Bac +2 à Bac +5)\n* Souhait de devenir un (e) professionnel(le) du conseil et de la vente dans l’univers du luxe\n* Vif intérêt pour la maison CHANEL, la mode et incarner les valeurs et les codes de la marque\n* Particulièrement attentif à l’environnement multiculturel, vous êtes reconnu(e) pour votre réactivité, votre dynamisme commercial, votre sens du contact et du service\n* Maîtrise de l’anglais indispensable.\n\nVivez l’expérience de CHANEL !\n  \n  \nAfin de faciliter votre intégration au sein de la Maison, vous bénéficierez d’un parcours d’intégration, incluant notamment une formation à l’histoire et aux produits de la Maison.\n  \n  \nVous approfondirez vos connaissances Retail, et développerez votre communication en évoluant au contact de plusieurs services de la région Europe.\n  \n  \nA l’occasion d’événements, vous intégrerez une Communauté de Jeunes Talents et ainsi construirez votre réseau professionnel.\n  \n  \nProcessus de recrutement :\n  \n  \nCandidatez en ligne. Si votre profil est sélectionné, vous serez contacté(e) par l’équipe des Ressources Humaines pour un entretien téléphonique et un entretien RH. Sinon, vous recevrez un email vous informant du refus de votre candidature. Suite à un échange positif avec l’équipe des Ressources Humaines, vous rencontrerez le(s) manager(s) en charge du poste.\n  \n  \n**Stage de 5 mois**\n**Période : Mai - aôut 2023**\n**Lieu : Cannes**",
+"date_posted": "2026-12-06",
+"contract": "fulltime",
+"distance_km": 26.1,
+"fp": "c87df4c0a4f53b32",
+"first_seen": "2026-12-06T17:57:42+00:00",
+"parts": {
+"cv": 0.16,
+"domaine": 0.33,
+"titre": 0.6,
+"debut": 0.3,
+"duree": 1.0,
+"appris": 0.295
+},
+"duree_txt": "5 mois",
+"debut_txt": "mai",
+"mots": [
+"vente"
+],
+"score": 31,
+"autres_sources": []
 },
 {
 "id": "linkedin-4502533725",
@@ -2074,41 +2103,12 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.304
+"appris": 0.305
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [],
 "score": 30
-},
-{
-"id": "linkedin-4399149603",
-"source": "linkedin",
-"title": "STAGE - Assistant(e) de vente été 2023",
-"company": "CHANEL",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4399149603",
-"description": "Visionnaire, entrepreneuse et intrépide, Gabrielle Chanel a fait de la création son maître mot, cultivant l'art de se réinventer à chaque collection. Ce désir d'audace et de nouveauté s'est ancré dans l'ADN de CHANEL et nourrit encore aujourd'hui la tension permanente entre héritage et modernité.\n  \n  \nL'organisation de CHANEL repose sur le maillage de 3 divisions - la Mode, les Parfums Beauté, l'Horlogerie Joaillerie – de fonctions globales et d'une présence dans plus de 110 pays.\n  \n  \nMultinationale et décentralisée, la maison CHANEL offre de nombreuses possibilités de réalisation de soi à travers l'exercice de son métier.\n  \n  \nVos Missions :\n  \n  \nIntégré(e ) au sein de l’une de nos boutiques Mode :\n  \n  \n  \n\n* Vous vous appropriez et partagez le style unique de la maison CHANEL au sein d’un point de vente parisien\n* Vous garantissez l’excellence de l’expérience client en lien avec les valeurs de la Maison auprès d’une clientèle locale et internationale\n* Vous accompagnez chaque client en le mettant en confiance, lui offrant un service personnalisé et une attention sincère\n* Vous suscitez l’intérêt du client sur tous l’univers Mode de la Maison\n* Vous tissez une relation client à long terme\n* Vous participez à l’esprit d’équipe et à la performance du point de vente avec élégance, enthousiasme, modestie et ouverture d’esprit.\n\nProfil recherché :\n  \n  \n  \n\n* Issu (e) d’une formation supérieure (de Bac +2 à Bac +5)\n* Souhait de devenir un (e) professionnel(le) du conseil et de la vente dans l’univers du luxe\n* Vif intérêt pour la maison CHANEL, la mode et incarner les valeurs et les codes de la marque\n* Particulièrement attentif à l’environnement multiculturel, vous êtes reconnu(e) pour votre réactivité, votre dynamisme commercial, votre sens du contact et du service\n* Maîtrise de l’anglais indispensable.\n\nVivez l’expérience de CHANEL !\n  \n  \nAfin de faciliter votre intégration au sein de la Maison, vous bénéficierez d’un parcours d’intégration, incluant notamment une formation à l’histoire et aux produits de la Maison.\n  \n  \nVous approfondirez vos connaissances Retail, et développerez votre communication en évoluant au contact de plusieurs services de la région Europe.\n  \n  \nA l’occasion d’événements, vous intégrerez une Communauté de Jeunes Talents et ainsi construirez votre réseau professionnel.\n  \n  \nProcessus de recrutement :\n  \n  \nCandidatez en ligne. Si votre profil est sélectionné, vous serez contacté(e) par l’équipe des Ressources Humaines pour un entretien téléphonique et un entretien RH. Sinon, vous recevrez un email vous informant du refus de votre candidature. Suite à un échange positif avec l’équipe des Ressources Humaines, vous rencontrerez le(s) manager(s) en charge du poste.\n  \n  \n**Stage de 5 mois**\n**Période : Mai - aôut 2023**\n**Lieu : Cannes**",
-"date_posted": "2026-12-06",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "c87df4c0a4f53b32",
-"first_seen": "2026-12-06T17:57:42+00:00",
-"parts": {
-"cv": 0.16,
-"domaine": 0.33,
-"titre": 0.6,
-"debut": 0.3,
-"duree": 1.0,
-"appris": 0.292
-},
-"duree_txt": "5 mois",
-"debut_txt": "mai",
-"mots": [
-"vente"
-],
-"score": 30,
-"autres_sources": []
 },
 {
 "id": "linkedin-4498222293",
@@ -2129,7 +2129,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.295
+"appris": 0.3
 },
 "duree_txt": "4 mois",
 "debut_txt": "avril",
@@ -2157,7 +2157,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.26
+"appris": 0.265
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -2165,7 +2165,7 @@
 "achats",
 "commerciale"
 ],
-"score": 29
+"score": 30
 },
 {
 "id": "indeed-c599fe34d256ce67",
@@ -2186,7 +2186,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.236
+"appris": 0.24
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2215,7 +2215,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.285
+"appris": 0.289
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -2269,7 +2269,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.259
+"appris": 0.263
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2304,7 +2304,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.294
+"appris": 0.299
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2332,7 +2332,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.275
+"appris": 0.276
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2361,7 +2361,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.333
+"appris": 0.329
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2387,7 +2387,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.333
+"appris": 0.328
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2413,10 +2413,36 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.318
+"appris": 0.315
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
+"mots": [],
+"score": 29
+},
+{
+"id": "indeed-4f505204ca1963e3",
+"source": "indeed",
+"title": "Stage Communication Corporate & Digitale (H/F)",
+"company": "Virbac",
+"location": "Carros, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
+"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
+"date_posted": "2026-11-30",
+"contract": "internship",
+"distance_km": 11.4,
+"fp": "925289b68011c663",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.419,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.379
+},
+"duree_txt": "",
+"debut_txt": "",
 "mots": [],
 "score": 29
 },
@@ -2439,12 +2465,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.332
+"appris": 0.327
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 29
+"score": 28
 },
 {
 "id": "linkedin-4455796373",
@@ -2465,7 +2491,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.204
+"appris": 0.199
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2473,33 +2499,7 @@
 "operations",
 "opérations"
 ],
-"score": 29
-},
-{
-"id": "indeed-4f505204ca1963e3",
-"source": "indeed",
-"title": "Stage Communication Corporate & Digitale (H/F)",
-"company": "Virbac",
-"location": "Carros, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=4f505204ca1963e3",
-"description": "**Vivre ensemble une aventure humaine unique**\n\nLa santé animale est au cœur de la santé de la planète. Travailler chez Virbac signifie participer à une aventure humaine unique où l’engagement de chacun contribue à la faire progresser. Encourager la mobilité interne entre nos métiers et nos filiales, proposer des plans de développement individuels et construire un partenariat managers-collaborateurs basé sur la confiance sont autant de perspectives de motivation pour nos équipes. Nous leur offrons également un cadre de travail propice à l’exploration de nouveaux territoires et à l’équilibre entre vie professionnelle et personnelle. Enfin, permettre à nos collaborateurs de se mobiliser pour la santé animale, c’est aussi être à leur écoute, les aider à acquérir de nouveaux savoir-faire pour les préparer à nos enjeux de demain et favoriser une approche toujours plus responsable de notre activité.\n\n**Vos missions ?**\n------------------\n\nAu sein de la Direction de la Communication, vos missions seront polyvalentes et contribueront directement à renforcer l'image et la réputation du Groupe Virbac à travers le monde. Vos missions principales seront :\n\n1/ Communication corporate\n\n* Communication institutionnelle & Réputation : vous rédigez des notes d'analyse, de synthèse et de recommandations. Vous réalisez des benchmarks et des analyses concurrentielles pour nourrir les réflexions et plans d'actions. Vous assurez une veille d'actualité pour anticiper et identifier des sujets d'intérêt. Vous soutenez la rédaction de communiqués de presse et les actions de relations presse.\n* Communication interne & Culture d'entreprise : vous êtes le moteur de l'engagement de nos collaborateurs à travers le monde. Vous imaginez, concevez et déployez des initiatives internes innovantes pour fédérer nos équipes. Vous suivez l'adoption de nos outils collaboratifs et évaluez l'impact de ces actions via des indicateurs précis.\n\n2/ Communication digitale\n\n* Écosystème digital & Projets de refonte : vous participez activement au pilotage opérationnel de nos sites et plateformes (internes et externes). En tant que contributeur(trice) au projet stratégique de refonte de nos plateformes, vous aidez à la réflexion sur le parcours utilisateur (UX), à l'optimisation des contenus (SEO, GEO) et veillez à la bonne interconnexion technique et éditoriale entre nos différents outils.\n* Social media & Création de contenus : vous contribuez activement à la coordination du calendrier éditorial, en assurant la coordination des contenus sur les différents supports, et animez nos communautés, avec un focus majeur sur LinkedIn et YouTube. Vous prenez en charge la production des contenus de bout en bout : rédaction, conception des visuels et montage de vidéos courtes adaptées aux nouveaux codes du web (interviews d'experts, formats snack content). Vous contribuez également au déploiement du programme d'ambassadeurs internes.\n* E-réputation & Analyse de la performance : vous assurez une veille active de notre e-réputation et des tendances digitales. Vous pilotez le suivi des indicateurs de performance (reach, engagement, trafic web) via la production de tableaux de bord mensuels, afin de mesurer l'impact de nos actions et de proposer des optimisations concrètes à la direction.\n\n**Votre profil ?**\n------------------\n\n* Formation : étudiant(e) en Master (Sciences Po, École de Commerce ou Université, École de Communication, Celsa), en stage de fin d'études ou césure (Bac+4/5).\n* Langues : compte tenu de notre dimension internationale, un bon niveau d'anglais (oral et écrit) est indispensable, en plus d'une aisance à l'écrit et à l'oral en français.\n* Hard skills : maîtrise avancée des outils bureautiques (suite Google) et des codes des réseaux sociaux.\n* Soft skills : doté(e) d'une excellente rédaction et d'un bon sens relationnel, vous faites preuve de diplomatie, d'écoute et de proactivité. Votre curiosité pour les enjeux de santé et de société, alliée à votre esprit d'équipe, fera la différence.\n\nVirbac offre de nombreuses opportunités de carrière, grâce à la diversité de ses métiers et à leur dimension internationale.\n\nRejoindre Virbac, c'est intégrer des équipes dynamiques et ambitieuses.\n\nJoignez votre talent au nôtre !",
-"date_posted": "2026-11-30",
-"contract": "internship",
-"distance_km": 11.4,
-"fp": "925289b68011c663",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.419,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.383
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 29
+"score": 28
 },
 {
 "id": "linkedin-4502723960",
@@ -2520,7 +2520,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.248
+"appris": 0.251
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -2546,7 +2546,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.331
+"appris": 0.332
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2572,7 +2572,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.352
+"appris": 0.35
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2598,12 +2598,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.336
+"appris": 0.33
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 28
+"score": 27
 },
 {
 "id": "linkedin-4502875798",
@@ -2624,12 +2624,12 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.236
+"appris": 0.233
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [],
-"score": 28
+"score": 27
 },
 {
 "id": "linkedin-4504143506",
@@ -2678,7 +2678,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.24
+"appris": 0.239
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2706,7 +2706,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.208
+"appris": 0.204
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2734,7 +2734,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.32
+"appris": 0.311
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2760,7 +2760,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.35,
-"appris": 0.302
+"appris": 0.303
 },
 "duree_txt": "3 mois",
 "debut_txt": "",
@@ -2788,7 +2788,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.22
+"appris": 0.219
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2816,7 +2816,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.312
+"appris": 0.308
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2842,7 +2842,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.216
+"appris": 0.213
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2871,7 +2871,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.276
+"appris": 0.269
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2897,7 +2897,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.219
+"appris": 0.218
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2906,33 +2906,6 @@
 "commerciale"
 ],
 "score": 26
-},
-{
-"id": "indeed-22dc826ed0b5b0dd",
-"source": "indeed",
-"title": "Stage - assistant(e) marketing stagiaire - h/f",
-"company": "MICROMANIA ZING",
-"location": "Valbonne, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=22dc826ed0b5b0dd",
-"description": "Valbonne\n\n**L'entreprise**\n----------------\n\nLancé il y a 40 ans, Micromania s'est vite imposé comme le leader dans la distribution des jeux vidéo en France. 2017 marque le début d'une nouvelle et grande aventure. Nous partons à la conquête d'un marché plus large dépassant le jeu vidéo : l'univers de la Pop Culture, avec l'ambition d'en devenir le numéro 1.\n\nEt pour mener à bien ce projet, nous transformons l'entreprise au service d'une nouvelle vision : libérer le pouvoir de l'imagination !Parce qu'il n'y a pas d'âge pour enfiler un masque de Spiderman, brandir un sabre laser ou affronter démons et dragons, aujourd'hui tous les fans de la Pop Culture ont enfin l'enseigne qui leur permet de vivre pleinement leurs passions.\n\n1200 collaborateurs, plus de 300 magasins, un site e-commerce, une appli mobile, 10000 références de produits issus des plus grandes licences (Star Wars, Marvel, Nintendo....), 3.4 millions de clients actifs et une communauté qui ne cesse de croître. Notre culture entrepreneuriale focalisée autour de l'action et des résultats, l'encadrement terrain structuré, la performance et la réactivité de notre logistique, ainsi que notre forte présence dans le e-commerce et le digital, sont autant d'atouts que nous cultivons chaque instant.\n\nMais notre vraie force, c'est d'être proche de nos clients, de partager leurs passions et d'avoir la volonté de répondre à leurs attentes les plus folles en matière de jeux vidéo et de Pop Culture.\n\nTous nos emplois sont ouverts aux personnes en situation de handicap, quel que soit le type de contrat et quel que soit le type de handicap, sous réserve que le candidat possède les compétences, le savoir-être et les aptitudes requis pour le poste.\n\n**À propos du poste**\n---------------------\n\nRattaché(e) aux Responsables Marketing, vous participerez aux temps forts de l’enseigne (lancements de jeux, nouvelles extensions TCG, soldes, opérations commerciales…) et aurez pour principales missions :\n\n* Participer à la planification et à la création des supports de communication (print, digital, vidéo, réseaux sociaux) ;\n\n* Concevoir des outils d’aide à la vente pour le réseau de magasins (newsletters, présentations de lancement, fiches produits) ;\n\n* Réaliser les reportings et bilans de campagnes à destination des éditeurs et ayants droit ;\n\n* Coordonner et suivre les animations en magasin (reporting, contenus photo et vidéo).\n\n**Profil recherché**\n--------------------\n\n**Formation :** M1 / M2 en école de commerce ou à l’université, spécialisation Marketing\n\n**Expérience :** une première expérience en marketing ou en communication (stage, alternance, projet associatif) est un plus\n\n**Compétences recherchées :**\n\n* Forte appétence pour le jeu vidéo, le TCG et la pop culture : vous suivez les sorties et savez ce qui fait réagir les fans ;\n\n* Intérêt prononcé pour le marketing et la créativité ;\n\n* Capacité à gérer des projets en autonomie, avec proactivité et rigueur ;\n\n* Bonnes capacités d’analyse et de synthèse ;\n\n* Très bonne maîtrise de la communication écrite et orale, orthographe irréprochable ;\n\n* Sens relationnel, pour travailler avec de nombreux services et collaborateurs.\n\n**Outils informatiques :**\n\n* Maîtrise du pack Microsoft Office, en particulier PowerPoint et Excel ;\n\n* Pratique des outils d’IA générative (rédaction, visuels, synthèse) ;\n\n* Appréciés : Canva, Suite Adobe (Photoshop, Premiere Pro) ou CapCut.\n\n  \n\n**Informations pratiques**\n\n**Lieu :** siège social de l’entreprise, Valbonne / Sophia-Antipolis (06)\n\n**Durée :** 6 mois, à partir de début mars 2027\n\n**Recrutement :** entretiens au siège social ou en visioconférence\n\n  \n\n**Pour postuler**\n\nEnvoyez votre CV, accompagné d’une lettre de motivation qui mettra en avant, en quelques lignes, votre dernier coup de cœur jeu vidéo ou pop culture (et d’un portfolio si vous en avez un).\n\n**Compétences requises**\n------------------------\n\nDéfinir une stratégie de marketing relationnelÉlaborer une stratégie de marketing digitalDéfinir une stratégie de développement de produitsDéfinir une stratégie de développement de la marque employeurRéaliser une étude marketingConcevoir des modèles de détection des insights consommateursAnalyser les insights et les usages des consommateursQualifier le potentiel des grands donateursDéfinir les cibles grands donateursÉlaborer une stratégie grands donateurs\n\n#### **ℹ️ Infos de l'offre**\n\nPubliée le 21/12/2026\n\nStage - 6 moisTemps pleinDébutant acceptéPermis non obligatoireBac +5\n\n#### **Salaire brut**\n\nÀ définir suivant profil\n\n#### **Prise de poste**\n\n01/03/2027\n\n#### **Avantages**\n\nTickets restaurant",
-"date_posted": "2026-12-21",
-"contract": "internship",
-"distance_km": 21.8,
-"fp": "b04285659ae3e4b2",
-"first_seen": "2026-12-21T11:57:10+00:00",
-"parts": {
-"cv": 0.725,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.2
-},
-"duree_txt": "6 mois",
-"debut_txt": "mars",
-"mots": [],
-"score": 25,
-"autres_sources": []
 },
 {
 "id": "linkedin-4475218579",
@@ -2958,13 +2931,40 @@
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 25,
+"score": 26,
 "autres_sources": [
 {
 "source": "indeed",
 "url": "https://fr.indeed.com/viewjob?jk=a811392b05dc4c14"
 }
 ]
+},
+{
+"id": "indeed-22dc826ed0b5b0dd",
+"source": "indeed",
+"title": "Stage - assistant(e) marketing stagiaire - h/f",
+"company": "MICROMANIA ZING",
+"location": "Valbonne, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=22dc826ed0b5b0dd",
+"description": "Valbonne\n\n**L'entreprise**\n----------------\n\nLancé il y a 40 ans, Micromania s'est vite imposé comme le leader dans la distribution des jeux vidéo en France. 2017 marque le début d'une nouvelle et grande aventure. Nous partons à la conquête d'un marché plus large dépassant le jeu vidéo : l'univers de la Pop Culture, avec l'ambition d'en devenir le numéro 1.\n\nEt pour mener à bien ce projet, nous transformons l'entreprise au service d'une nouvelle vision : libérer le pouvoir de l'imagination !Parce qu'il n'y a pas d'âge pour enfiler un masque de Spiderman, brandir un sabre laser ou affronter démons et dragons, aujourd'hui tous les fans de la Pop Culture ont enfin l'enseigne qui leur permet de vivre pleinement leurs passions.\n\n1200 collaborateurs, plus de 300 magasins, un site e-commerce, une appli mobile, 10000 références de produits issus des plus grandes licences (Star Wars, Marvel, Nintendo....), 3.4 millions de clients actifs et une communauté qui ne cesse de croître. Notre culture entrepreneuriale focalisée autour de l'action et des résultats, l'encadrement terrain structuré, la performance et la réactivité de notre logistique, ainsi que notre forte présence dans le e-commerce et le digital, sont autant d'atouts que nous cultivons chaque instant.\n\nMais notre vraie force, c'est d'être proche de nos clients, de partager leurs passions et d'avoir la volonté de répondre à leurs attentes les plus folles en matière de jeux vidéo et de Pop Culture.\n\nTous nos emplois sont ouverts aux personnes en situation de handicap, quel que soit le type de contrat et quel que soit le type de handicap, sous réserve que le candidat possède les compétences, le savoir-être et les aptitudes requis pour le poste.\n\n**À propos du poste**\n---------------------\n\nRattaché(e) aux Responsables Marketing, vous participerez aux temps forts de l’enseigne (lancements de jeux, nouvelles extensions TCG, soldes, opérations commerciales…) et aurez pour principales missions :\n\n* Participer à la planification et à la création des supports de communication (print, digital, vidéo, réseaux sociaux) ;\n\n* Concevoir des outils d’aide à la vente pour le réseau de magasins (newsletters, présentations de lancement, fiches produits) ;\n\n* Réaliser les reportings et bilans de campagnes à destination des éditeurs et ayants droit ;\n\n* Coordonner et suivre les animations en magasin (reporting, contenus photo et vidéo).\n\n**Profil recherché**\n--------------------\n\n**Formation :** M1 / M2 en école de commerce ou à l’université, spécialisation Marketing\n\n**Expérience :** une première expérience en marketing ou en communication (stage, alternance, projet associatif) est un plus\n\n**Compétences recherchées :**\n\n* Forte appétence pour le jeu vidéo, le TCG et la pop culture : vous suivez les sorties et savez ce qui fait réagir les fans ;\n\n* Intérêt prononcé pour le marketing et la créativité ;\n\n* Capacité à gérer des projets en autonomie, avec proactivité et rigueur ;\n\n* Bonnes capacités d’analyse et de synthèse ;\n\n* Très bonne maîtrise de la communication écrite et orale, orthographe irréprochable ;\n\n* Sens relationnel, pour travailler avec de nombreux services et collaborateurs.\n\n**Outils informatiques :**\n\n* Maîtrise du pack Microsoft Office, en particulier PowerPoint et Excel ;\n\n* Pratique des outils d’IA générative (rédaction, visuels, synthèse) ;\n\n* Appréciés : Canva, Suite Adobe (Photoshop, Premiere Pro) ou CapCut.\n\n  \n\n**Informations pratiques**\n\n**Lieu :** siège social de l’entreprise, Valbonne / Sophia-Antipolis (06)\n\n**Durée :** 6 mois, à partir de début mars 2027\n\n**Recrutement :** entretiens au siège social ou en visioconférence\n\n  \n\n**Pour postuler**\n\nEnvoyez votre CV, accompagné d’une lettre de motivation qui mettra en avant, en quelques lignes, votre dernier coup de cœur jeu vidéo ou pop culture (et d’un portfolio si vous en avez un).\n\n**Compétences requises**\n------------------------\n\nDéfinir une stratégie de marketing relationnelÉlaborer une stratégie de marketing digitalDéfinir une stratégie de développement de produitsDéfinir une stratégie de développement de la marque employeurRéaliser une étude marketingConcevoir des modèles de détection des insights consommateursAnalyser les insights et les usages des consommateursQualifier le potentiel des grands donateursDéfinir les cibles grands donateursÉlaborer une stratégie grands donateurs\n\n#### **ℹ️ Infos de l'offre**\n\nPubliée le 21/12/2026\n\nStage - 6 moisTemps pleinDébutant acceptéPermis non obligatoireBac +5\n\n#### **Salaire brut**\n\nÀ définir suivant profil\n\n#### **Prise de poste**\n\n01/03/2027\n\n#### **Avantages**\n\nTickets restaurant",
+"date_posted": "2026-12-21",
+"contract": "internship",
+"distance_km": 21.8,
+"fp": "b04285659ae3e4b2",
+"first_seen": "2026-12-21T11:57:10+00:00",
+"parts": {
+"cv": 0.725,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.198
+},
+"duree_txt": "6 mois",
+"debut_txt": "mars",
+"mots": [],
+"score": 25,
+"autres_sources": []
 },
 {
 "id": "indeed-5a8ab3317f127972",
@@ -2985,7 +2985,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.195
+"appris": 0.192
 },
 "duree_txt": "4 à 5 mois",
 "debut_txt": "avril",
@@ -3014,7 +3014,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.303
+"appris": 0.297
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3040,7 +3040,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.225
+"appris": 0.222
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -3052,32 +3052,6 @@
 "gestion des stocks",
 "inventory"
 ],
-"score": 25
-},
-{
-"id": "linkedin-4492693219",
-"source": "linkedin",
-"title": "Stage Gestion du service Client H/F – Mars 2027",
-"company": "Barrière",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4492693219",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 26.1,
-"fp": "7edb1fde75a6e3c8",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.833,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 0.6,
-"appris": 0.23
-},
-"duree_txt": "",
-"debut_txt": "mars",
-"mots": [],
 "score": 25
 },
 {
@@ -3099,12 +3073,38 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.251
+"appris": 0.249
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
 "score": 25
+},
+{
+"id": "linkedin-4492693219",
+"source": "linkedin",
+"title": "Stage Gestion du service Client H/F – Mars 2027",
+"company": "Barrière",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4492693219",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 26.1,
+"fp": "7edb1fde75a6e3c8",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.833,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 0.6,
+"appris": 0.226
+},
+"duree_txt": "",
+"debut_txt": "mars",
+"mots": [],
+"score": 24
 },
 {
 "id": "linkedin-4478138512",
@@ -3125,7 +3125,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.273
+"appris": 0.27
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -3151,7 +3151,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.175
+"appris": 0.173
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3184,7 +3184,7 @@
 "titre": 0.6,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.183
+"appris": 0.181
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -3238,7 +3238,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.281
+"appris": 0.278
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3292,14 +3292,14 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.228
+"appris": 0.223
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
 "mots": [
 "vente"
 ],
-"score": 24
+"score": 23
 },
 {
 "id": "linkedin-4495548256",
@@ -3320,12 +3320,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.283
+"appris": 0.278
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 24
+"score": 23
 },
 {
 "id": "indeed-a98fecc43ede2329",
@@ -3346,7 +3346,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.252
+"appris": 0.25
 },
 "duree_txt": "1 à 4 mois",
 "debut_txt": "",
@@ -3398,35 +3398,9 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.203
+"appris": 0.197
 },
 "duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 23
-},
-{
-"id": "linkedin-4488139978",
-"source": "linkedin",
-"title": "Stage – Ingénieur Gestion et Mise à jour des Protocoles & Certifications – H/F",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4488139978",
-"description": "",
-"date_posted": "2026-11-27",
-"contract": "",
-"distance_km": 26.1,
-"fp": "7323fd2247c1e676",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.712,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.242
-},
-"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 23
@@ -3450,7 +3424,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.26
+"appris": 0.256
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3476,7 +3450,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.197
+"appris": 0.201
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -3519,6 +3493,32 @@
 ]
 },
 {
+"id": "linkedin-4488139978",
+"source": "linkedin",
+"title": "Stage – Ingénieur Gestion et Mise à jour des Protocoles & Certifications – H/F",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4488139978",
+"description": "",
+"date_posted": "2026-11-27",
+"contract": "",
+"distance_km": 26.1,
+"fp": "7323fd2247c1e676",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.712,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.233
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 22
+},
+{
 "id": "indeed-4c545a2081c71cfd",
 "source": "indeed",
 "title": "Stage – Assistant(e) Marketing & Communication Digitale F/H",
@@ -3537,7 +3537,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.202
+"appris": 0.197
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3545,7 +3545,7 @@
 "commerciale",
 "sales"
 ],
-"score": 23
+"score": 22
 },
 {
 "id": "indeed-00cf3cd06afd69db",
@@ -3566,7 +3566,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.172
+"appris": 0.173
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -3592,7 +3592,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.35,
-"appris": 0.214
+"appris": 0.21
 },
 "duree_txt": "2 à 3 mois",
 "debut_txt": "janvier",
@@ -3618,7 +3618,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.35,
-"appris": 0.209
+"appris": 0.207
 },
 "duree_txt": "1 à 3 mois",
 "debut_txt": "février",
@@ -3646,7 +3646,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.181
+"appris": 0.183
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -3678,7 +3678,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.231
+"appris": 0.233
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3704,7 +3704,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.35,
-"appris": 0.2
+"appris": 0.202
 },
 "duree_txt": "3 mois",
 "debut_txt": "juin",
@@ -3732,7 +3732,7 @@
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.213
+"appris": 0.211
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -3758,7 +3758,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.159
+"appris": 0.154
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3786,7 +3786,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.171
+"appris": 0.168
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -3812,7 +3812,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.21
+"appris": 0.207
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3838,12 +3838,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.238
+"appris": 0.229
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 21
+"score": 20
 },
 {
 "id": "linkedin-4464306037",
@@ -3859,12 +3859,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.908,
+"cv": 0.912,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.14
+"appris": 0.139
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -3885,12 +3885,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.912,
+"cv": 0.908,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.14
+"appris": 0.139
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -3916,7 +3916,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.124
+"appris": 0.121
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -3942,7 +3942,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.171
+"appris": 0.172
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -3968,7 +3968,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.227
+"appris": 0.224
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
@@ -3994,7 +3994,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.228
+"appris": 0.226
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4020,12 +4020,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.234
+"appris": 0.225
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 19
 },
 {
 "id": "indeed-016a5da27faf053c",
@@ -4054,32 +4054,6 @@
 "score": 19
 },
 {
-"id": "linkedin-4494629465",
-"source": "linkedin",
-"title": "STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H",
-"company": "STMicroelectronics France",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494629465",
-"description": "",
-"date_posted": "2026-11-25",
-"contract": "",
-"distance_km": 16.0,
-"fp": "68aa3fe65baf991e",
-"first_seen": "2026-11-30T21:28:44+00:00",
-"parts": {
-"cv": 0.271,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.22
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
 "id": "linkedin-4496722126",
 "source": "linkedin",
 "title": "Stage chef de projets télécom F/H",
@@ -4098,7 +4072,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.229
+"appris": 0.219
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4124,33 +4098,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.203
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4495807222",
-"source": "linkedin",
-"title": "STAGE  TFE/PFE -  Assistant  Conducteur de travaux F/H",
-"company": "VINCI Construction France",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4495807222",
-"description": "",
-"date_posted": "2026-11-27",
-"contract": "",
-"distance_km": 0.0,
-"fp": "d65d108623a88553",
-"first_seen": "2026-11-30T21:00:04+00:00",
-"parts": {
-"cv": 0.485,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.201
+"appris": 0.198
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4176,7 +4124,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.143
+"appris": 0.145
 },
 "duree_txt": "6 mois",
 "debut_txt": "décembre",
@@ -4257,7 +4205,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.225
+"appris": 0.212
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4283,12 +4231,64 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.141
+"appris": 0.142
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
 "mots": [],
 "score": 19
+},
+{
+"id": "linkedin-4494629465",
+"source": "linkedin",
+"title": "STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H",
+"company": "STMicroelectronics France",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494629465",
+"description": "",
+"date_posted": "2026-11-25",
+"contract": "",
+"distance_km": 16.0,
+"fp": "68aa3fe65baf991e",
+"first_seen": "2026-11-30T21:28:44+00:00",
+"parts": {
+"cv": 0.271,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.207
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
+},
+{
+"id": "linkedin-4495807222",
+"source": "linkedin",
+"title": "STAGE  TFE/PFE -  Assistant  Conducteur de travaux F/H",
+"company": "VINCI Construction France",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4495807222",
+"description": "",
+"date_posted": "2026-11-27",
+"contract": "",
+"distance_km": 0.0,
+"fp": "d65d108623a88553",
+"first_seen": "2026-11-30T21:00:04+00:00",
+"parts": {
+"cv": 0.485,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.193
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 18
 },
 {
 "id": "linkedin-4499428010",
@@ -4309,7 +4309,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.196
+"appris": 0.191
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4335,7 +4335,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.179
+"appris": 0.175
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4361,7 +4361,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.192
+"appris": 0.187
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4387,7 +4387,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.214
+"appris": 0.207
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4413,12 +4413,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.214
+"appris": 0.207
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 18
+"score": 17
 },
 {
 "id": "linkedin-4488883903",
@@ -4439,12 +4439,12 @@
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.165
+"appris": 0.161
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "mai",
 "mots": [],
-"score": 18
+"score": 17
 },
 {
 "id": "linkedin-4496948592",
@@ -4465,7 +4465,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.194
+"appris": 0.188
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4491,7 +4491,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.147
+"appris": 0.146
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4517,33 +4517,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.188
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 17
-},
-{
-"id": "linkedin-4483198388",
-"source": "linkedin",
-"title": "Stage PFE - Ingénieur travaux H/F",
-"company": "NGE - BTP",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4483198388",
-"description": "",
-"date_posted": "2026-12-06",
-"contract": "",
-"distance_km": 0.0,
-"fp": "81fac509a31be797",
-"first_seen": "2026-12-06T12:00:05+00:00",
-"parts": {
-"cv": 0.408,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.175
+"appris": 0.187
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4569,39 +4543,11 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.142
+"appris": 0.143
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 17
-},
-{
-"id": "linkedin-4503748116",
-"source": "linkedin",
-"title": "Stagiaire -  Agent(e) de Réservation H/F saison estivale",
-"company": "Le Domaine du Mas de Pierre",
-"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4503748116",
-"description": "Description de l'entreprise\n  \n  \n**Stagiaire - Reservation H/F à partir du 1er mai - Le domaine du Mas de Pierre**\n**Le Domaine du Mas de Pierre**\nest un hôtel 5\\* composé de 9 authentiques bastides, proposant 76 chambres et suites avec jardin privatif ou terrasse. L'hôtel dispose d’un lagon avec une plage de sable fin et une eau turquoise, de 3 piscines, ainsi qu’un superbe spa de 2 000 m² dédié au bien-être et à la détente, comprenant un espace fitness. Le Domaine offre également diverses options de restauration, dont un bistrot « Lis Orto », un restaurant gastronomique « La Table de Pierre », une paillote plage, un room service disponible 24h/24, ainsi qu’un petit déjeuner buffet gourmand selon les saisons. Le Domaine du Mas de Pierre s’étend sur un jardin provençal de 4 hectares et propose également des salons de réunions modulables de 180 m², ainsi qu’un club enfant, « Le Jardin d’Alice ».\n  \n  \nTravaillez dans une atmosphère paradisiaque, entourée d’un lagon, de piscines, de jardins féeriques, et d’une ambiance conviviale, où nous ne perdons jamais de vue ce qui est le plus important à nos yeux : le bien-être et l’épanouissement de tous, que ce soient nos clients, nos partenaires ou nos collègues.\n  \n  \nRejoindre Le Domaine du Mas de Pierre, c’est intégrer SFH, un groupe hôtelier français indépendant, dont la signature « créateur de souvenirs » anime son fondateur et sa direction depuis 1986.\n  \n  \n**Le groupe SFH**\nc’est une collection d’hôtels haut de gamme qui comprend : le Pullman de Montpellier, La Villa Haussmann à Paris 8, La Bastide de Biot à Biot (06), Le Grand Hôtel Thalasso & Spa à Saint-Jean-de-Luz (64), ainsi que le Domaine du Mas de Pierre à Saint-Paul-de-Vence (06).\n  \n  \n**Le Domaine du Mas de Pierre**\nest à la recherche de son/sa futur(e)\n**Stagiaire Agent de Réservation H/F**\nDescription du poste\n  \n  \n**Vos missions tout au long du stage :**\nAu sein du service réservation du Domaine du Mas de Pierre, vous participerez aux missions suivantes :\n  \n  \n**La prise de réservations :**\n\n* Prise de réservations par email et téléphone, propositions de séjours\n* Prendre en considération, cibler, traiter et finaliser les demandes de réservations sur le logiciel dédié\n* Renseigner le client sur les prestations et les conditions de séjour\n* Travailler en collaboration avec la réception\n* Diriger vers le service commercial les demandes groupes\n* Constituer le dossier administratif du client, vérifier les garanties\n* Se charger d’envoyer et de réceptionner le bon de réservation société\n* Effectuer les tâches comptables\n* Procéder de façon réactive en situation de délogements éventuels\n\n**Qualifications**\n**N’attendez plus et venez nous rejoindre si vous êtes :**\n\n* Autonomie\n* Flexibilité\n* Dynamique\n* Capacité managériale\n* Bon relationnel\n* Sens de l’organisation et des priorités\n* Capacité d'adaptation\n* Réactivité\n* Rigueur et sens du service\n* Souriant\n* Discretion\n* Excellente présentation\n* Anglais courant (oral & ecrit)\n\nInformations supplémentaires\n  \n  \n**Travailler avec nous, c’est bénéficier de ?**\n\n* Deux jours de repos consécutifs – service continu\n* Tenues de travail fournies et entretenues par nos soins\n* Parking gratuit, sécurisé avec bornes de recharge électrique à disposition\n* Logement du personnel à disposition à 200 mètres du Domaine (CDD et Stagiaires)\n* Possibilité de formation en interne\n* Parcours d’intégration dans l’ensemble du Domaine\n* Incentives organisées\n* Fêtes du personnel\n* Cafet’ ouvert 7/7\n* Engagement écologique\n* Nombreux avantages loisirs grâce à notre CSE\n* Appartenance au groupe SFH\n* Accès au SPA et à l'espace fitness à tous nos collaborateurs 1x par semaine\n* 39h/semaine\n* Poste : présentiel\n* Possibilité d’être logé\n\n**Notre processus de recrutement :**\n\n* 1ère étape : Un entretien téléphonique\n* 2ème étape : Validation de votre embauche et début de votre parcours d’intégration\n\nÀ compétences égales, le poste est ouvert aux personnes en situation de handicap.",
-"date_posted": "2026-12-17",
-"contract": "contract",
-"distance_km": 11.6,
-"fp": "79535544851e995d",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.117,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 0.3,
-"duree": 0.6,
-"appris": 0.178
-},
-"duree_txt": "",
-"debut_txt": "mai",
-"mots": [
-"commercial"
-],
 "score": 17
 },
 {
@@ -4623,12 +4569,66 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.175
+"appris": 0.171
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 17
+},
+{
+"id": "linkedin-4483198388",
+"source": "linkedin",
+"title": "Stage PFE - Ingénieur travaux H/F",
+"company": "NGE - BTP",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4483198388",
+"description": "",
+"date_posted": "2026-12-06",
+"contract": "",
+"distance_km": 0.0,
+"fp": "81fac509a31be797",
+"first_seen": "2026-12-06T12:00:05+00:00",
+"parts": {
+"cv": 0.408,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.167
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 16
+},
+{
+"id": "linkedin-4503748116",
+"source": "linkedin",
+"title": "Stagiaire -  Agent(e) de Réservation H/F saison estivale",
+"company": "Le Domaine du Mas de Pierre",
+"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4503748116",
+"description": "Description de l'entreprise\n  \n  \n**Stagiaire - Reservation H/F à partir du 1er mai - Le domaine du Mas de Pierre**\n**Le Domaine du Mas de Pierre**\nest un hôtel 5\\* composé de 9 authentiques bastides, proposant 76 chambres et suites avec jardin privatif ou terrasse. L'hôtel dispose d’un lagon avec une plage de sable fin et une eau turquoise, de 3 piscines, ainsi qu’un superbe spa de 2 000 m² dédié au bien-être et à la détente, comprenant un espace fitness. Le Domaine offre également diverses options de restauration, dont un bistrot « Lis Orto », un restaurant gastronomique « La Table de Pierre », une paillote plage, un room service disponible 24h/24, ainsi qu’un petit déjeuner buffet gourmand selon les saisons. Le Domaine du Mas de Pierre s’étend sur un jardin provençal de 4 hectares et propose également des salons de réunions modulables de 180 m², ainsi qu’un club enfant, « Le Jardin d’Alice ».\n  \n  \nTravaillez dans une atmosphère paradisiaque, entourée d’un lagon, de piscines, de jardins féeriques, et d’une ambiance conviviale, où nous ne perdons jamais de vue ce qui est le plus important à nos yeux : le bien-être et l’épanouissement de tous, que ce soient nos clients, nos partenaires ou nos collègues.\n  \n  \nRejoindre Le Domaine du Mas de Pierre, c’est intégrer SFH, un groupe hôtelier français indépendant, dont la signature « créateur de souvenirs » anime son fondateur et sa direction depuis 1986.\n  \n  \n**Le groupe SFH**\nc’est une collection d’hôtels haut de gamme qui comprend : le Pullman de Montpellier, La Villa Haussmann à Paris 8, La Bastide de Biot à Biot (06), Le Grand Hôtel Thalasso & Spa à Saint-Jean-de-Luz (64), ainsi que le Domaine du Mas de Pierre à Saint-Paul-de-Vence (06).\n  \n  \n**Le Domaine du Mas de Pierre**\nest à la recherche de son/sa futur(e)\n**Stagiaire Agent de Réservation H/F**\nDescription du poste\n  \n  \n**Vos missions tout au long du stage :**\nAu sein du service réservation du Domaine du Mas de Pierre, vous participerez aux missions suivantes :\n  \n  \n**La prise de réservations :**\n\n* Prise de réservations par email et téléphone, propositions de séjours\n* Prendre en considération, cibler, traiter et finaliser les demandes de réservations sur le logiciel dédié\n* Renseigner le client sur les prestations et les conditions de séjour\n* Travailler en collaboration avec la réception\n* Diriger vers le service commercial les demandes groupes\n* Constituer le dossier administratif du client, vérifier les garanties\n* Se charger d’envoyer et de réceptionner le bon de réservation société\n* Effectuer les tâches comptables\n* Procéder de façon réactive en situation de délogements éventuels\n\n**Qualifications**\n**N’attendez plus et venez nous rejoindre si vous êtes :**\n\n* Autonomie\n* Flexibilité\n* Dynamique\n* Capacité managériale\n* Bon relationnel\n* Sens de l’organisation et des priorités\n* Capacité d'adaptation\n* Réactivité\n* Rigueur et sens du service\n* Souriant\n* Discretion\n* Excellente présentation\n* Anglais courant (oral & ecrit)\n\nInformations supplémentaires\n  \n  \n**Travailler avec nous, c’est bénéficier de ?**\n\n* Deux jours de repos consécutifs – service continu\n* Tenues de travail fournies et entretenues par nos soins\n* Parking gratuit, sécurisé avec bornes de recharge électrique à disposition\n* Logement du personnel à disposition à 200 mètres du Domaine (CDD et Stagiaires)\n* Possibilité de formation en interne\n* Parcours d’intégration dans l’ensemble du Domaine\n* Incentives organisées\n* Fêtes du personnel\n* Cafet’ ouvert 7/7\n* Engagement écologique\n* Nombreux avantages loisirs grâce à notre CSE\n* Appartenance au groupe SFH\n* Accès au SPA et à l'espace fitness à tous nos collaborateurs 1x par semaine\n* 39h/semaine\n* Poste : présentiel\n* Possibilité d’être logé\n\n**Notre processus de recrutement :**\n\n* 1ère étape : Un entretien téléphonique\n* 2ème étape : Validation de votre embauche et début de votre parcours d’intégration\n\nÀ compétences égales, le poste est ouvert aux personnes en situation de handicap.",
+"date_posted": "2026-12-17",
+"contract": "contract",
+"distance_km": 11.6,
+"fp": "79535544851e995d",
+"first_seen": "2026-12-17T17:48:51+00:00",
+"parts": {
+"cv": 0.117,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 0.3,
+"duree": 0.6,
+"appris": 0.175
+},
+"duree_txt": "",
+"debut_txt": "mai",
+"mots": [
+"commercial"
+],
+"score": 16
 },
 {
 "id": "linkedin-4501058021",
@@ -4649,12 +4649,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.184
+"appris": 0.177
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
 },
 {
 "id": "linkedin-4497828183",
@@ -4675,12 +4675,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.192
+"appris": 0.162
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 17
+"score": 16
 },
 {
 "id": "linkedin-4483894726",
@@ -4701,7 +4701,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.161
+"appris": 0.156
 },
 "duree_txt": "",
 "debut_txt": "janvier",
@@ -4727,85 +4727,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.13
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4486141942",
-"source": "linkedin",
-"title": "Stage PFE - Ingénieur travaux GTI H/F",
-"company": "NGE - BTP",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4483198388",
-"description": "",
-"date_posted": "2026-12-06",
-"contract": "",
-"distance_km": 0.0,
-"fp": "81fac509a31be797",
-"first_seen": "2026-12-06T12:00:05+00:00",
-"parts": {
-"cv": 0.351,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.163
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4500438741",
-"source": "linkedin",
-"title": "Stage – Ingénieur vision par ordinateur et imagerie médicale (H/F)",
-"company": "Quantificare",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4500438741",
-"description": "",
-"date_posted": "2026-12-09",
-"contract": "",
-"distance_km": 16.0,
-"fp": "449188e46dc64e78",
-"first_seen": "2026-12-10T07:01:06+00:00",
-"parts": {
-"cv": 0.108,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.184
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 16
-},
-{
-"id": "linkedin-4476830941",
-"source": "linkedin",
-"title": "Stagiaire Résidence",
-"company": "EF",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4476830941",
-"description": "",
-"date_posted": "2026-12-13",
-"contract": "",
-"distance_km": 0.0,
-"fp": "4b339411ded38f0e",
-"first_seen": "2026-12-14T07:16:09+00:00",
-"parts": {
-"cv": 0.282,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.166
+"appris": 0.126
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4831,12 +4753,90 @@
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.149
+"appris": 0.146
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "mai",
 "mots": [],
 "score": 16
+},
+{
+"id": "linkedin-4486141942",
+"source": "linkedin",
+"title": "Stage PFE - Ingénieur travaux GTI H/F",
+"company": "NGE - BTP",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4483198388",
+"description": "",
+"date_posted": "2026-12-06",
+"contract": "",
+"distance_km": 0.0,
+"fp": "81fac509a31be797",
+"first_seen": "2026-12-06T12:00:05+00:00",
+"parts": {
+"cv": 0.351,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.157
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
+},
+{
+"id": "linkedin-4500438741",
+"source": "linkedin",
+"title": "Stage – Ingénieur vision par ordinateur et imagerie médicale (H/F)",
+"company": "Quantificare",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4500438741",
+"description": "",
+"date_posted": "2026-12-09",
+"contract": "",
+"distance_km": 16.0,
+"fp": "449188e46dc64e78",
+"first_seen": "2026-12-10T07:01:06+00:00",
+"parts": {
+"cv": 0.108,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.175
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
+},
+{
+"id": "linkedin-4476830941",
+"source": "linkedin",
+"title": "Stagiaire Résidence",
+"company": "EF",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4476830941",
+"description": "",
+"date_posted": "2026-12-13",
+"contract": "",
+"distance_km": 0.0,
+"fp": "4b339411ded38f0e",
+"first_seen": "2026-12-14T07:16:09+00:00",
+"parts": {
+"cv": 0.282,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.161
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 15
 },
 {
 "id": "linkedin-4477214891",
@@ -4857,7 +4857,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.152
+"appris": 0.146
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4883,7 +4883,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.17
+"appris": 0.161
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4935,7 +4935,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.124
+"appris": 0.121
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4961,7 +4961,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.167
+"appris": 0.162
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4988,7 +4988,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.174
+"appris": 0.162
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5014,7 +5014,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.157
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5040,7 +5040,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.144
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5066,7 +5066,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.17
+"appris": 0.168
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5092,7 +5092,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.157
+"appris": 0.153
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5118,12 +5118,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.157
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 15
+"score": 14
 },
 {
 "id": "linkedin-4499347842",
@@ -5144,7 +5144,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.145
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5171,7 +5171,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.12
+"appris": 0.115
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5197,7 +5197,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.143
+"appris": 0.137
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5223,7 +5223,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.139
+"appris": 0.134
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5249,7 +5249,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.145
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5275,7 +5275,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.136
+"appris": 0.128
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5301,59 +5301,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.149
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 14
-},
-{
-"id": "linkedin-4490394602",
-"source": "linkedin",
-"title": "Stage – Ingénieur Category Buyer – (H/F)",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4490394602",
-"description": "",
-"date_posted": "2026-12-04",
-"contract": "",
-"distance_km": 26.1,
-"fp": "71ff7784837367e2",
-"first_seen": "2026-12-04T18:11:35+00:00",
-"parts": {
-"cv": 0.386,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.123
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 14
-},
-{
-"id": "hellowork-84675159",
-"source": "hellowork",
-"title": "Stage - Ingénieur Analyse Mécanique H/F",
-"company": "Thales",
-"location": "Sophia-Antipolis - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/84675159.html",
-"description": "side-panel#open\n input-checker:checked->analytics#push\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full lg:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n lg:border-l lg:border-l-grey-100\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi\n Bêta\n Fermer le coach emploi \n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-da",
-"date_posted": "",
-"contract": "",
-"distance_km": 19.5,
-"fp": "302ea12f34efa925",
-"first_seen": "2026-12-10T18:39:37+00:00",
-"parts": {
-"cv": 0.099,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.151
+"appris": 0.146
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5379,12 +5327,64 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.141
+"appris": 0.138
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 14
+},
+{
+"id": "linkedin-4490394602",
+"source": "linkedin",
+"title": "Stage – Ingénieur Category Buyer – (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4490394602",
+"description": "",
+"date_posted": "2026-12-04",
+"contract": "",
+"distance_km": 26.1,
+"fp": "71ff7784837367e2",
+"first_seen": "2026-12-04T18:11:35+00:00",
+"parts": {
+"cv": 0.386,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.12
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 13
+},
+{
+"id": "hellowork-84675159",
+"source": "hellowork",
+"title": "Stage - Ingénieur Analyse Mécanique H/F",
+"company": "Thales",
+"location": "Sophia-Antipolis - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/84675159.html",
+"description": "side-panel#open\n input-checker:checked->analytics#push\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full lg:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n lg:border-l lg:border-l-grey-100\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi\n Bêta\n Fermer le coach emploi \n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-da",
+"date_posted": "",
+"contract": "",
+"distance_km": 19.5,
+"fp": "302ea12f34efa925",
+"first_seen": "2026-12-10T18:39:37+00:00",
+"parts": {
+"cv": 0.099,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.145
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 13
 },
 {
 "id": "linkedin-4496721282",
@@ -5405,7 +5405,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.081
+"appris": 0.079
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -5431,7 +5431,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.15
+"appris": 0.144
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5457,7 +5457,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.128
+"appris": 0.122
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5483,7 +5483,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.072
+"appris": 0.071
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5509,7 +5509,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.101
+"appris": 0.098
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5535,7 +5535,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.095
+"appris": 0.092
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5561,33 +5561,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 12
-},
-{
-"id": "hellowork-85527221",
-"source": "hellowork",
-"title": "Stage - Développeur Fullstack H/F",
-"company": "AIR FRANCE",
-"location": "Valbonne - 06",
-"url": "https://www.hellowork.com/fr-fr/emplois/85527221.html",
-"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
-"date_posted": "",
-"contract": "",
-"distance_km": 21.8,
-"fp": "9bd697c3839faf59",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.052,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.121
+"appris": 0.09
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5613,12 +5587,38 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.113
+"appris": 0.109
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 12
+},
+{
+"id": "hellowork-85527221",
+"source": "hellowork",
+"title": "Stage - Développeur Fullstack H/F",
+"company": "AIR FRANCE",
+"location": "Valbonne - 06",
+"url": "https://www.hellowork.com/fr-fr/emplois/85527221.html",
+"description": "side-panel#open\n input-checker:unchecked->side-panel#close\n pagehide@window->side-panel#save\"\n/>\n toggle#remove intersect:coachCta:exit@window->toggle#addAdditional:once\"\n class=\"flex lg:flex flex-col items-end gap-2 peer-checked/side-panel:!hidden fixed bottom-20 right-4 lg:bottom-6 z-40 !hidden\"\n>\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Analyser mon CV\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n Résumer l'offre\n update-turbo-src#update input-checker#check click->analytics#push\"\n aria-controls=\"coach-panel\"\n aria-expanded=\"false\"\n >\n coach-error#handleResponse\"\n class=\"\n side-panel sticky w-full sm:w-[--side-panel-width] inset-0 h-dvh z-40 overflow-hidden\n sm:border-l sm:border-l-grey-100 bg-black/60 backdrop-blur\n \"\n >\n toggle-on-body#add intersect:exit->toggle-on-body#remove\">\n Coach Emploi \n Bêta\n Nous avons eu un problème, veuillez recharger ou revenir plus tard.\n coach-error#reload\"\n class=\"text-black typo-s underline self-start\">\n Recharger\n Chargement du coach emploi... \n Connectez-vous\n pour profiter de Coach Emploi\n Analyse de CV\n Résumé d'offre\n Entretien avec un coach virtuel\n … et bien plus !\n Continuer avec un compte\n En dialoguant avec notre assistant IA, vous déclarez avoir pris connaissance de notre\n politique de confidentialité\n .\n Notre assistant IA est en version bêta test et peut faire des erreurs. Pour tout savoir sur le fonctionnement, consultez la\n notice d'information\n .\n auto-submittable#submit\"\n >\n input-checker#uncheck\">\n dialog-modal#open:self input-checker:unchecked->dialog-modal#close:self\">\n dialog-modal#handleCancel\n pointerdown->dialog-modal#handlePointerDown\n click->dialog-modal#handleBackdropClick\">\n toggle#add from-account-data:copied:Initials@document->toggle#remove\"\n data-toggle-target=\"toToggle\"\n class=\"flex flex-col gap-3\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"FirstName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"LastName\"\n data-from-account-data-into-value=\"innerText\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Email\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#add\"\n data-toggle-target=\"toToggle\"\n class=\"hidden flex flex-col gap-4\">\n Complétez votre profil pour recevoir des offres adaptées.\n input-checker#uncheck\">\n analytics#push\">\n Mon espace\n analytics#push\">\n Mes CV vus\n analytics#push\">\n Mes candidatures\n analytics#push\">\n Mes alertes\n analytics#push\">\n Mon profil\n analytics#push\">\n Paramètres\n analytics#push\">\n Déconnexion\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n focus#focus\"\n class=\"\n flex\n justify-between\n overflow-y-auto\n sm:overflow-y-visible\n z-30\n disclosure-open:z-50\n py-3\n px-4\n sm:px-0\n bg-white\n relative\n sm:static\n sm:flex-row\n sm:justify-between\n sm:items-center\">\n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n j ob s \n analytics#push\"\n class=\"\n link-header\n typo-s\n gap-1\n aria-[current=page]:text-black\n \">\n Trouver mon \n e ntreprise s \n toggle#toggle\">\n Menu \n disclosure#close\n dismissable:escape->disclosure#close\n dismissable:focus-leave->disclosure#hide\"\n class=\"\n main-nav-panel cp-menu-width text-black\n disclosure-open:max-lg:visible disclosure-open:max-lg:translate-x-0\n max-lg:invisible max-lg:fixed max-lg:inset-y-0 max-lg:left-0 max-lg:z-50 max-lg:flex max-lg:h-full max-lg:-translate-x-full\n max-lg:flex-col max-lg:bg-grey-50\n lg:flex lg:w-auto lg:items-center\">\n Fermer le menu \n Accès recruteur\n Retour au menu \n Diffuser ma première offre\n Déjà client\n Emploi\n Retour au menu \n Missions d'intérim\n Offres de stage\n Offres en alternance\n Créer mon alerte\n Déposer mon CV\n Salaire brut net\n Formation\n details#expand\n details:not:lg->details#disableClickOutside\n details:is:lg->details#collapse\n details:is:lg->details#enableClickOutside\n details:click:outside->details#collapse\">\n analytics#push\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n Se connecter\n analytics#push\" class=\"max-lg:typo-m max-lg:no-underline lg:atc-s lg:block lg:rounded-xs lg:p-2\">\n S'inscrire\n Téléchargez l'app \n et postulez dans les premiers ! \n analytics#push\">\n analytics#push\">\n toggle-attribute#unsetAttribute\n click-outside:click:outside->toggle#removeAdditional\n click->toggle#toggleAdditional\"\n >\n toggle#add from-account-data:copied:Initials@document->toggle#remove\">\n from-account-data#copy\"\n data-from-account-data-copy-value=\"Initials\"\n data-from-account-data-into-value=\"innerText\">\n toggle#remove from-account-data:copied:Initials@document->toggle#a",
+"date_posted": "",
+"contract": "",
+"distance_km": 21.8,
+"fp": "9bd697c3839faf59",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.052,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.115
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 11
 },
 {
 "id": "linkedin-4503474969",
@@ -5639,7 +5639,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.121
+"appris": 0.111
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5665,7 +5665,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.11
+"appris": 0.104
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5691,7 +5691,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.106
+"appris": 0.102
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5718,7 +5718,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.102
+"appris": 0.098
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5744,7 +5744,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.111
+"appris": 0.102
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5770,12 +5770,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.108
+"appris": 0.104
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 11
+"score": 10
 },
 {
 "id": "linkedin-4496685036",
@@ -5796,12 +5796,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.084
+"appris": 0.08
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 11
+"score": 10
 },
 {
 "id": "hellowork-85650834",
@@ -5822,7 +5822,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.106
+"appris": 0.101
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5848,7 +5848,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.092
+"appris": 0.088
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5875,7 +5875,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.098
+"appris": 0.094
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5901,7 +5901,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.098
+"appris": 0.094
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5927,7 +5927,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
+"appris": 0.09
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5953,7 +5953,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.086
+"appris": 0.081
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5979,12 +5979,12 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.071
+"appris": 0.07
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 10
+"score": 9
 },
 {
 "id": "hellowork-85944825",
@@ -6005,7 +6005,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.087
+"appris": 0.084
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6037,7 +6037,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.082
+"appris": 0.079
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6063,7 +6063,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.071
+"appris": 0.066
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6570,11 +6570,11 @@
 "at": "2026-12-24T12:00"
 }
 },
-"updated": "2026-12-24T11:55:44+00:00",
+"updated": "2026-12-24T16:15:07+00:00",
 "apprentissage": {
-"n_avis": 54,
+"n_avis": 55,
 "n_pos": 17,
-"n_neg": 37,
+"n_neg": 38,
 "poids_appris": 0.6,
 "methode": "embeddings"
 },
