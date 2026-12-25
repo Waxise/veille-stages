@@ -14,7 +14,7 @@
 "fp": "7658901dd9a8ba2a",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.796,
+"cv": 0.795,
 "domaine": 0.952,
 "titre": 1.0,
 "debut": 0.8,
@@ -112,7 +112,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.607,
+"cv": 0.606,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -145,12 +145,12 @@
 "fp": "907905d1bdca3ad2",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.55,
+"cv": 0.552,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.857
+"appris": 0.858
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -183,7 +183,7 @@
 "fp": "e2dc013888ffeb84",
 "first_seen": "2026-12-23T11:54:46+00:00",
 "parts": {
-"cv": 0.554,
+"cv": 0.556,
 "domaine": 0.814,
 "titre": 1.0,
 "debut": 0.8,
@@ -214,7 +214,7 @@
 "fp": "d6ac507599d2ffb4",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.733,
+"cv": 0.732,
 "domaine": 0.743,
 "titre": 1.0,
 "debut": 0.5,
@@ -249,7 +249,7 @@
 }
 ],
 "parts": {
-"cv": 0.511,
+"cv": 0.512,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
@@ -279,7 +279,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.318,
+"cv": 0.319,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -345,7 +345,7 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.416,
+"cv": 0.418,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
@@ -410,7 +410,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.625,
+"cv": 0.624,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -470,12 +470,12 @@
 "fp": "a0838c4267db9635",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.304,
+"cv": 0.305,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.581
+"appris": 0.58
 },
 "duree_txt": "4 mois",
 "debut_txt": "juin",
@@ -505,7 +505,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.696,
+"cv": 0.695,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -533,7 +533,7 @@
 "fp": "64e7497e5fe87760",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.34,
+"cv": 0.341,
 "domaine": 0.722,
 "titre": 1.0,
 "debut": 0.45,
@@ -591,7 +591,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.683,
+"cv": 0.682,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -619,7 +619,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.466,
+"cv": 0.468,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -674,7 +674,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.679,
+"cv": 0.678,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -707,7 +707,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.539
+"appris": 0.54
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -731,7 +731,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.43,
+"cv": 0.431,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -760,7 +760,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.299,
+"cv": 0.3,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -816,7 +816,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.642,
+"cv": 0.641,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -844,12 +844,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.633,
+"cv": 0.632,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.532
+"appris": 0.531
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -901,7 +901,7 @@
 "fp": "d17782f8ca402cab",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.755,
+"cv": 0.754,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -985,12 +985,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.603,
+"cv": 0.602,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.504
+"appris": 0.506
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -998,62 +998,6 @@
 "adv",
 "export"
 ],
-"score": 45
-},
-{
-"id": "linkedin-4497522884",
-"source": "linkedin",
-"title": "International Talent Acquisition Officer (F/H)",
-"company": "Mouratoglou Tennis Center",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497522884",
-"description": "Dans le cadre de notre développement et de notre stratégie de recrutement, nous recherchons un(e)\n**stagiaire International Talent Acquisition Officer (F/H)**\npour rejoindre notre équipe et contribuer activement à l’attractivité de nos centres à l’international.\n  \n  \n**MISSIONS**\nEn support du service RH, vos principales missions seront les suivantes :\n  \n  \n**Sourcing & gestion des talents**\n\n* Identifier, approcher et qualifier des profils en adéquation avec les besoins de l’entreprise\n* Réaliser le sourcing et analyser les candidatures reçues\n* Développer et animer un vivier de candidats qualifiés\n\n**Recrutement & expérience candidat**\n\n* Garantir une expérience candidat fluide, positive et qualitative tout au long du processus\n* Organiser et coordonner les entretiens avec les équipes concernées\n* Assurer le suivi des candidatures et maintenir une communication régulière avec les candidats\n\n**Support & coordination internationale**\n\n* Collaborer étroitement avec les managers et les équipes internationales\n* Support administratif et logistique pour la gestion RH internationale\n\n**Profil Recherché**\n**VOTRE PROFIL**\n\n* Étudiant(e) Bac+3/4/5 en ressources humaines, management, commerce ou équivalent\n* Première expérience en recrutement appréciée\n* Maîtrise des outils de sourcing / ATS\n* Organisé(e), proactif(ve), bon relationnel\n* Français & anglais courants, une autre langue serait un plus\n\n**CE QUE NOUS VOUS OFFRONS**\n\n* Un cadre de vie et de travail exceptionnel, avec des infrastructures sportives premium en libre accès : 34 courts de Tennis & 4 terrains de Padel, une salle de sport\n* Opportunités potentielles de déplacements à l’international dans le cadre des projets en cours\n* Restaurant d’entreprise",
-"date_posted": "2026-12-04",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "0f3e7fcac664e66c",
-"first_seen": "2026-12-05T06:13:26+00:00",
-"parts": {
-"cv": 0.66,
-"domaine": 0.551,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.419
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique",
-"sourcing",
-"international"
-],
-"score": 45
-},
-{
-"id": "linkedin-4485215737",
-"source": "linkedin",
-"title": "Stage - Ingénieur industrie - F/H",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4485215737",
-"description": "Lieu : Cannes, France\n  \n  \n**Construisons ensemble un avenir de confiance**\nThales est un leader mondial des hautes technologies spécialisé dans trois secteurs d’activité : Défense & Sécurité, Aéronautique & Spatial, et Cyber & Digital. Il développe des produits et solutions qui contribuent à un monde plus sûr, plus respectueux de l’environnement et plus inclusif. Le Groupe investit près de 4,5 milliards d’euros par an en Recherche & Développement, notamment dans des domaines clés de l’innovation tels que l’IA, la cybersécurité, le quantique, les technologies du cloud et la 6G. Thales compte près de 85 000 collaborateurs dans 65 pays.\n  \n  \n**Nos engagements, vos avantages**\n\n* Notre savoir-faire technologique\n* Notre attention portée à l’équilibre des collaborateurs\n* Un environnement inclusif et bienveillant\n* Un engagement sociétal et environnemental reconnu (Thales Solidarity, indice CAC 40 ESG…)\n\n**Votre quotidien**\nLe site de Cannes est en charge de la conception des systèmes satellitaires & plateformes, de l’assemblage/intégration/test des satellites ainsi que des opérations en orbite. Le site a une expertise en instrumentation optique et en avionique.\n  \n  \nSur le site de\n**Cannes**\n, vous serez\n**rattaché au Département Industrie de Thales Alenia Space,**\nvous serez\n**encadré**\npar\n**l’équipe des Architectes Industriels**\n.\n  \n  \nDans un contexte d’industrialisation et d’harmonisation des pratiques, ce\n**stage a pour objectif de participer à la création de standards pour le rendu des réponses industrielles constellation et à la mise en place des lignes de produit associées à ces réponses.**\n**Ce travail s’appuiera à la fois sur une démarche d’analyse, de structuration et de formalisation,**\nainsi que\n**sur leur déclinaison sur un cas concret,**\nafin d’en vérifier la pertinence et l’applicabilité opérationnelle.\n  \n  \n**Vos Principales Missions Seront Les Suivantes**\n**Structuration des standards de réponse industrielle**\n\n* Analyser les pratiques existantes en matière de réponses industrielles sur les produits de constellation spatiale ;\n* Capitaliser le retour d’expérience des affaires déjà déroulées afin d’identifier les bonnes pratiques, les points de vigilance et les axes d’amélioration ;\n* Définir les standards de rendu des réponses industrielles :\n\n+ structure des livrables,\n+ niveau de détail attendu,\n+ règles de présentation,\n+ critères de cohérence et de qualité,\n+ exigences de traçabilité et de justification ;\n\n**Contribution à la mise en place d’une ligne de produit**\n\n* Participer à la définition de la ligne de produit associée à la réponse industrielle ;\n* Identifier les éléments communs, récurrents et réutilisables d’une réponse à l’autre ;\n* Contribuer à la structuration d’une logique de standardisation et de réutilisation des données, hypothèses et livrables ;\n* Veiller à la cohérence entre les standards documentaires et l’organisation de la ligne de produit.\n\n**Application sur un cas concret**\n\n* Mettre en œuvre les standards définis sur un cas représentatif ;\n* Vérifier leur adéquation avec les besoins opérationnels et les contraintes terrain ;\n* Évaluer leur robustesse, leur facilité d’utilisation et leur niveau de complétude ;\n* Identifier les ajustements nécessaires pour permettre leur déploiement au sein des équipes Industrie.\n\n**À l’issue du stage, les travaux devront permettre de disposer :**\n\n* d’un référentiel de standards pour le rendu des réponses industrielles ;\n* d’une synthèse du retour d’expérience capitalisé sur les affaires passées ;\n* d’une proposition structurée de ligne de produit associée à la réponse industrielle ;\n* d’une mise en application concrète accompagnée de recommandations d’amélioration.\n\n**Votre profil**\n**Stage - Ingénieur industrie - F/H**\nVotre priorité est de\n**rejoindre**\nun\n**groupe industriel innovant**\net découvrir le monde du\n**spatial**\n?\n  \n  \nVous avez l’ambition de\n**valoriser vos acquis académiques**\nen environnement industriel et développer de nouvelles compétences ?\n  \n  \nIssu d’une formation de niveau\n**BAC+5**\nà dominante\n**Génie Industriel,**\nvous recherchez un\n**stage**\nd’une durée de\n**6 mois**\n?\n  \n  \n\n* Vous avez de l’appétence pour les problématiques d’industrie, d’industrialisation, de méthodes et de standardisation\n* Vous avez une certaine aisance rédactionnelle et le goût pour les sujets nécessitant à la fois réflexion et mise en œuvre\n* Votre niveau d’anglais vous permet de lire, comprendre, échanger et rédiger avec des termes techniques ?\n\n**Sens de l’organisation, rigueur, autonomie, capacité à travailler en équipe**\net\n**esprit d’initiative**\nsont des atouts que l'on vous reconnait ?\n  \n  \nAlors ce poste est fait pour vous !\n  \n  \n**Le mot de l’équipe**\n**L’équipe d’Architectes Industriels**\nélabore et consolide les réponses industrielles associées aux produits spatiaux.\n  \n  \nÀ l’interface des métiers techniques, industriels et programmes, elle contribue à structurer les méthodes, harmoniser les pratiques et accompagner leur mise en œuvre dans les activités opérationnelles.\n  \n  \nCe stage sera l’opportunité pour vous de rejoindre\n**notre équipe d’experts**\net participer à nos\n**activités innovantes**\ndans le domaine du\n**spatial**\n.\n  \n  \nTous nos stages sont conventionnés et soumis à une gratification dont le montant est déterminé selon votre niveau d’études.\n  \n  \nThales, entreprise Handi-Engagée, reconnait tous les talents. La diversité est notre meilleur atout. Postulez et rejoignez nous !",
-"date_posted": "2026-12-11",
-"contract": "fulltime",
-"distance_km": 26.1,
-"fp": "db47f53f1d880d1c",
-"first_seen": "2026-12-11T18:34:06+00:00",
-"parts": {
-"cv": 0.853,
-"domaine": 0.077,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.554
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
 "score": 45
 },
 {
@@ -1089,35 +1033,6 @@
 "score": 45
 },
 {
-"id": "linkedin-4497859969",
-"source": "linkedin",
-"title": "Stage Comptable Clients H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497859969",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C’est dans ce cadre, que nous recrutons un(e) stagiaire\n**Comptable Clients H/F**\nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Tickets restaurants\n* Congés autorisés\n\nAu Sein De La Direction Administrative Et Financière Et En Collaboration Avec Le Responsable Administratif Et Comptable Auquel Vous Serez Rattaché(e), Vous Assumerez Principalement Les Tâches Suivantes\n  \n  \n\n* Procéder à la comptabilisation et au suivi des règlements clients ;\n* Assurer le pointage et lettrage des comptes clients ;\n* Gestion de la balance âgée clients\n* Effectuer les relances clients (recouvrement des créances) : Retard de paiement, factures impayées ;\n* Assurer la gestion des dossiers clients et des litiges ;\n* Reporting régulier à son N+1 (DSO);\n* Relation avec le service ADV et Export ;\n* Gestion des demandes clients au quotidien ;\n* Analyse des comptes clients ;\n\nCette liste n’est pas exhaustive, vous contribuerez également aux travaux transverses du service et serez force de proposition pour en améliorer l’efficacité.\n  \n  \n**Vous avez un profil comptable et vous êtes…**\n\n* Étudiant(e) en Bac+3 à Bac+5 en comptabilité, finance ou gestion (DCG, licence, master CCA, école de commerce…) ;\n* Idéalement doté(e) d’une première expérience en comptabilité clients ou en recouvrement (stage, alternance) ;\n* Rigoureux/se et organisé(e), vous savez gérer vos priorités et travailler en autonomie ;\n* Doté(e) d’un bon esprit d’analyse, vous êtes à l’aise avec les chiffres et le suivi d’indicateurs (balance âgée, DSO) ;\n* Tenace et diplomate, vous avez un bon relationnel et savez communiquer avec les clients comme avec les équipes ADV et Export ;\n* À l’aise avec les outils informatiques : maîtrise du Pack Office, notamment Excel, et idéalement de SAP ;\n* Un niveau d’anglais opérationnel serait un plus.\n\n**Lieu de travail**\n: Mougins/Sophia Antipolis (06) – à 30 minutes en voiture de Nice\n  \n  \n**Durée**\n: 6 mois – Convention de stage obligatoire\n  \n  \n**Disponibilité**\n: À partir de janvier 2027",
-"date_posted": "2026-12-03",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "0216713065927e9d",
-"first_seen": "2026-12-03T07:37:32+00:00",
-"parts": {
-"cv": 0.603,
-"domaine": 0.405,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.507
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"adv",
-"export"
-],
-"score": 45
-},
-{
 "id": "linkedin-4497522884",
 "source": "linkedin",
 "title": "International Talent Acquisition Officer (F/H)",
@@ -1131,7 +1046,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.66,
+"cv": 0.659,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1161,12 +1076,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.657,
+"cv": 0.656,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.417
+"appris": 0.416
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1196,7 +1111,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.433
+"appris": 0.432
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1247,7 +1162,7 @@
 "fp": "db47f53f1d880d1c",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.853,
+"cv": 0.852,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1273,7 +1188,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.772,
+"cv": 0.771,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -1307,7 +1222,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.415
+"appris": 0.414
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1330,7 +1245,7 @@
 "fp": "3df929bd61e43d7c",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.628,
+"cv": 0.627,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.6,
@@ -1359,7 +1274,7 @@
 "fp": "598040b801ce83cb",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.518,
+"cv": 0.52,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -1414,7 +1329,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.316,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -1470,12 +1385,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.617,
+"cv": 0.616,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.477
+"appris": 0.476
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1530,7 +1445,7 @@
 "fp": "50359014da33f032",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.366,
+"cv": 0.367,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1540,35 +1455,6 @@
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 39
-},
-{
-"id": "linkedin-4501217422",
-"source": "linkedin",
-"title": "Stage – Assistant(e) d'Exploitation (H/F) - Studentjob.fr",
-"company": "Jobster",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4501217422",
-"description": "Ce que vous allez faire\n  \n  \n**Vos missions**\n\n* Exploitation\n\n+ Contribution au suivi de l’activité de l’exploitation\n+ Préparation administrative des opérations et des chantiers\n+ Suivi de la flotte de véhicules\n+ Etablissements de devis, bons de commande, facturation fournisseurs / Clients\n\n* Service Parc et Après-Vente (SAV) :\n\n+ Commande et réception des pièces de rechange (P.R.)\n+ Facturation fournisseurs, ventes de P.R.\n+ Suivi des interventions SAV\n\n* Support Commercial :\n\n+ Réalisation de devis\n+ Constitution des dossiers clients\n\n* Qualité & Sécurité :\n\n+ Suivi et mise à jour des documents réglementaires\n+ Édition des PPSPS (Plans Particuliers de Sécurité et de Protection de la Santé)\n+ Participation à l'amélioration des procédures de sécurité\n\n* Pilotage :\n\n+ Contribution au suivi mensuel des indicateurs clés de l'exploitation\n\n**Profil recherché**\n\n* Vous préparez une formation (Bac+2 à Bac+5) en gestion, exploitation, logistique ou commerce.\n* Vous êtes organisé(e), rigoureux(se) et savez fiabiliser des processus.\n* Vous faites preuve d'honnêteté, d'un excellent savoir-être et d'un très bon relationnel.\n* Une appétence pour le secteur du BTP ou des engins de chantier est un plus.\n\nCe qu'on vous propose\n  \n  \n  \n\n* Horaires de travail fixes\n* Un environnement de travail\n* Environnement du BTP, levage, transport\n\nCe qu'on vous demande\n  \n  \n  \n\n* Niveau DUT, BTS, DEUG\n* Travail d'équipe\n* Administratif\n\nPostuler\n  \n  \nTu es le candidat parfait ? Clique vite sur le bouton 'candidater maintenant' et nous te contacteront le plus vite possible !\n  \n  \nInformations supplémentaires\n  \n  \n**Conditions et informations pratiques**\n\n* Type de contrat : Stage (39 h / semaine)\n* Localisation : Siège social – 326 Boulevard du Mercantour, Nice\n\nStatut Actif Formation requise Ecole de commerce/IAE, Université, Ecoles supérieures, Lycée ou CFA Lieu Nice Heures de travail par semaine 35 - 39 Type de Contrat Stage, Alternance/Apprentissage Échelle de salaire Entre 630€ et 700€ Par mois Responsable de Exploitation Secteur Administration / Secrétariat Permis de conduire FR/EU exigé Non Voiture exigée Non Lettre de motivation exigée Non Langues Français\n  \n  \n  \n\n* Durée souhaitée du stage et la date de début : Janvier 2027 – 4 mois minimum\n* Ce que nous offrons : Une expérience formatrice au sein d'une entreprise familiale en pleine expansion, avec de réelles responsabilités et de l'autonomie.\n* Gratification : Selon profil et durée du stage.\n\n#Jobster",
-"date_posted": "2026-12-14",
-"contract": "internship",
-"distance_km": 0.0,
-"fp": "95fd539ba320f0b1",
-"first_seen": "2026-12-14T12:58:47+00:00",
-"parts": {
-"cv": 0.675,
-"domaine": 0.473,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.381
-},
-"duree_txt": "4 mois",
-"debut_txt": "janvier",
-"mots": [
-"logistique",
-"commercial"
-],
 "score": 39
 },
 {
@@ -1585,12 +1471,12 @@
 "fp": "45242db83ae28bc6",
 "first_seen": "2026-12-19T22:43:23+00:00",
 "parts": {
-"cv": 0.164,
+"cv": 0.165,
 "domaine": 0.585,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.383
+"appris": 0.382
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1630,6 +1516,35 @@
 "score": 39
 },
 {
+"id": "linkedin-4501217422",
+"source": "linkedin",
+"title": "Stage – Assistant(e) d'Exploitation (H/F) - Studentjob.fr",
+"company": "Jobster",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4501217422",
+"description": "Ce que vous allez faire\n  \n  \n**Vos missions**\n\n* Exploitation\n\n+ Contribution au suivi de l’activité de l’exploitation\n+ Préparation administrative des opérations et des chantiers\n+ Suivi de la flotte de véhicules\n+ Etablissements de devis, bons de commande, facturation fournisseurs / Clients\n\n* Service Parc et Après-Vente (SAV) :\n\n+ Commande et réception des pièces de rechange (P.R.)\n+ Facturation fournisseurs, ventes de P.R.\n+ Suivi des interventions SAV\n\n* Support Commercial :\n\n+ Réalisation de devis\n+ Constitution des dossiers clients\n\n* Qualité & Sécurité :\n\n+ Suivi et mise à jour des documents réglementaires\n+ Édition des PPSPS (Plans Particuliers de Sécurité et de Protection de la Santé)\n+ Participation à l'amélioration des procédures de sécurité\n\n* Pilotage :\n\n+ Contribution au suivi mensuel des indicateurs clés de l'exploitation\n\n**Profil recherché**\n\n* Vous préparez une formation (Bac+2 à Bac+5) en gestion, exploitation, logistique ou commerce.\n* Vous êtes organisé(e), rigoureux(se) et savez fiabiliser des processus.\n* Vous faites preuve d'honnêteté, d'un excellent savoir-être et d'un très bon relationnel.\n* Une appétence pour le secteur du BTP ou des engins de chantier est un plus.\n\nCe qu'on vous propose\n  \n  \n  \n\n* Horaires de travail fixes\n* Un environnement de travail\n* Environnement du BTP, levage, transport\n\nCe qu'on vous demande\n  \n  \n  \n\n* Niveau DUT, BTS, DEUG\n* Travail d'équipe\n* Administratif\n\nPostuler\n  \n  \nTu es le candidat parfait ? Clique vite sur le bouton 'candidater maintenant' et nous te contacteront le plus vite possible !\n  \n  \nInformations supplémentaires\n  \n  \n**Conditions et informations pratiques**\n\n* Type de contrat : Stage (39 h / semaine)\n* Localisation : Siège social – 326 Boulevard du Mercantour, Nice\n\nStatut Actif Formation requise Ecole de commerce/IAE, Université, Ecoles supérieures, Lycée ou CFA Lieu Nice Heures de travail par semaine 35 - 39 Type de Contrat Stage, Alternance/Apprentissage Échelle de salaire Entre 630€ et 700€ Par mois Responsable de Exploitation Secteur Administration / Secrétariat Permis de conduire FR/EU exigé Non Voiture exigée Non Lettre de motivation exigée Non Langues Français\n  \n  \n  \n\n* Durée souhaitée du stage et la date de début : Janvier 2027 – 4 mois minimum\n* Ce que nous offrons : Une expérience formatrice au sein d'une entreprise familiale en pleine expansion, avec de réelles responsabilités et de l'autonomie.\n* Gratification : Selon profil et durée du stage.\n\n#Jobster",
+"date_posted": "2026-12-14",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "95fd539ba320f0b1",
+"first_seen": "2026-12-14T12:58:47+00:00",
+"parts": {
+"cv": 0.674,
+"domaine": 0.473,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.381
+},
+"duree_txt": "4 mois",
+"debut_txt": "janvier",
+"mots": [
+"logistique",
+"commercial"
+],
+"score": 38
+},
+{
 "id": "linkedin-4480526788",
 "source": "linkedin",
 "title": "Stage - Ingénieur Développement outils à base d’IA sur programme satellite – H/F",
@@ -1643,7 +1558,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.721,
+"cv": 0.72,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1669,7 +1584,7 @@
 "fp": "b7033cbf7dc0f145",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.454,
+"cv": 0.455,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.1,
@@ -1723,7 +1638,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.857,
+"cv": 0.856,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -1750,7 +1665,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.61,
+"cv": 0.609,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1776,12 +1691,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.599,
+"cv": 0.598,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.363
+"appris": 0.362
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1836,12 +1751,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.765,
+"cv": 0.761,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.422
+"appris": 0.421
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1862,12 +1777,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.762,
+"cv": 0.764,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.421
+"appris": 0.422
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1888,12 +1803,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.565,
+"cv": 0.564,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.439
+"appris": 0.438
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1948,7 +1863,7 @@
 }
 ],
 "parts": {
-"cv": 0.58,
+"cv": 0.579,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 1.0,
@@ -2003,8 +1918,8 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.775,
-"domaine": 0.181,
+"cv": 0.592,
+"domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
@@ -2013,7 +1928,7 @@
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [
-"logistique"
+"trade"
 ],
 "score": 34
 },
@@ -2036,7 +1951,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.359
+"appris": 0.358
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2086,7 +2001,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.473,
+"cv": 0.475,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2112,12 +2027,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.538,
+"cv": 0.54,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.398
+"appris": 0.399
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2166,7 +2081,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.668,
+"cv": 0.667,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -2194,12 +2109,12 @@
 "fp": "37bc3d086b753279",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.7,
+"cv": 0.699,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.305
+"appris": 0.304
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -2228,7 +2143,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.47,
+"cv": 0.472,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2280,7 +2195,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.748,
+"cv": 0.747,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -2312,7 +2227,7 @@
 }
 ],
 "parts": {
-"cv": 0.647,
+"cv": 0.646,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.45,
@@ -2341,12 +2256,12 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.845,
+"cv": 0.841,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.357
+"appris": 0.356
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2367,12 +2282,12 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.842,
+"cv": 0.845,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.356
+"appris": 0.357
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2393,7 +2308,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.791,
+"cv": 0.79,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -2419,7 +2334,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.705,
+"cv": 0.704,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -2448,7 +2363,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.59,
+"cv": 0.589,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2474,7 +2389,7 @@
 "fp": "63315217d084fcce",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.65,
+"cv": 0.649,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
@@ -2531,7 +2446,7 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.693,
+"cv": 0.692,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2559,12 +2474,12 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.362,
+"cv": 0.363,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.25
+"appris": 0.251
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2629,6 +2544,34 @@
 "score": 29
 },
 {
+"id": "linkedin-4486055933",
+"source": "linkedin",
+"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
+"company": "SAP",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4486055933",
+"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
+"date_posted": "2026-11-24",
+"contract": "fulltime",
+"distance_km": 24.6,
+"fp": "c889be5c25c62cf9",
+"first_seen": "2026-11-30T20:53:50+00:00",
+"parts": {
+"cv": 0.544,
+"domaine": 0.274,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.263
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"trade"
+],
+"score": 29
+},
+{
 "id": "linkedin-4498310018",
 "source": "linkedin",
 "title": "INGENIEUR QUALITÉ SYSTÈMES H/F - STAGE",
@@ -2642,7 +2585,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.535,
+"cv": 0.537,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -2668,7 +2611,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.422,
+"cv": 0.423,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2694,7 +2637,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.664,
+"cv": 0.663,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2704,34 +2647,6 @@
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 28
-},
-{
-"id": "linkedin-4486055933",
-"source": "linkedin",
-"title": "Internship: Research Associate - Privacy-Aware Oversight for Enterprise AI Agents - M/F",
-"company": "SAP",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4486055933",
-"description": "**We help the world run better**\nAt SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.\n  \n  \n**What You'll Build**\nEnterprise agents increasingly process personal data across documents, conversations, and business tools. In this context, personal data protection is difficult: an agent must respect the purpose, permissions, and recipient constraints governing each use. The internship will investigate how to detect privacy risks before information is released or an external action is executed, testing whether signals from a language model's internal representations provide measurable benefits beyond input/output filters and explicit policy enforcement.\n  \n  \nThe internship will be part of a project investigating on the following research questions.\n  \n  \nUnder which conditions do model-internal signals improve the detection and prevention of:\n  \n  \n\n* unauthorized personal-data disclosure beyond external monitoring and policy enforcement, while preserving task performance and acceptable latency?\n* misalignment against constraints set to personal data processing?\n\n**This Central Question Can Be Broken Down Into**\n\n* Detection: Can internal representations predict an impending violation beyond what is already observable from the input, policy context, and proposed action?\n* Intervention: Does targeted steering improve the privacy–utility trade-off?\n\n**What You'll Bring**\n\n* You are a university student in the last year of your Master's degree/ MSc in Computer Science or similar major\n* You possess a passion for research activities (reading/identifying relevant scientific papers, scientific writing, etc.)\n* You have strong Python development skills\n* You know about Natural Language Processing (NLP) practices\n* You have some AI agentic development skills\n* You demonstrate a fluent level in English (working language)\n* You possess good oral and written communication skills and an ability to synthesize\n\n**Meet your team**\nCustomers rely on SAP delivering trustworthy secure products. The “Secure Development Center of Excellence” is responsible for the SAP Secure Software Development and Operations Lifecycle and the respective Product Standard Security and Data Protection.\n  \n  \nThe team is driving an automation assisted approach in significantly reducing security risks emerging during software development\n  \n  \n**Duration**\n: 6 months\n  \n  \n**Start date:**\nFrom January-February 2027\n  \n  \nIn accordance with the French legislation, for any duration over 2 months, this internship is paid in line with the SAP gratification grid.\n  \n  \n**Bring out your best**\nSAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.\n  \n  \n**We win with inclusion**\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\n  \n  \nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.\n  \n  \nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\n  \n  \nQualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\n  \n  \nSuccessful candidates might be required to undergo a background verification with an external vendor.\n  \n  \n**AI Usage in the Recruitment Process**\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\n  \n  \nPlease note that any violation of these guidelines may result in disqualification from the hiring process.\n  \n  \nRequisition ID: 458128 | Work Area: Software-Research | Expected Travel: 0 - 10% | Career Status: Student | Employment Type: Limited Full Time | Additional Locations:\n  \n  \n#SAPNextGen",
-"date_posted": "2026-11-24",
-"contract": "fulltime",
-"distance_km": 24.6,
-"fp": "c889be5c25c62cf9",
-"first_seen": "2026-11-30T20:53:50+00:00",
-"parts": {
-"cv": 0.542,
-"domaine": 0.274,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.263
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"trade"
-],
 "score": 28
 },
 {
@@ -2748,46 +2663,18 @@
 "fp": "b04285659ae3e4b2",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.725,
+"cv": 0.724,
 "domaine": 0.181,
 "titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.345
+"debut": 1.0,
+"duree": 1.0,
+"appris": 0.232
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
 "mots": [],
-"score": 28,
+"score": 27,
 "autres_sources": []
-},
-{
-"id": "linkedin-4504143506",
-"source": "linkedin",
-"title": "Stagiaire Finance - H/F",
-"company": "The Maybourne Riviera",
-"location": "Roquebrune-Cap-Martin, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4504143506",
-"description": "***The Maybourne Riviera part à la rencontre de ses futurs talents !***\n*Niché sur les hauteurs de Roquebrune-Cap-Martin, entre Monaco et Menton, The Maybourne Riviera est un hôtel saisonnier 5 étoiles, véritable joyau architectural de la Côte d’Azur, offrant à ses hôtes une expérience unique mêlant art de vivre méditerranéen, gastronomie, bien-être et service d'exception vers une distinction Palace.*\n*Membre du prestigieux groupe Maybourne, qui réunit notamment le Claridge's à Londres, ou encore The Maybourne Beverly Hills à Los Angeles, notre établissement incarne une vision contemporaine du luxe, portée par l'excellence du service et l'attention portée à chaque détail.*\n*Classé à la 93e place du World’s 50 Best Hotels en 2026, The Maybourne Riviera compte*\n65 chambres et suites, ses restaurants emblématiques\n*, dont le Riviera Restaurant, Restaurant La Piscine ou encore La Môme Riviera*\n, ainsi que son espace bien-être Surrenne portés par l’exigence des standards Forbes & LQA.\n  \n  \n***Vous partagez notre culture d’excellence, le goût de l’authenticité et souhaitez vivre une aventure humaine portée par des équipes passionnées et engagées ?***\n***Rejoignez une équipe animée par l’envie de créer des souvenirs inoubliables et unique au cœur de la Riviera, et écrivons ensemble, nos histoires d’exception.***\n**Nous recrutons un.e Stagiaire au sein de notre département Finance qui apportera son soutien sur les missions suivantes :**\n\n* Création / Mise à jour base fournisseurs et saisie des factures fournisseurs et/ou clients ;\n* Rapprochement des factures avec Bons de commande/Bons de livraison ;\n* Collecte des documents d’audit et préparation des rapports (Offerts, débours etc…) ;\n* Vérification des caisses, pointage et rapprochements des paiements par carte bancaire ;\n* Participation aux inventaires et préparations des ratios nourriture et boisson ;\n* Assurer un excellent niveau de qualité de service conforme aux standards en vigueur au sein de l’établissement (Maybourne, LQA, Forbes) ;\n\n**Cette opportunité de stage est à pourvoir à compter du mois de mai 2027 pour une période de 6 mois.**\n**N’attendez plus pour postuler !**\n*Découvrez*\n*Le Maybourne Riviera: Hôtel de Luxe sur la Côte d’Azur*\n**LES AVANTAGES A REJOINDRE LE MAYBOURNE RIVIERA SONT…**\n\n* Un logement mis à disposition gratuitement pour les CDD Saisonniers et Stagiaires.\n* Un parking sur place réservé au personnel.\n* Un service de navette gratuit entre Carnolès/Hôtel et Vintimille/Hôtel.\n* Une prise en charge des titres de transports en commun mensuels à hauteur de 50%.\n* L'uniforme fourni et blanchi par l’hôtel.\n* Un délicieux restaurant du personnel pour le déjeuner et diner (boissons chaudes à volonté, plats équilibrés et variés).\n* Différentes primes intéressantes selon éligibilités : prime de retour pour chaque saisons consécutives, prime de cooptation, prime de transports.\n* Une expérience séjour découverte dès la deuxième saison consécutives (CDD Saisonniers), ou dès la période d’essai validée (CDI), incluant un welcome drink, diner et petit déjeuner.\n* Des tarifs préférentiels dans nos points de vente restauration et chambre, ainsi que dans les autres hôtels du Groupe Maybourne de Londres et Los Angeles.\n* Le bien-être au travail stimulé à travers nos évènement internes (QVCT, challenge interservices, distribution de gourmandises chaque mois, repas à thème, Assemblée Générale, deux séances d’Ostéopathie par mois, StaffParty etc.)\n* Une sensibilisation aux projets caritatifs et environnementaux.\n* Des formations régulières pour une prise de poste et un maintien des compétences adaptés vers de belles perspectives d’évolution de carrière.\n* Une mutuelle très avantageuse.\n* Etudiant.e en école Hôtelière ou en Ecole de Commerce votre sens de l’organisation et du suivi logistique ne fait aucun doute.\n* Vous connaissez les bases de la comptabilité (débit / crédit – compte de charge / compte de produit…).\n* Vous êtes autonome, enthousiaste et avez soif d’apprendre et de travailler en équipe.\n* Vous parlez couramment français et avez un bon niveau d’anglais.",
-"date_posted": "2026-12-18",
-"contract": "internship",
-"distance_km": 17.5,
-"fp": "338446ca2af54eaa",
-"first_seen": "2026-12-18T22:46:10+00:00",
-"parts": {
-"cv": 0.369,
-"domaine": 0.244,
-"titre": 0.0,
-"debut": 0.3,
-"duree": 1.0,
-"appris": 0.293
-},
-"duree_txt": "6 mois",
-"debut_txt": "mai",
-"mots": [
-"logistique"
-],
-"score": 27
 },
 {
 "id": "linkedin-4503206963",
@@ -2803,7 +2690,7 @@
 "fp": "f6fe3db78a798e4c",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.813,
+"cv": 0.812,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2829,7 +2716,7 @@
 "fp": "97d6d0890cdcac19",
 "first_seen": "2026-12-20T22:56:28+00:00",
 "parts": {
-"cv": 0.458,
+"cv": 0.46,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2855,7 +2742,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.507,
+"cv": 0.509,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2883,44 +2770,17 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.638,
+"cv": 0.637,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.318
+"appris": 0.317
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 27
-},
-{
-"id": "indeed-22dc826ed0b5b0dd",
-"source": "indeed",
-"title": "Stage - assistant(e) marketing stagiaire - h/f",
-"company": "MICROMANIA ZING",
-"location": "Valbonne, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=22dc826ed0b5b0dd",
-"description": "Valbonne\n\n**L'entreprise**\n----------------\n\nLancé il y a 40 ans, Micromania s'est vite imposé comme le leader dans la distribution des jeux vidéo en France. 2017 marque le début d'une nouvelle et grande aventure. Nous partons à la conquête d'un marché plus large dépassant le jeu vidéo : l'univers de la Pop Culture, avec l'ambition d'en devenir le numéro 1.\n\nEt pour mener à bien ce projet, nous transformons l'entreprise au service d'une nouvelle vision : libérer le pouvoir de l'imagination !Parce qu'il n'y a pas d'âge pour enfiler un masque de Spiderman, brandir un sabre laser ou affronter démons et dragons, aujourd'hui tous les fans de la Pop Culture ont enfin l'enseigne qui leur permet de vivre pleinement leurs passions.\n\n1200 collaborateurs, plus de 300 magasins, un site e-commerce, une appli mobile, 10000 références de produits issus des plus grandes licences (Star Wars, Marvel, Nintendo....), 3.4 millions de clients actifs et une communauté qui ne cesse de croître. Notre culture entrepreneuriale focalisée autour de l'action et des résultats, l'encadrement terrain structuré, la performance et la réactivité de notre logistique, ainsi que notre forte présence dans le e-commerce et le digital, sont autant d'atouts que nous cultivons chaque instant.\n\nMais notre vraie force, c'est d'être proche de nos clients, de partager leurs passions et d'avoir la volonté de répondre à leurs attentes les plus folles en matière de jeux vidéo et de Pop Culture.\n\nTous nos emplois sont ouverts aux personnes en situation de handicap, quel que soit le type de contrat et quel que soit le type de handicap, sous réserve que le candidat possède les compétences, le savoir-être et les aptitudes requis pour le poste.\n\n**À propos du poste**\n---------------------\n\nRattaché(e) aux Responsables Marketing, vous participerez aux temps forts de l’enseigne (lancements de jeux, nouvelles extensions TCG, soldes, opérations commerciales…) et aurez pour principales missions :\n\n* Participer à la planification et à la création des supports de communication (print, digital, vidéo, réseaux sociaux) ;\n\n* Concevoir des outils d’aide à la vente pour le réseau de magasins (newsletters, présentations de lancement, fiches produits) ;\n\n* Réaliser les reportings et bilans de campagnes à destination des éditeurs et ayants droit ;\n\n* Coordonner et suivre les animations en magasin (reporting, contenus photo et vidéo).\n\n**Profil recherché**\n--------------------\n\n**Formation :** M1 / M2 en école de commerce ou à l’université, spécialisation Marketing\n\n**Expérience :** une première expérience en marketing ou en communication (stage, alternance, projet associatif) est un plus\n\n**Compétences recherchées :**\n\n* Forte appétence pour le jeu vidéo, le TCG et la pop culture : vous suivez les sorties et savez ce qui fait réagir les fans ;\n\n* Intérêt prononcé pour le marketing et la créativité ;\n\n* Capacité à gérer des projets en autonomie, avec proactivité et rigueur ;\n\n* Bonnes capacités d’analyse et de synthèse ;\n\n* Très bonne maîtrise de la communication écrite et orale, orthographe irréprochable ;\n\n* Sens relationnel, pour travailler avec de nombreux services et collaborateurs.\n\n**Outils informatiques :**\n\n* Maîtrise du pack Microsoft Office, en particulier PowerPoint et Excel ;\n\n* Pratique des outils d’IA générative (rédaction, visuels, synthèse) ;\n\n* Appréciés : Canva, Suite Adobe (Photoshop, Premiere Pro) ou CapCut.\n\n  \n\n**Informations pratiques**\n\n**Lieu :** siège social de l’entreprise, Valbonne / Sophia-Antipolis (06)\n\n**Durée :** 6 mois, à partir de début mars 2027\n\n**Recrutement :** entretiens au siège social ou en visioconférence\n\n  \n\n**Pour postuler**\n\nEnvoyez votre CV, accompagné d’une lettre de motivation qui mettra en avant, en quelques lignes, votre dernier coup de cœur jeu vidéo ou pop culture (et d’un portfolio si vous en avez un).\n\n**Compétences requises**\n------------------------\n\nDéfinir une stratégie de marketing relationnelÉlaborer une stratégie de marketing digitalDéfinir une stratégie de développement de produitsDéfinir une stratégie de développement de la marque employeurRéaliser une étude marketingConcevoir des modèles de détection des insights consommateursAnalyser les insights et les usages des consommateursQualifier le potentiel des grands donateursDéfinir les cibles grands donateursÉlaborer une stratégie grands donateurs\n\n#### **ℹ️ Infos de l'offre**\n\nPubliée le 21/12/2026\n\nStage - 6 moisTemps pleinDébutant acceptéPermis non obligatoireBac +5\n\n#### **Salaire brut**\n\nÀ définir suivant profil\n\n#### **Prise de poste**\n\n01/03/2027\n\n#### **Avantages**\n\nTickets restaurant",
-"date_posted": "2026-12-21",
-"contract": "internship",
-"distance_km": 21.8,
-"fp": "b04285659ae3e4b2",
-"first_seen": "2026-12-21T11:57:10+00:00",
-"parts": {
-"cv": 0.725,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 1.0,
-"appris": 0.233
-},
-"duree_txt": "6 mois",
-"debut_txt": "mars",
-"mots": [],
-"score": 27,
-"autres_sources": []
 },
 {
 "id": "linkedin-4504143506",
@@ -2936,7 +2796,7 @@
 "fp": "338446ca2af54eaa",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.369,
+"cv": 0.37,
 "domaine": 0.244,
 "titre": 0.0,
 "debut": 0.3,
@@ -2964,7 +2824,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.671,
+"cv": 0.67,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2990,7 +2850,7 @@
 "fp": "4fe8907f4a05773c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.562,
+"cv": 0.56,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3022,7 +2882,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.613,
+"cv": 0.612,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -3050,7 +2910,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.736,
+"cv": 0.735,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -3079,7 +2939,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.833,
+"cv": 0.832,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3159,7 +3019,7 @@
 "fp": "56483238b86505ad",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.399,
+"cv": 0.4,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.8,
@@ -3188,7 +3048,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.546,
+"cv": 0.548,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3217,12 +3077,12 @@
 "fp": "a6e712f385528329",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.377,
+"cv": 0.378,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.26
+"appris": 0.259
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -3243,7 +3103,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.504,
+"cv": 0.505,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -3271,7 +3131,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.526,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3297,7 +3157,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.584,
+"cv": 0.582,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -3351,7 +3211,7 @@
 "fp": "25d691256deda8b8",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.494,
+"cv": 0.496,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.6,
@@ -3380,7 +3240,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.435,
+"cv": 0.436,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3406,7 +3266,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.322,
+"cv": 0.323,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -3491,7 +3351,7 @@
 "fp": "5e97c127ee7e8677",
 "first_seen": "2026-12-22T22:50:00+00:00",
 "parts": {
-"cv": 0.621,
+"cv": 0.62,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3523,7 +3383,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.484,
+"cv": 0.486,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3549,7 +3409,7 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.45,
+"cv": 0.451,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3575,7 +3435,7 @@
 "fp": "f4f14ac1f40c0595",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.477,
+"cv": 0.479,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.5,
@@ -3604,7 +3464,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.201,
+"cv": 0.202,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3632,12 +3492,12 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.577,
+"cv": 0.575,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.25
+"appris": 0.245
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3658,7 +3518,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.462,
+"cv": 0.464,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3684,7 +3544,7 @@
 "fp": "63543db99b40dfaf",
 "first_seen": "2026-12-19T11:44:41+00:00",
 "parts": {
-"cv": 0.514,
+"cv": 0.516,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.1,
@@ -3716,7 +3576,7 @@
 "fp": "58958ca09b41093f",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.358,
+"cv": 0.36,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -3742,7 +3602,7 @@
 "fp": "64c842cf6231203b",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.873,
+"cv": 0.872,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -3770,7 +3630,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.406,
+"cv": 0.407,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3822,12 +3682,12 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.271,
+"cv": 0.272,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.256
+"appris": 0.255
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3848,12 +3708,12 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.325,
+"cv": 0.326,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.244
+"appris": 0.243
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3874,7 +3734,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.481,
+"cv": 0.482,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3900,17 +3760,17 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.295,
+"cv": 0.296,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.242
+"appris": 0.241
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 20
+"score": 21
 },
 {
 "id": "linkedin-4501845977",
@@ -3926,7 +3786,7 @@
 "fp": "d93f308fa819d190",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.289,
+"cv": 0.29,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3952,7 +3812,7 @@
 "fp": "578e092dad9d85d2",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.22,
+"cv": 0.221,
 "domaine": 0.722,
 "titre": 0.0,
 "debut": 0.1,
@@ -3985,12 +3845,12 @@
 "fp": "ede2d0f24141915a",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.573,
+"cv": 0.572,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.185
+"appris": 0.184
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -4011,7 +3871,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.488,
+"cv": 0.489,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4037,7 +3897,7 @@
 "fp": "8656c90df3a5108b",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.402,
+"cv": 0.404,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -4063,7 +3923,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.78,
+"cv": 0.779,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -4115,7 +3975,7 @@
 "fp": "841f015ad840c082",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.382,
+"cv": 0.383,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -4141,7 +4001,7 @@
 "fp": "1748123a30cf8cb4",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.328,
+"cv": 0.329,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -4167,7 +4027,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.744,
+"cv": 0.743,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4219,7 +4079,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.912,
+"cv": 0.911,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4271,7 +4131,7 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.426,
+"cv": 0.427,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4297,7 +4157,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.53,
+"cv": 0.532,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4323,90 +4183,12 @@
 "fp": "d5a775af48de9bf5",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.278,
+"cv": 0.279,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.223
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "indeed-016a5da27faf053c",
-"source": "indeed",
-"title": "Stagiaire Réception (Stage de 6 mois, H/F) - Riviera Marriott Hotel La Porte de Monaco",
-"company": "Marriott International",
-"location": "Cap-d'Ail, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=016a5da27faf053c",
-"description": "**Additional Information**  \n**Job Number**26163501  \n**Job Category**Management Development Programs/Interns  \n**Location**Port de Cap d'Ail, Cap d'Ail Alpes 6320, France  \n**Schedule**Full Time  \n**Located Remotely?**N  \n**Position Type** Non-Management  \n**Pay Range:** EUR 4.35 Hourly Salary\n\n**Stagiaire Réception (Stage de 6 mois, H/F)**\n\n**Riviera Marriott Hotel La Porte de Monaco**\n\nChez Marriott Hotels, nous sommes convaincus que notre héritage repose sur les personnes qui le font vivre chaque jour. En rejoignant une équipe qui contribue depuis des années à façonner l'avenir de l'hôtellerie, vous aurez l'opportunité de faire la différence, de partager vos idées et d'offrir à chaque client une expérience exceptionnelle. Que vous souhaitiez développer votre expertise, découvrir un nouveau métier, évoluer au sein de différents établissements ou saisir des opportunités à l'international, nous vous accompagnons à chaque étape de votre parcours professionnel.\n\nEn tant que membre de la famille Marriott International, Marriott vous offre bien plus qu'un simple emploi. C'est l'occasion de donner le meilleur de vous-même, de trouver votre voie, d'intégrer une formidable équipe internationale et de devenir la meilleure version de vous-même.\n\n**Présentation du poste**\n\nLe/la stagiaire en réception accompagne le/la Responsable de la Réception et ses adjoints dans l'accueil et l'accompagnement des clients tout au long de leur séjour.\n\nCe stage permet d'acquérir une expérience pratique des opérations de réception, notamment dans la gestion des arrivées et des départs, les tâches administratives, le traitement des demandes des clients et la coordination avec les différents services de l'hôtel.\n\nL'objectif est de développer les compétences professionnelles du/de la stagiaire dans le secteur de l'hôtellerie, tout en garantissant un niveau élevé de service, d'accueil et de professionnalisme.\n\n**Vos missions**\n\n* Accueillir et accompagner les clients avec courtoisie et professionnalisme, en personne comme par téléphone, afin de leur garantir une expérience agréable.\n* Participer aux procédures d'arrivée (check-in) et de départ (check-out) des clients, sous supervision et conformément aux standards établis par le service Réception.\n* Renseigner les clients sur les installations et services de l'hôtel, les attractions locales et les activités disponibles dans la région.\n* Répondre aux questions et demandes des clients, notamment concernant les services de réveil, les réservations de taxis et les recommandations touristiques, en les orientant vers les services compétents lorsque cela est nécessaire.\n* Participer aux tâches administratives, notamment à la saisie et à la mise à jour des informations clients dans le logiciel de gestion hôtelière (PMS) et à la préparation des documents nécessaires aux arrivées.\n* Contribuer aux opérations de facturation et d'encaissement sous supervision, en veillant à l'exactitude des informations enregistrées et au respect des procédures opérationnelles.\n* Collaborer avec les différents services de l'hôtel, notamment les Étages (Housekeeping) et le service Technique, afin de communiquer les informations relatives aux arrivées, aux départs, aux demandes particulières des clients et à la disponibilité des chambres.\n* Participer à l'organisation des attentions particulières destinées aux clients, notamment les demandes VIP, les célébrations d'anniversaire et le suivi des objets trouvés, dans le respect des standards de service de l'hôtel.\n\n**Votre profil**\n\n**Compétences et qualités professionnelles**\n\n* Excellent esprit d'équipe et capacité à travailler en collaboration avec les autres.\n* Dynamisme et enthousiasme.\n* Présentation soignée et attitude professionnelle irréprochable.\n* Capacité d'adaptation et flexibilité.\n* Aptitude à travailler efficacement sous pression.\n* Sens du service, réactivité et capacité à anticiper les besoins des clients.\n* Ponctualité et fiabilité.\n\n**Compétences linguistiques**\n\n* Maîtrise courante de l'anglais.\n* Connaissance d'une troisième langue.\n\n**Travail d'équipe et développement professionnel**\n\n* Capacité à établir et à entretenir des relations de travail positives et constructives avec les collègues.\n* Engagement à suivre l'ensemble des formations internes obligatoires ainsi que les programmes de formation en ligne de Marriott International.\n* Capacité à respecter systématiquement les standards et procédures de l'hôtel et de l'entreprise.\n* Volonté d'incarner et de promouvoir les valeurs fondamentales de Marriott International :\n  + **Placer l'humain au premier plan** (Put People First).\n  + **Viser l'excellence** (Pursue Excellence).\n  + **Accueillir le changement** (Embrace Change).\n  + **Agir avec intégrité** (Act with Integrity).\n  + **S'engager au service de notre monde** (Serve Our World).\n\n**Nos avantages**\n\nChez Marriott, nous plaçons l'humain au cœur de nos priorités. C'est l'une des valeurs fondamentales qui nous distinguent.\n\n* Grâce au programme **Explore by Marriott Bonvoy™**, nos collaborateurs bénéficient de tarifs préférentiels sur les chambres, de réductions sur la restauration et les boissons, d'offres sur diverses expériences et de nombreux autres avantages au sein du portefeuille Marriott, qui compte plus de 30 marques hôtelières et plus de 9 500 établissements à travers le monde.\n* Nos collaborateurs bénéficient de congés rémunérés pouvant être utilisés pour les vacances, les arrêts maladie, les jours fériés et d'autres types de congés.\n* Grâce à notre plateforme internationale **TakeCare**, nos collaborateurs ont accès à des activités et à des ressources dédiées au bien-être, proposées localement et adaptées à leurs besoins.\n* Selon l'établissement et le poste occupé, des avantages locaux supplémentaires peuvent également être proposés.\n\n**Notre culture d'entreprise primée**\n\nMarriott International est régulièrement reconnu à l'échelle mondiale comme un employeur de choix par des organismes et publications de référ",
-"date_posted": "2026-12-16",
-"contract": "fulltime",
-"distance_km": 11.3,
-"fp": "729148e6f9346846",
-"first_seen": "2026-12-16T17:47:41+00:00",
-"parts": {
-"cv": 0.439,
-"domaine": 0.113,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 1.0,
-"appris": 0.167
-},
-"duree_txt": "6 mois",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4499428010",
-"source": "linkedin",
-"title": "Stagiaire Coordination Opérationnelle APOC H/F",
-"company": "Aéroports de la Côte d'Azur",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4499428010",
-"description": "",
-"date_posted": "2026-12-07",
-"contract": "",
-"distance_km": 0.0,
-"fp": "ae3602c63d6922cb",
-"first_seen": "2026-12-07T23:19:45+00:00",
-"parts": {
-"cv": 0.426,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.211
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4493050097",
-"source": "linkedin",
-"title": "Stagiaire en R&D/Développement d'extraits naturels H/F",
-"company": "dsm-firmenich",
-"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4493050097",
-"description": "",
-"date_posted": "2026-12-16",
-"contract": "",
-"distance_km": 28.0,
-"fp": "d5a775af48de9bf5",
-"first_seen": "2026-12-17T05:54:16+00:00",
-"parts": {
-"cv": 0.278,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.23
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4427,7 +4209,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.251,
+"cv": 0.252,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4479,7 +4261,7 @@
 "fp": "729148e6f9346846",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.439,
+"cv": 0.44,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -4505,7 +4287,7 @@
 "fp": "1ec94fcdebc2474e",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.259,
+"cv": 0.26,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4531,12 +4313,12 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.307,
+"cv": 0.308,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.199
+"appris": 0.198
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4557,7 +4339,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.491,
+"cv": 0.493,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4583,7 +4365,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.587,
+"cv": 0.586,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -4638,7 +4420,7 @@
 "fp": "fc9d7333274a2e43",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.286,
+"cv": 0.287,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4664,7 +4446,7 @@
 "fp": "fcc7bf2da9517276",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.442,
+"cv": 0.443,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4690,7 +4472,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.653,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4742,7 +4524,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.23,
+"cv": 0.231,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -4768,7 +4550,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.243,
+"cv": 0.244,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4795,7 +4577,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.411,
+"cv": 0.412,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4821,7 +4603,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.351,
+"cv": 0.352,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4852,7 +4634,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.16
+"appris": 0.159
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4873,7 +4655,7 @@
 "fp": "51ee776a387da73c",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.332,
+"cv": 0.333,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4899,12 +4681,12 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.247,
+"cv": 0.248,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.178
+"appris": 0.177
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4951,7 +4733,7 @@
 "fp": "9203e9007de595de",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.446,
+"cv": 0.447,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -4977,7 +4759,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.343,
+"cv": 0.344,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -5031,7 +4813,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.751,
+"cv": 0.75,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5109,7 +4891,7 @@
 "fp": "a8a8dff9ebdb5059",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.205,
+"cv": 0.206,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5119,34 +4901,6 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 15
-},
-{
-"id": "linkedin-4503748116",
-"source": "linkedin",
-"title": "Stagiaire -  Agent(e) de Réservation H/F saison estivale",
-"company": "Le Domaine du Mas de Pierre",
-"location": "Saint-Paul-de-Vence, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4503748116",
-"description": "Description de l'entreprise\n  \n  \n**Stagiaire - Reservation H/F à partir du 1er mai - Le domaine du Mas de Pierre**\n**Le Domaine du Mas de Pierre**\nest un hôtel 5\\* composé de 9 authentiques bastides, proposant 76 chambres et suites avec jardin privatif ou terrasse. L'hôtel dispose d’un lagon avec une plage de sable fin et une eau turquoise, de 3 piscines, ainsi qu’un superbe spa de 2 000 m² dédié au bien-être et à la détente, comprenant un espace fitness. Le Domaine offre également diverses options de restauration, dont un bistrot « Lis Orto », un restaurant gastronomique « La Table de Pierre », une paillote plage, un room service disponible 24h/24, ainsi qu’un petit déjeuner buffet gourmand selon les saisons. Le Domaine du Mas de Pierre s’étend sur un jardin provençal de 4 hectares et propose également des salons de réunions modulables de 180 m², ainsi qu’un club enfant, « Le Jardin d’Alice ».\n  \n  \nTravaillez dans une atmosphère paradisiaque, entourée d’un lagon, de piscines, de jardins féeriques, et d’une ambiance conviviale, où nous ne perdons jamais de vue ce qui est le plus important à nos yeux : le bien-être et l’épanouissement de tous, que ce soient nos clients, nos partenaires ou nos collègues.\n  \n  \nRejoindre Le Domaine du Mas de Pierre, c’est intégrer SFH, un groupe hôtelier français indépendant, dont la signature « créateur de souvenirs » anime son fondateur et sa direction depuis 1986.\n  \n  \n**Le groupe SFH**\nc’est une collection d’hôtels haut de gamme qui comprend : le Pullman de Montpellier, La Villa Haussmann à Paris 8, La Bastide de Biot à Biot (06), Le Grand Hôtel Thalasso & Spa à Saint-Jean-de-Luz (64), ainsi que le Domaine du Mas de Pierre à Saint-Paul-de-Vence (06).\n  \n  \n**Le Domaine du Mas de Pierre**\nest à la recherche de son/sa futur(e)\n**Stagiaire Agent de Réservation H/F**\nDescription du poste\n  \n  \n**Vos missions tout au long du stage :**\nAu sein du service réservation du Domaine du Mas de Pierre, vous participerez aux missions suivantes :\n  \n  \n**La prise de réservations :**\n\n* Prise de réservations par email et téléphone, propositions de séjours\n* Prendre en considération, cibler, traiter et finaliser les demandes de réservations sur le logiciel dédié\n* Renseigner le client sur les prestations et les conditions de séjour\n* Travailler en collaboration avec la réception\n* Diriger vers le service commercial les demandes groupes\n* Constituer le dossier administratif du client, vérifier les garanties\n* Se charger d’envoyer et de réceptionner le bon de réservation société\n* Effectuer les tâches comptables\n* Procéder de façon réactive en situation de délogements éventuels\n\n**Qualifications**\n**N’attendez plus et venez nous rejoindre si vous êtes :**\n\n* Autonomie\n* Flexibilité\n* Dynamique\n* Capacité managériale\n* Bon relationnel\n* Sens de l’organisation et des priorités\n* Capacité d'adaptation\n* Réactivité\n* Rigueur et sens du service\n* Souriant\n* Discretion\n* Excellente présentation\n* Anglais courant (oral & ecrit)\n\nInformations supplémentaires\n  \n  \n**Travailler avec nous, c’est bénéficier de ?**\n\n* Deux jours de repos consécutifs – service continu\n* Tenues de travail fournies et entretenues par nos soins\n* Parking gratuit, sécurisé avec bornes de recharge électrique à disposition\n* Logement du personnel à disposition à 200 mètres du Domaine (CDD et Stagiaires)\n* Possibilité de formation en interne\n* Parcours d’intégration dans l’ensemble du Domaine\n* Incentives organisées\n* Fêtes du personnel\n* Cafet’ ouvert 7/7\n* Engagement écologique\n* Nombreux avantages loisirs grâce à notre CSE\n* Appartenance au groupe SFH\n* Accès au SPA et à l'espace fitness à tous nos collaborateurs 1x par semaine\n* 39h/semaine\n* Poste : présentiel\n* Possibilité d’être logé\n\n**Notre processus de recrutement :**\n\n* 1ère étape : Un entretien téléphonique\n* 2ème étape : Validation de votre embauche et début de votre parcours d’intégration\n\nÀ compétences égales, le poste est ouvert aux personnes en situation de handicap.",
-"date_posted": "2026-12-17",
-"contract": "contract",
-"distance_km": 11.6,
-"fp": "79535544851e995d",
-"first_seen": "2026-12-17T17:48:51+00:00",
-"parts": {
-"cv": 0.117,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 0.3,
-"duree": 0.6,
-"appris": 0.155
-},
-"duree_txt": "",
-"debut_txt": "mai",
-"mots": [
-"commercial"
-],
 "score": 15
 },
 {
@@ -5189,12 +4943,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.569,
+"cv": 0.568,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.123
+"appris": 0.122
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5215,7 +4969,7 @@
 "fp": "cbb660e27a90a44c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.335,
+"cv": 0.336,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5267,7 +5021,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.373,
+"cv": 0.374,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5293,7 +5047,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.154,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5303,7 +5057,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 15
+"score": 14
 },
 {
 "id": "linkedin-4489135985",
@@ -5319,7 +5073,7 @@
 "fp": "5034e5ade4ebe575",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.394,
+"cv": 0.396,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -5371,7 +5125,7 @@
 "fp": "b67807ab76cd7259",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.255,
+"cv": 0.256,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5397,7 +5151,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.5,
+"cv": 0.501,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5475,7 +5229,7 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.235,
+"cv": 0.236,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5556,7 +5310,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.31,
+"cv": 0.311,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5582,7 +5336,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.389,
+"cv": 0.391,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5608,7 +5362,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.522,
+"cv": 0.523,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5634,7 +5388,7 @@
 "fp": "4399d575c122ad38",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.687,
+"cv": 0.686,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5660,7 +5414,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.355,
+"cv": 0.356,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5686,7 +5440,7 @@
 "fp": "f6611a55d34daf42",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.226,
+"cv": 0.227,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5790,7 +5544,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.347,
+"cv": 0.348,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5868,7 +5622,7 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.386,
+"cv": 0.387,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5894,7 +5648,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.267,
+"cv": 0.268,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5998,7 +5752,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.197,
+"cv": 0.198,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6050,7 +5804,7 @@
 "fp": "6c4043109b3eb9eb",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.15,
+"cv": 0.151,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6077,12 +5831,12 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.136,
+"cv": 0.137,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.092
+"appris": 0.091
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6182,7 +5936,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.208,
+"cv": 0.209,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6751,47 +6505,52 @@
 "linkedin-4503118990": "2026-12-25",
 "linkedin-4504947880": "2026-12-25",
 "linkedin-4505425230": "2026-12-25",
-"linkedin-4503653973": "2026-12-25"
+"linkedin-4503653973": "2026-12-25",
+"linkedin-4504629246": "2026-12-25",
+"linkedin-4505964085": "2026-12-25",
+"linkedin-4505172374": "2026-12-25",
+"linkedin-4505183045": "2026-12-25",
+"linkedin-4504921034": "2026-12-25"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-25T17:49"
+"at": "2026-12-25T22:49"
 },
 "Linkedin": {
 "ok": true,
-"message": "96 offres",
-"n": 96,
-"at": "2026-12-25T17:53"
+"message": "87 offres",
+"n": 87,
+"at": "2026-12-25T22:53"
 },
 "Indeed": {
 "ok": true,
-"message": "15 offres",
-"n": 15,
-"at": "2026-12-25T17:53"
+"message": "16 offres",
+"n": 16,
+"at": "2026-12-25T22:54"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-25T17:54"
+"at": "2026-12-25T22:55"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-25T17:54"
+"at": "2026-12-25T22:55"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-25T17:54"
+"at": "2026-12-25T22:55"
 }
 },
-"updated": "2026-12-25T21:21:19+00:00",
+"updated": "2026-12-25T22:49:37+00:00",
 "apprentissage": {
 "n_avis": 65,
 "n_pos": 18,
@@ -6800,6 +6559,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-25T17:48:49+00:00",
-"last_added": 5
+"last_collect": "2026-12-25T22:49:37+00:00",
+"last_added": 0
 }
