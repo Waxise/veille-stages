@@ -14,7 +14,7 @@
 "fp": "7658901dd9a8ba2a",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.798,
+"cv": 0.799,
 "domaine": 0.952,
 "titre": 1.0,
 "debut": 0.8,
@@ -81,12 +81,12 @@
 }
 ],
 "parts": {
-"cv": 0.943,
+"cv": 0.944,
 "domaine": 0.962,
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.849
+"appris": 0.848
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "juin",
@@ -112,12 +112,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.611,
+"cv": 0.61,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.878
+"appris": 0.877
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -145,7 +145,7 @@
 "fp": "907905d1bdca3ad2",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.555,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -183,7 +183,7 @@
 "fp": "e2dc013888ffeb84",
 "first_seen": "2026-12-23T11:54:46+00:00",
 "parts": {
-"cv": 0.559,
+"cv": 0.558,
 "domaine": 0.814,
 "titre": 1.0,
 "debut": 0.8,
@@ -214,7 +214,7 @@
 "fp": "d6ac507599d2ffb4",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.735,
+"cv": 0.738,
 "domaine": 0.743,
 "titre": 1.0,
 "debut": 0.5,
@@ -249,7 +249,7 @@
 }
 ],
 "parts": {
-"cv": 0.517,
+"cv": 0.516,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
@@ -279,7 +279,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.324,
+"cv": 0.323,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -315,12 +315,12 @@
 "fp": "9e3f20de47eac1c0",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.899,
+"cv": 0.9,
 "domaine": 0.79,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.639
+"appris": 0.638
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "",
@@ -345,7 +345,7 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.424,
+"cv": 0.425,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
@@ -387,7 +387,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.577
+"appris": 0.576
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -410,7 +410,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.629,
+"cv": 0.627,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -441,7 +441,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.773,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -505,12 +505,12 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.7,
+"cv": 0.703,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.383
+"appris": 0.384
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -533,7 +533,7 @@
 "fp": "64e7497e5fe87760",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.345,
+"cv": 0.344,
 "domaine": 0.722,
 "titre": 1.0,
 "debut": 0.45,
@@ -562,7 +562,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.11,
+"cv": 0.108,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -591,7 +591,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.686,
+"cv": 0.689,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -648,12 +648,12 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.887,
+"cv": 0.888,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.667
+"appris": 0.666
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -702,7 +702,7 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.891,
+"cv": 0.892,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -736,7 +736,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.454
+"appris": 0.455
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -790,12 +790,12 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.839,
+"cv": 0.84,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.618
+"appris": 0.617
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -816,7 +816,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.646,
+"cv": 0.643,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -844,12 +844,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.637,
+"cv": 0.635,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.532
+"appris": 0.531
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -873,12 +873,12 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.242,
+"cv": 0.243,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.443
+"appris": 0.444
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -901,7 +901,7 @@
 "fp": "d17782f8ca402cab",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.757,
+"cv": 0.759,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -930,7 +930,7 @@
 "fp": "c37a0c0e3333e415",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.916,
+"cv": 0.917,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -961,7 +961,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.404
+"appris": 0.405
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -985,12 +985,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.608,
+"cv": 0.606,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.507
+"appris": 0.506
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1014,7 +1014,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.818,
+"cv": 0.819,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -1046,7 +1046,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.664,
+"cv": 0.665,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1106,12 +1106,12 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.051,
+"cv": 0.05,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.432
+"appris": 0.433
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1134,7 +1134,7 @@
 "fp": "d5db0e283df95680",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.85,
+"cv": 0.851,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1162,7 +1162,7 @@
 "fp": "db47f53f1d880d1c",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.854,
+"cv": 0.855,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1188,12 +1188,12 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.774,
+"cv": 0.776,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.472
+"appris": 0.473
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1245,7 +1245,7 @@
 "fp": "3df929bd61e43d7c",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.633,
+"cv": 0.63,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.6,
@@ -1279,7 +1279,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.515
+"appris": 0.514
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1300,12 +1300,12 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.743,
+"cv": 0.745,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.419
+"appris": 0.42
 },
 "duree_txt": "4 mois",
 "debut_txt": "janvier",
@@ -1385,12 +1385,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.622,
+"cv": 0.62,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.477
+"appris": 0.476
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1411,12 +1411,12 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.13,
+"cv": 0.132,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.478
+"appris": 0.479
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1445,7 +1445,7 @@
 "fp": "50359014da33f032",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.374,
+"cv": 0.372,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1471,12 +1471,12 @@
 "fp": "45242db83ae28bc6",
 "first_seen": "2026-12-19T22:43:23+00:00",
 "parts": {
-"cv": 0.169,
+"cv": 0.17,
 "domaine": 0.585,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.382
+"appris": 0.383
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1501,7 +1501,7 @@
 "fp": "e52635cd631d1623",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.787,
+"cv": 0.789,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 1.0,
@@ -1558,7 +1558,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.724,
+"cv": 0.727,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1589,7 +1589,7 @@
 "titre": 1.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.296
+"appris": 0.297
 },
 "duree_txt": "",
 "debut_txt": "décembre",
@@ -1612,7 +1612,7 @@
 "fp": "c0e9fc91c82038c9",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.826,
+"cv": 0.827,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1638,7 +1638,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.858,
+"cv": 0.859,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -1665,12 +1665,12 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.615,
+"cv": 0.613,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.432
+"appris": 0.431
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1691,12 +1691,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.604,
+"cv": 0.602,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.363
+"appris": 0.362
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1719,7 +1719,7 @@
 "fp": "de44e181ea598a7f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.928,
+"cv": 0.929,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1751,7 +1751,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.767,
+"cv": 0.769,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1777,7 +1777,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.764,
+"cv": 0.766,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1803,7 +1803,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.57,
+"cv": 0.569,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1863,7 +1863,7 @@
 }
 ],
 "parts": {
-"cv": 0.585,
+"cv": 0.584,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 1.0,
@@ -1889,12 +1889,12 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.164,
+"cv": 0.165,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.372
+"appris": 0.373
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -1918,7 +1918,7 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.598,
+"cv": 0.596,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -1946,12 +1946,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.176,
+"cv": 0.178,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.358
+"appris": 0.359
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1974,12 +1974,12 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.904,
+"cv": 0.905,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.398
+"appris": 0.397
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2027,12 +2027,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.543,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.399
+"appris": 0.398
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2053,12 +2053,12 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.777,
+"cv": 0.779,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.316
+"appris": 0.317
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2081,7 +2081,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.671,
+"cv": 0.672,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -2109,7 +2109,7 @@
 "fp": "37bc3d086b753279",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.703,
+"cv": 0.706,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.5,
@@ -2148,7 +2148,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.398
+"appris": 0.399
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2169,7 +2169,7 @@
 "fp": "d0cba8e1d6562dd7",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.805,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 1.0,
@@ -2195,7 +2195,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.75,
+"cv": 0.752,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -2227,7 +2227,7 @@
 }
 ],
 "parts": {
-"cv": 0.651,
+"cv": 0.652,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.45,
@@ -2256,7 +2256,7 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.846,
+"cv": 0.847,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2282,7 +2282,7 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.843,
+"cv": 0.844,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2308,7 +2308,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.793,
+"cv": 0.794,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -2334,12 +2334,12 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.708,
+"cv": 0.711,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.284
+"appris": 0.285
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2363,7 +2363,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.595,
+"cv": 0.593,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2389,7 +2389,7 @@
 "fp": "63315217d084fcce",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.654,
+"cv": 0.655,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
@@ -2418,7 +2418,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.732,
+"cv": 0.735,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2446,12 +2446,12 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.696,
+"cv": 0.699,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.294
+"appris": 0.295
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2474,7 +2474,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.37,
+"cv": 0.368,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2502,12 +2502,12 @@
 "fp": "56ae3e74f4cf6ebd",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.712,
+"cv": 0.715,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.256
+"appris": 0.257
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2528,7 +2528,7 @@
 "fp": "4fa57b36eaf01ba3",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.869,
+"cv": 0.87,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.1,
@@ -2557,7 +2557,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.548,
+"cv": 0.547,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -2585,7 +2585,7 @@
 "fp": "862d73d3a1f4c8c8",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.564,
+"cv": 0.562,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2611,7 +2611,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.541,
+"cv": 0.54,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -2637,7 +2637,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.429,
+"cv": 0.43,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2663,7 +2663,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.668,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2689,12 +2689,12 @@
 "fp": "b04285659ae3e4b2",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.728,
+"cv": 0.731,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.232
+"appris": 0.233
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2716,7 +2716,7 @@
 "fp": "f6fe3db78a798e4c",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.814,
+"cv": 0.816,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2742,12 +2742,12 @@
 "fp": "97d6d0890cdcac19",
 "first_seen": "2026-12-20T22:56:28+00:00",
 "parts": {
-"cv": 0.465,
+"cv": 0.466,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.321
+"appris": 0.322
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2796,12 +2796,38 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.642,
+"cv": 0.64,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.318
+"appris": 0.317
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 27
+},
+{
+"id": "linkedin-4504843344",
+"source": "linkedin",
+"title": "Expert-comptable stagiaire (H/F)",
+"company": "ŌDAS CONSEIL",
+"location": "Menton, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4504843344",
+"description": "**ODAS CONSEIL : Le talent juste, au bon endroit, au bon moment !**\nParce que le bon profil au bon endroit change tout, ODAS Conseil, expert du recrutement en Expertise Comptable et Paie, recrute pour le compte de l'un de ses clients.\n  \n  \nNotre client est un cabinet d'expertise comptable de la région de Menton.\n  \n  \n**POSTE / MISSIONS**\n**Votre mission ?**\nEn lien avec l'expert-comptable, vous intervenez en autonomie sur un portefeuille de TPE et de PME. Vous prenez en charge des missions comptables et fiscales jusqu'à la liasse, tout en développant une approche conseil.\n  \n  \n**Vos Principales Responsabilités**\n\n* Gestion d'un portefeuille clients de TPE et de PME\n* Révision des comptes et établissement des bilans\n* Production des liasses fiscales\n* Accompagnement et conseil auprès des clients\n* Participation à des missions exceptionnelles (prévisionnels, optimisation...)\n* Contribution à la supervision et à la montée en compétences des collaborateurs\n\n**PROFIL RECHERCHÉ**\n**Et vous ?**\n\n* Titulaire d'un diplôme Bac+5 (Master CCA ou DSCG), vous êtes stagiaire expert-comptable ou en cours de finalisation du DEC\n* Vous justifiez d'au moins 4 ans d'expérience en cabinet d'expertise comptable, vous permettant d'être autonome sur la gestion d'un portefeuille clients\n* Vous maîtrisez l'ensemble des missions comptables et fiscales, jusqu'à l'établissement des liasses\n* Rigoureux(se) et impliqué(e), vous souhaitez évoluer vers un rôle plus transversal\n* Doté(e) d'un excellent relationnel, vous aimez apporter des solutions concrètes à vos clients\n\n📍\n**Localisation :**\nMenton (06500)\n  \n  \n🕓\n**Contrat :**\nCDI - Temps plein\n  \n  \n💰\n**Rémunération fixe :**\n40-45K€ selon profil et expérience\n  \n  \n🏠\n**Télétravail :**\n1 jour par semaine\n  \n  \nChez\n**ODAS CONSEIL**\n, nous rapprochons les talents et les entreprises qui se ressemblent, alors n'hésitez pas à postuler !\n  \n  \n**ODAS Conseil, Un Process De Recrutement Lisible**\n✅ Réception, lecture et analyse de votre candidature\n  \n  \n✅ Mise en adéquation théorique avec le cahier des charges technique, humain et opérationnel imposé par notre client\n  \n  \n✅ Prise de contact et réalisation d'un entretien pour comprendre votre projet professionnel au sens large et en cohérence avec le poste à pourvoir\n  \n  \n✅ Présentation de votre dossier au client\n  \n  \n✅ Coaching et accompagnement durant le process de recrutement",
+"date_posted": "2026-12-21",
+"contract": "fulltime",
+"distance_km": 20.2,
+"fp": "97ca711302b2c722",
+"first_seen": "2026-12-26T17:43:35+00:00",
+"parts": {
+"cv": 0.686,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.316
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2822,7 +2848,7 @@
 "fp": "338446ca2af54eaa",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.377,
+"cv": 0.375,
 "domaine": 0.244,
 "titre": 0.0,
 "debut": 0.3,
@@ -2876,12 +2902,12 @@
 "fp": "4fe8907f4a05773c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.567,
+"cv": 0.566,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.294
+"appris": 0.293
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2908,7 +2934,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.618,
+"cv": 0.616,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -2936,7 +2962,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.739,
+"cv": 0.741,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -2965,7 +2991,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.834,
+"cv": 0.835,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2991,12 +3017,12 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.719,
+"cv": 0.722,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.22
+"appris": 0.221
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -3017,7 +3043,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.103,
+"cv": 0.102,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3045,12 +3071,12 @@
 "fp": "56483238b86505ad",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.408,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.183
+"appris": 0.184
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -3074,7 +3100,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.51,
+"cv": 0.509,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -3102,7 +3128,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.551,
+"cv": 0.55,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3131,7 +3157,7 @@
 "fp": "a6e712f385528329",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.385,
+"cv": 0.383,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3157,7 +3183,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.532,
+"cv": 0.531,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3183,7 +3209,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.588,
+"cv": 0.587,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -3211,7 +3237,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.877,
+"cv": 0.878,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3266,7 +3292,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.442,
+"cv": 0.443,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3292,7 +3318,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.327,
+"cv": 0.326,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -3325,7 +3351,7 @@
 "fp": "0f1126f6b147e0b9",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.894,
+"cv": 0.895,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3351,7 +3377,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.715,
+"cv": 0.718,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3377,7 +3403,7 @@
 "fp": "5e97c127ee7e8677",
 "first_seen": "2026-12-22T22:50:00+00:00",
 "parts": {
-"cv": 0.626,
+"cv": 0.624,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3409,7 +3435,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.491,
+"cv": 0.49,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3490,7 +3516,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.205,
+"cv": 0.206,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3518,12 +3544,12 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.582,
+"cv": 0.58,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.246
+"appris": 0.245
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3602,7 +3628,7 @@
 "fp": "58958ca09b41093f",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.367,
+"cv": 0.365,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -3656,7 +3682,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.413,
+"cv": 0.414,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3682,7 +3708,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.83,
+"cv": 0.832,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3734,7 +3760,7 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.331,
+"cv": 0.33,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3838,7 +3864,7 @@
 "fp": "8656c90df3a5108b",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.41,
+"cv": 0.411,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3847,6 +3873,32 @@
 },
 "duree_txt": "6 mois",
 "debut_txt": "juillet",
+"mots": [],
+"score": 21
+},
+{
+"id": "linkedin-4490504287",
+"source": "linkedin",
+"title": "Stage - Technicien – Community Manager – (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4490504287",
+"description": "",
+"date_posted": "2026-12-26",
+"contract": "",
+"distance_km": 26.1,
+"fp": "d9f0cd537528c853",
+"first_seen": "2026-12-26T17:43:35+00:00",
+"parts": {
+"cv": 0.647,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.216
+},
+"duree_txt": "",
+"debut_txt": "",
 "mots": [],
 "score": 21
 },
@@ -3864,7 +3916,7 @@
 "fp": "578e092dad9d85d2",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.224,
+"cv": 0.225,
 "domaine": 0.722,
 "titre": 0.0,
 "debut": 0.1,
@@ -3897,12 +3949,12 @@
 "fp": "ede2d0f24141915a",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.578,
+"cv": 0.577,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.185
+"appris": 0.184
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -3949,7 +4001,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.782,
+"cv": 0.784,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3975,7 +4027,7 @@
 "fp": "18b47c530deb8bcf",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.81,
+"cv": 0.812,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4001,7 +4053,7 @@
 "fp": "841f015ad840c082",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.39,
+"cv": 0.388,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -4027,7 +4079,7 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.746,
+"cv": 0.749,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4053,7 +4105,7 @@
 "fp": "1748123a30cf8cb4",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.334,
+"cv": 0.333,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -4079,7 +4131,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.807,
+"cv": 0.808,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4105,7 +4157,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.909,
+"cv": 0.912,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4131,12 +4183,12 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.912,
+"cv": 0.909,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.117
+"appris": 0.116
 },
 "duree_txt": "2 à 6 mois",
 "debut_txt": "avril",
@@ -4157,7 +4209,7 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.434,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4183,7 +4235,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.536,
+"cv": 0.535,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4266,7 +4318,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.158
+"appris": 0.157
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4292,7 +4344,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.153
+"appris": 0.154
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4313,7 +4365,7 @@
 "fp": "eca892572597ea40",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.36,
+"cv": 0.358,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4321,6 +4373,32 @@
 "appris": 0.21
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
+},
+{
+"id": "linkedin-4480464396",
+"source": "linkedin",
+"title": "CPU DevOps Intern for Verification",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4480464396",
+"description": "**Job Overview**\nArm Sophia Antipolis design center is located in one of the most appealing parts of France, at the heart of Europe’s largest and most dynamic technology park. Surrounded by mountains and the Mediterranean Sea, this outstanding design center has delivered leading products from Arm’s Cortex (TM) processor family and now implements C1 and Neoverse CPUs. These CPUs power some of the world’s best-selling smartphones, tablets and cloud/AI datacenters, using technology that has taken user experience and performance to another level!\n  \n  \nInterns have an opportunity to take part in the development of the next generation of processors that will appear in the most advanced products over the next 3 years. The local CPU verification team is a great combination of technical specialists and enthusiastic graduates. Collectively, the team is highly creative, collaborative, delivery-oriented and committed!\n  \n  \nYou will work closely with our hardworking, expert engineers to help develop ground-breaking technology, gain knowledge and tackle challenges, whilst being able to encounter opportunities to work on all aspects of product development.\n  \n  \nWe want to ensure that every intern learns about different aspects of our work and grows their knowledge. Therefore, interns work in a team on real projects from day one, with guidance from experienced engineers, and also have dedicated time for personal development.\n  \n  \n**What you could be doing as a CPU DevOps Intern for Verification**\n\n* Support the verification of Arm cortex IPs to the highest quality standards.\n* Develop scripts and tools using mainly Python and C++ programming languages, to enhance the Continuous Integration flow in place.\n\n**We are looking for individuals who**\n**Skills**\nAre students in their last year of Masters (BAC+5 or equivalent) in Electronics Engineering, Computer Engineering, or Computer Science (other degrees may also be considered based on experience), who are available for a 6-month internship, with the following skills:\n  \n  \n\n* An engineering approach with strong problem-solving skills\n* Experience with at least one programming language such as: Python, C++\n* Knowledge of some Continuous Integration tool like Jenkins and its groovy language.\n* Use of a Linux environment and shell programming/scripting: bash, git, make, ssh\n* Excellent attention to detail\n* Creativity and ability to communicate ideas effectively\n* Good interpersonal and teamwork skills\n\n**Qualities that will help your application stand out**\n\n* Curiosity for CPUs and digital systems\n* An understanding of computer architecture fundamentals\n\n**In Return**\nWorking on interesting new projects with leaders in the field is exciting, but we also know how important it is to receive support. That's why throughout your internship, you can expect regular feedback and development opportunities, social activities to connect with your peers, an end of internship celebration, plus the opportunity to be \\*considered for future Graduate positions (\\*subject to performance). #getreadytogrow\n  \n  \nIn addition to a competitive salary of €27,000 per annum, our on-the-job learning and mentoring/buddy schemes provide unparalleled learning and networking opportunities from the best in the industry.\n  \n  \n**Additional Information**\nWe encourage early applications as we review them on a first come/first served basis.\n  \n  \nArm Internships require you to be enrolled in a higher education degree.\n  \n  \nThe internship duration is 6 months, starting in 2027.\n  \n  \nFrench Law requires students to complete an internship agreement (Convention de Stage). This is a tripartite agreement signed by the student, their home university and host organization, that facilitates an internship in France. It is the contract defining all the essential points of the internship: duration, missions, remuneration and benefits, insurance in the event of an accident, etc.\n  \n  \nIt is preferable that Arm's own template of the agreement is used. Successful applicants will be required to provide contact details of the appropriate university representatives in order to have the agreement signed.\n  \n  \nPlease note we are unable to provide visa sponsorship for this role. Applicants must have the right to work in the country where the internship is based, without relying on sponsorship by Arm, for the full duration of the internship\n  \n  \n|Develop scripts and tools, mainly in Python and C++, to improve continuous integration workflows and support verification of Arm Cortex processor designs.|\n  \n  \n****Our 10x Mindset****\nAt Arm, we believe progress happens when people are empowered to think bigger and push beyond what seems possible. Our 10x mindset is about curiosity, ambition and creating impact that will be used by millions. We learn fast, prioritise collaboration and turn bold ideas into real technology. We look for people who are inspired by this way of working and want to grow in an environment where bold ideas are welcomed. Discover how the 10x mindset shapes life at Arm: https://careers.arm.com/10x-mindset\n  \n  \n****Use of AI in Your Application****\nAt Arm, we embrace the benefits AI can bring, including in recruitment. You may use AI to support your preparation, such as improving the clarity of written responses, practicing interview questions, or learning more about our industry. However, your application and interview responses must reflect your own thinking, experience, and abilities. We want to understand your authentic perspective, creativity, and approach to problem solving. As such, you may not use AI to complete assigned tasks as part of any assessments. If you plan to use AI-supported or assistive technologies as part of a reasonable adjustment, please contact accommodations@arm.com so we can support you.\n  \n  \n****Recruitment Adjustments and Accommodations****\nAt Arm, we want to build extraordinary teams. If you need an adjustment or an accommodation during the recruitment proc",
+"date_posted": "2026-12-26",
+"contract": "fulltime",
+"distance_km": 19.5,
+"fp": "0f47bd1175d9106e",
+"first_seen": "2026-12-26T17:43:35+00:00",
+"parts": {
+"cv": 0.119,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.218
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 19
@@ -4365,7 +4443,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.31,
+"cv": 0.309,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4417,7 +4495,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.592,
+"cv": 0.59,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -4498,7 +4576,7 @@
 "fp": "fcc7bf2da9517276",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.449,
+"cv": 0.45,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4550,7 +4628,7 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.183,
+"cv": 0.185,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4576,7 +4654,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.234,
+"cv": 0.235,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -4629,12 +4707,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.418,
+"cv": 0.419,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.166
+"appris": 0.167
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4655,7 +4733,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.355,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4681,12 +4759,12 @@
 "fp": "8bdddb34b81c15df",
 "first_seen": "2026-12-22T05:59:10+00:00",
 "parts": {
-"cv": 0.149,
+"cv": 0.15,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.159
+"appris": 0.16
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4707,7 +4785,7 @@
 "fp": "51ee776a387da73c",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.337,
+"cv": 0.336,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4738,7 +4816,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.177
+"appris": 0.178
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4759,7 +4837,7 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.144,
+"cv": 0.146,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4811,7 +4889,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.348,
+"cv": 0.347,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4837,7 +4915,7 @@
 "fp": "79535544851e995d",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.122,
+"cv": 0.124,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.3,
@@ -4865,7 +4943,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.753,
+"cv": 0.756,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4891,7 +4969,7 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.113,
+"cv": 0.112,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4917,7 +4995,7 @@
 "fp": "4b339411ded38f0e",
 "first_seen": "2026-12-14T07:16:09+00:00",
 "parts": {
-"cv": 0.285,
+"cv": 0.284,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4943,7 +5021,7 @@
 "fp": "a8a8dff9ebdb5059",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.209,
+"cv": 0.21,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4969,7 +5047,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.216,
+"cv": 0.217,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4995,12 +5073,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.574,
+"cv": 0.573,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.123
+"appris": 0.122
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5021,7 +5099,7 @@
 "fp": "cbb660e27a90a44c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.341,
+"cv": 0.34,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5052,7 +5130,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5073,7 +5151,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.381,
+"cv": 0.379,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5099,7 +5177,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.159,
+"cv": 0.161,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5125,7 +5203,7 @@
 "fp": "f148ceec1f11afb6",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.317,
+"cv": 0.316,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5133,6 +5211,32 @@
 "appris": 0.122
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 15
+},
+{
+"id": "linkedin-4482101230",
+"source": "linkedin",
+"title": "Stage – Technicien Mise en place d'un moyen de mesure de jauges de contrainte – (H/F)",
+"company": "Thales",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4482101230",
+"description": "",
+"date_posted": "2026-12-25",
+"contract": "",
+"distance_km": 21.8,
+"fp": "6b969a1f8733f40e",
+"first_seen": "2026-12-26T17:43:35+00:00",
+"parts": {
+"cv": 0.403,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.15
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 15
@@ -5151,7 +5255,7 @@
 "fp": "5034e5ade4ebe575",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.402,
+"cv": 0.4,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -5177,7 +5281,7 @@
 "fp": "6049ecf3ed5e5d9c",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.126,
+"cv": 0.127,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5208,7 +5312,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.146
+"appris": 0.147
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5255,7 +5359,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.194,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5281,7 +5385,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.091,
+"cv": 0.09,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5307,7 +5411,7 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.239,
+"cv": 0.24,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5333,12 +5437,38 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.397,
+"cv": 0.395,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.12
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 14
+},
+{
+"id": "linkedin-4478489252",
+"source": "linkedin",
+"title": "CPU Physical Implementation Intern",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4478489252",
+"description": "",
+"date_posted": "2026-12-19",
+"contract": "",
+"distance_km": 19.5,
+"fp": "35463acf10b679eb",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.009,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.158
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5387,7 +5517,7 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.197,
+"cv": 0.198,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5414,7 +5544,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.313,
+"cv": 0.312,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5466,12 +5596,12 @@
 "fp": "4399d575c122ad38",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.69,
+"cv": 0.694,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.075
+"appris": 0.076
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5492,7 +5622,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.363,
+"cv": 0.362,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5518,38 +5648,12 @@
 "fp": "f6611a55d34daf42",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.23,
+"cv": 0.231,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.129
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 13
-},
-{
-"id": "linkedin-4478489252",
-"source": "linkedin",
-"title": "CPU Physical Implementation Intern",
-"company": "Arm",
-"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4478489252",
-"description": "",
-"date_posted": "2026-12-19",
-"contract": "",
-"distance_km": 19.5,
-"fp": "35463acf10b679eb",
-"first_seen": "2026-12-26T11:45:10+00:00",
-"parts": {
-"cv": 0.009,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.158
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5570,7 +5674,7 @@
 "fp": "1b92188c24a8ef04",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.219,
+"cv": 0.22,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -5596,7 +5700,7 @@
 "fp": "8a105948ac6e91ef",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.188,
+"cv": 0.189,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5622,7 +5726,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.058,
+"cv": 0.057,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5648,7 +5752,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.351,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5674,7 +5778,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.078,
+"cv": 0.077,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5700,7 +5804,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.133,
+"cv": 0.135,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5726,12 +5830,12 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.394,
+"cv": 0.392,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.085
+"appris": 0.084
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5804,7 +5908,7 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.013,
+"cv": 0.012,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5830,7 +5934,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.066,
+"cv": 0.065,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5856,7 +5960,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.201,
+"cv": 0.202,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5908,7 +6012,7 @@
 "fp": "6c4043109b3eb9eb",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.155,
+"cv": 0.156,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5935,12 +6039,12 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.141,
+"cv": 0.143,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.091
+"appris": 0.092
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5988,7 +6092,7 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.083,
+"cv": 0.082,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6014,7 +6118,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.116,
+"cv": 0.115,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6040,7 +6144,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.212,
+"cv": 0.213,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6103,7 +6207,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.092
+"appris": 0.093
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6124,7 +6228,7 @@
 "fp": "2a584f8e7c29650f",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.074,
+"cv": 0.073,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6643,47 +6747,48 @@
 "linkedin-4504921034": "2026-12-25",
 "linkedin-4505278306": "2026-12-26",
 "linkedin-4495421485": "2026-12-26",
-"linkedin-4506348218": "2026-12-26"
+"linkedin-4506348218": "2026-12-26",
+"linkedin-4498843306": "2026-12-26"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-26T11:45"
+"at": "2026-12-26T17:44"
 },
 "Linkedin": {
 "ok": true,
-"message": "70 offres",
-"n": 70,
-"at": "2026-12-26T11:47"
+"message": "77 offres",
+"n": 77,
+"at": "2026-12-26T17:46"
 },
 "Indeed": {
 "ok": true,
-"message": "13 offres",
-"n": 13,
-"at": "2026-12-26T11:48"
+"message": "14 offres",
+"n": 14,
+"at": "2026-12-26T17:47"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-26T11:49"
+"at": "2026-12-26T17:48"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-26T11:49"
+"at": "2026-12-26T17:48"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-26T11:49"
+"at": "2026-12-26T17:48"
 }
 },
-"updated": "2026-12-26T11:45:10+00:00",
+"updated": "2026-12-26T17:43:35+00:00",
 "apprentissage": {
 "n_avis": 65,
 "n_pos": 18,
@@ -6692,6 +6797,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-26T11:45:10+00:00",
-"last_added": 5
+"last_collect": "2026-12-26T17:43:35+00:00",
+"last_added": 4
 }
