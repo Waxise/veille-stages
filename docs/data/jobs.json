@@ -14,7 +14,7 @@
 "fp": "7658901dd9a8ba2a",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.795,
+"cv": 0.798,
 "domaine": 0.952,
 "titre": 1.0,
 "debut": 0.8,
@@ -112,12 +112,12 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.611,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.877
+"appris": 0.878
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -145,7 +145,7 @@
 "fp": "907905d1bdca3ad2",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.552,
+"cv": 0.556,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -161,7 +161,7 @@
 "demand planner",
 "prévisionniste"
 ],
-"score": 80,
+"score": 81,
 "autres_sources": [
 {
 "source": "indeed",
@@ -183,7 +183,7 @@
 "fp": "e2dc013888ffeb84",
 "first_seen": "2026-12-23T11:54:46+00:00",
 "parts": {
-"cv": 0.556,
+"cv": 0.559,
 "domaine": 0.814,
 "titre": 1.0,
 "debut": 0.8,
@@ -214,7 +214,7 @@
 "fp": "d6ac507599d2ffb4",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.732,
+"cv": 0.735,
 "domaine": 0.743,
 "titre": 1.0,
 "debut": 0.5,
@@ -249,7 +249,7 @@
 }
 ],
 "parts": {
-"cv": 0.512,
+"cv": 0.517,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
@@ -279,12 +279,12 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.319,
+"cv": 0.324,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.741
+"appris": 0.742
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -345,7 +345,7 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.418,
+"cv": 0.424,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
@@ -410,7 +410,7 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.624,
+"cv": 0.629,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
@@ -441,7 +441,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.768,
+"cv": 0.771,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -470,7 +470,7 @@
 "fp": "a0838c4267db9635",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.305,
+"cv": 0.306,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.1,
@@ -505,7 +505,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.695,
+"cv": 0.7,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -533,7 +533,7 @@
 "fp": "64e7497e5fe87760",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.341,
+"cv": 0.345,
 "domaine": 0.722,
 "titre": 1.0,
 "debut": 0.45,
@@ -562,7 +562,7 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.104,
+"cv": 0.11,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
@@ -591,7 +591,7 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.682,
+"cv": 0.686,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
@@ -619,12 +619,12 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.473,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.473
+"appris": 0.474
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -648,7 +648,7 @@
 "fp": "fd916287a029fef2",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.886,
+"cv": 0.887,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -674,7 +674,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.678,
+"cv": 0.682,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -702,12 +702,12 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.89,
+"cv": 0.891,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.54
+"appris": 0.539
 },
 "duree_txt": "4 mois",
 "debut_txt": "",
@@ -731,7 +731,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.431,
+"cv": 0.437,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -760,7 +760,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.3,
+"cv": 0.302,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -790,7 +790,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.838,
+"cv": 0.839,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -816,7 +816,7 @@
 "fp": "58f34303b5c1fb4f",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.641,
+"cv": 0.646,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -844,12 +844,12 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.632,
+"cv": 0.637,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.531
+"appris": 0.532
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -873,7 +873,7 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.239,
+"cv": 0.242,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -901,7 +901,7 @@
 "fp": "d17782f8ca402cab",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.754,
+"cv": 0.757,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -935,7 +935,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.589
+"appris": 0.588
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -956,12 +956,12 @@
 "fp": "befd7ae584107f32",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.067,
+"cv": 0.069,
 "domaine": 0.753,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.405
+"appris": 0.404
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -985,12 +985,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.602,
+"cv": 0.608,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.506
+"appris": 0.507
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1014,7 +1014,7 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.816,
+"cv": 0.818,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
@@ -1046,7 +1046,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.659,
+"cv": 0.664,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1076,12 +1076,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.656,
+"cv": 0.661,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.416
+"appris": 0.417
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1106,7 +1106,7 @@
 "fp": "621476ae3b993c4f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.048,
+"cv": 0.051,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1134,7 +1134,7 @@
 "fp": "d5db0e283df95680",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.849,
+"cv": 0.85,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1162,7 +1162,7 @@
 "fp": "db47f53f1d880d1c",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.852,
+"cv": 0.854,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1188,7 +1188,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.774,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -1217,7 +1217,7 @@
 "fp": "ca7d0a561a941796",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.035,
+"cv": 0.037,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1245,7 +1245,7 @@
 "fp": "3df929bd61e43d7c",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.627,
+"cv": 0.633,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.6,
@@ -1274,12 +1274,12 @@
 "fp": "598040b801ce83cb",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.52,
+"cv": 0.524,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.514
+"appris": 0.515
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1300,7 +1300,7 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.74,
+"cv": 0.743,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
@@ -1329,7 +1329,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.316,
+"cv": 0.32,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -1363,7 +1363,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.505
+"appris": 0.504
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1385,12 +1385,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.616,
+"cv": 0.622,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.476
+"appris": 0.477
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1411,7 +1411,7 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.125,
+"cv": 0.13,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1445,12 +1445,12 @@
 "fp": "50359014da33f032",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.367,
+"cv": 0.374,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.53
+"appris": 0.531
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -1471,7 +1471,7 @@
 "fp": "45242db83ae28bc6",
 "first_seen": "2026-12-19T22:43:23+00:00",
 "parts": {
-"cv": 0.165,
+"cv": 0.169,
 "domaine": 0.585,
 "titre": 0.6,
 "debut": 0.5,
@@ -1501,7 +1501,7 @@
 "fp": "e52635cd631d1623",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.785,
+"cv": 0.787,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 1.0,
@@ -1529,7 +1529,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.674,
+"cv": 0.679,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -1542,7 +1542,7 @@
 "logistique",
 "commercial"
 ],
-"score": 38
+"score": 39
 },
 {
 "id": "linkedin-4480526788",
@@ -1558,7 +1558,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.72,
+"cv": 0.724,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1584,7 +1584,7 @@
 "fp": "b7033cbf7dc0f145",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.455,
+"cv": 0.461,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.1,
@@ -1612,7 +1612,7 @@
 "fp": "c0e9fc91c82038c9",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.824,
+"cv": 0.826,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1638,12 +1638,12 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.856,
+"cv": 0.858,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.399
+"appris": 0.398
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -1665,7 +1665,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.609,
+"cv": 0.615,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1691,12 +1691,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.598,
+"cv": 0.604,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.362
+"appris": 0.363
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1724,7 +1724,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.426
+"appris": 0.425
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -1751,12 +1751,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.761,
+"cv": 0.767,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.421
+"appris": 0.422
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1782,7 +1782,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.422
+"appris": 0.421
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1803,12 +1803,12 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.564,
+"cv": 0.57,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.438
+"appris": 0.439
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1834,7 +1834,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.354
+"appris": 0.353
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "janvier",
@@ -1863,7 +1863,7 @@
 }
 ],
 "parts": {
-"cv": 0.579,
+"cv": 0.585,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 1.0,
@@ -1889,7 +1889,7 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.16,
+"cv": 0.164,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
@@ -1918,7 +1918,7 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.592,
+"cv": 0.598,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -1946,7 +1946,7 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.172,
+"cv": 0.176,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -1958,7 +1958,7 @@
 "mots": [
 "planification"
 ],
-"score": 33
+"score": 34
 },
 {
 "id": "linkedin-4496366298",
@@ -1974,7 +1974,7 @@
 "fp": "002ad3b638837bea",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.903,
+"cv": 0.904,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2001,7 +2001,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.475,
+"cv": 0.48,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2027,7 +2027,7 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.54,
+"cv": 0.544,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2053,12 +2053,12 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.775,
+"cv": 0.777,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.317
+"appris": 0.316
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2081,7 +2081,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.671,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -2109,12 +2109,12 @@
 "fp": "37bc3d086b753279",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.699,
+"cv": 0.703,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.304
+"appris": 0.305
 },
 "duree_txt": "5 à 6 mois",
 "debut_txt": "",
@@ -2143,7 +2143,7 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.472,
+"cv": 0.477,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2169,7 +2169,7 @@
 "fp": "d0cba8e1d6562dd7",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.801,
+"cv": 0.803,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 1.0,
@@ -2195,7 +2195,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.747,
+"cv": 0.75,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -2227,7 +2227,7 @@
 }
 ],
 "parts": {
-"cv": 0.646,
+"cv": 0.651,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.45,
@@ -2256,12 +2256,12 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.841,
+"cv": 0.846,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.356
+"appris": 0.357
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2282,12 +2282,12 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.845,
+"cv": 0.843,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.357
+"appris": 0.356
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2308,12 +2308,12 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.79,
+"cv": 0.793,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.304
+"appris": 0.303
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -2334,7 +2334,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.704,
+"cv": 0.708,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -2363,7 +2363,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.589,
+"cv": 0.595,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2389,7 +2389,7 @@
 "fp": "63315217d084fcce",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.649,
+"cv": 0.654,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
@@ -2418,7 +2418,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.729,
+"cv": 0.732,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2446,7 +2446,7 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.692,
+"cv": 0.696,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2474,7 +2474,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.363,
+"cv": 0.37,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2502,7 +2502,7 @@
 "fp": "56ae3e74f4cf6ebd",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.712,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2528,7 +2528,7 @@
 "fp": "4fa57b36eaf01ba3",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.868,
+"cv": 0.869,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.1,
@@ -2557,7 +2557,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.544,
+"cv": 0.548,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -2569,6 +2569,32 @@
 "mots": [
 "trade"
 ],
+"score": 29
+},
+{
+"id": "linkedin-4464094112",
+"source": "linkedin",
+"title": "STAGE - Ingénieur.e Recherche – Machine learning (F/H)",
+"company": "Dassault Systèmes",
+"location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4464094112",
+"description": "**Lieu du stage : Valbonne (Sophia-Antipolis, 06)**\n**Sujet : Développement en Machine Learning sur des données de bioproduction**\nL'organisation \"Precision Biology for Lifesciences & Healthcare\" de Dassault Systèmes réalise une veille scientifique et technologique permanente ainsi que des prototypes logiciels pour évaluer l'applicabilité de nouvelles technologies et/ou des connaissances scientifiques.\n  \n  \nCette équipe doit assurer à tout moment un haut niveau de compétences dans tous les domaines technologiques, biologiques et biomédicaux de l'entreprise, et doit préparer ses éventuelles diversifications et acquisitions.\n  \n  \nAu sein de l’équipe « Cell Therapy for Bioproduction », nous nous intéressons au développement de jumeaux virtuels de différents procédés biologiques. Le développement de ces jumeaux virtuels nécessite la construction de modèles mathématiques complexes représentant les comportements biologiques impliqués dans les procédés de bioproduction. Combinés à des algorithmes de Machine Learning et des modèles d’IA intégrant des données réelles, ces jumeaux virtuels représentent le processus biologique en prenant en compte aussi bien les systèmes connus que les données observées.\n  \n  \nEn bioproduction, nous faisons face à différents défis, tant concernant la connaissance des processus biologiques en jeu que l’accès aux données. En effet, l’obtention des données est très coûteuse ; au-delà de la quantité (nécessaire pour entraîner des modèles d’IA), la qualité est primordiale.\n  \n  \n**Vos missions**\nEn tant que stagiaire au sein de notre équipe, et en collaboration avec votre tuteur, vous contribuerez à relever ce défi.\n  \n  \nVous commencerez par vous familiariser avec le domaine, les données disponibles et les algorithmes déjà existants via une étude bibliographique. Puis, à partir de code existant, vous implémenterez de nouvelles méthodologies capables d’améliorer les performances de prédiction du modèle.\n  \n  \n**Vos Qualifications**\nActuellement en Master 2 / Bac+5 en Ecole d’ingénieur ou Université, vous vous spécialisez en Mathématiques appliquées et Machine Learning avec un intérêt pour l’application des mathématiques au monde du vivant et recherchez un stage entre 5 et 6 mois.\n  \n  \n**Compétences techniques souhaitées :**\n\n* Modélisation mathématique\n* Machine Learning et IA\n* Data Sciences\n* Excellent niveau en programmation Python et ses bibliothèques (connaissance des packages pandas, tensorflow, keras, pytorch)\n* Des connaissances de base en biologie / données biologiques sont un plus\n\n**Compétences professionnelles souhaitées :**\n\n* Créativité et esprit collaboratif dans le partage des idées avec les autres membres du département\n* Autonomie et force de proposition pour la mise en œuvre du prototype\n* Rigueur dans votre conduite technique du stage\n* Pédagogie dans la présentation et explication des résultats du stage.\n\n**Nous rejoindre c'est aussi**\nIntégrer une entreprise scientifique au cœur de l’innovation technologique, portée par une forte croissance depuis plus de 40 ans.\n  \n  \nPrincipaux avantages et bénéfices :\n  \n  \n\n* Environnement collaboratif et innovant\n* Collaboration internationale\n* Diversité des technologies, produits et solutions\n* Engagement en faveur de la diversité et de l’inclusion\n\nInclusion statement\n  \n  \nAs a game-changer in sustainable technology and innovation, Dassault Systèmes is striving to build more inclusive and diverse teams across the globe. We believe that our people are our number one asset and we want all employees to feel empowered to bring their whole selves to work every day. It is our goal that our people feel a sense of pride and a passion for belonging. As a company leading change, it’s our responsibility to foster opportunities for all people to participate in a harmonized Workforce of the Future.",
+"date_posted": "2026-12-24",
+"contract": "internship",
+"distance_km": 21.8,
+"fp": "862d73d3a1f4c8c8",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.564,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.332
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
 "score": 29
 },
 {
@@ -2585,7 +2611,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.537,
+"cv": 0.541,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -2611,7 +2637,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.423,
+"cv": 0.429,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2637,7 +2663,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.667,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2663,7 +2689,7 @@
 "fp": "b04285659ae3e4b2",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.724,
+"cv": 0.728,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2690,7 +2716,7 @@
 "fp": "f6fe3db78a798e4c",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.812,
+"cv": 0.814,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2716,7 +2742,7 @@
 "fp": "97d6d0890cdcac19",
 "first_seen": "2026-12-20T22:56:28+00:00",
 "parts": {
-"cv": 0.46,
+"cv": 0.465,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2742,7 +2768,7 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.509,
+"cv": 0.513,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2770,12 +2796,12 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.637,
+"cv": 0.642,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.318
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2796,12 +2822,12 @@
 "fp": "338446ca2af54eaa",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.37,
+"cv": 0.377,
 "domaine": 0.244,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.266
+"appris": 0.267
 },
 "duree_txt": "6 mois",
 "debut_txt": "mai",
@@ -2824,7 +2850,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.67,
+"cv": 0.675,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2850,12 +2876,12 @@
 "fp": "4fe8907f4a05773c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.56,
+"cv": 0.567,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.293
+"appris": 0.294
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "",
@@ -2882,7 +2908,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.612,
+"cv": 0.618,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -2910,7 +2936,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.735,
+"cv": 0.739,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -2939,7 +2965,7 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.832,
+"cv": 0.834,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2965,7 +2991,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.716,
+"cv": 0.719,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2991,7 +3017,7 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.098,
+"cv": 0.103,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3019,7 +3045,7 @@
 "fp": "56483238b86505ad",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.407,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.8,
@@ -3032,7 +3058,35 @@
 "flux",
 "commerciale"
 ],
-"score": 24
+"score": 25
+},
+{
+"id": "indeed-434da1d26cb22509",
+"source": "indeed",
+"title": "Stagiaire Marketing et Communication H/F",
+"company": "Propea",
+"location": "Biot, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=434da1d26cb22509",
+"description": "Propea (propea.fr) est une startup qui commercialise un logiciel de gestion locative pour les propriétaires bailleurs particuliers et les SCI. L’outil leur permet de gérer seuls leurs locations : baux, quittances, relances de loyers, suivi des biens, sans passer par une agence.\n\nL’équipe est aujourd’hui composée de ses deux cofondateurs. Vous travaillerez directement avec eux, dans une structure à taille humaine où chacune de vos contributions aura un impact concret sur le développement de l’entreprise.\n\nEn janvier, Propea démarre son lancement commercial à grande échelle, porté par un partenariat avec le Club des Propriétaires, avec l’objectif d’atteindre 1 000 clients via ce partenariat d’ici mars. Nous recherchons un stagiaire qui saura mettre en place une communication adaptée.\n\nVos missions, côté communication et marketing, couvriront l’ensemble des sujets de la croissance :\n\nParticiper au lancement commercial : comunity management, suivi des prospects dans le CRM, échanges avec les premiers clients, création de contenu pour les réseaux\n\nCommuniquer avec les nouveaux utilisateurs et faire remonter leurs retours pour améliorer le produit\n\nCréer du contenu : articles de blog, posts LinkedIn, newsletters, supports commerciaux\n\nContribuer à l’image de marque et aux campagnes d’acquisition\n\nAnalyser les résultats (chiffres, canaux, messages) et proposer des pistes d’amélioration\n\nPrendre part aux réflexions sur le développement de Propea\n\nCe stage vous offrira une vision complète de la création d’entreprise, de l’autonomie et des responsabilités réelles, avec un apprentissage rapide au contact des fondateurs.\n\nLe stage se déroule au Pôle Alpha de Sophia Antipolis, dans un cadre de travail agréable et entouré d’autres startups.\n\nDurée : 1 à 3 mois à temps plein, du 4 janvier au 26 février 2027, adaptable selon vos besoins.\n\nProfil recherché : vous êtes curieux(se), à l’aise à l’écrit comme à l’oral, et intéressé(e) par l’entrepreneuriat, le commercial ou le marketing. Un intérêt pour l’immobilier est un plus, sans être indispensable.\n\nPour en savoir plus : propea.fr\n\nRémunération : 100,00€ à 4 000,00€ par mois\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-09",
+"contract": "internship",
+"distance_km": 16.0,
+"fp": "2eef7148506b72b9",
+"first_seen": "2026-12-09T18:30:44+00:00",
+"parts": {
+"cv": 0.51,
+"domaine": 0.181,
+"titre": 0.0,
+"debut": 1.0,
+"duree": 0.35,
+"appris": 0.244
+},
+"duree_txt": "1 à 3 mois",
+"debut_txt": "février",
+"mots": [
+"commercial"
+],
+"score": 25
 },
 {
 "id": "linkedin-4483081165",
@@ -3048,7 +3102,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.548,
+"cv": 0.551,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3077,44 +3131,16 @@
 "fp": "a6e712f385528329",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.378,
+"cv": 0.385,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.259
+"appris": 0.26
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
 "mots": [],
-"score": 24
-},
-{
-"id": "indeed-434da1d26cb22509",
-"source": "indeed",
-"title": "Stagiaire Marketing et Communication H/F",
-"company": "Propea",
-"location": "Biot, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=434da1d26cb22509",
-"description": "Propea (propea.fr) est une startup qui commercialise un logiciel de gestion locative pour les propriétaires bailleurs particuliers et les SCI. L’outil leur permet de gérer seuls leurs locations : baux, quittances, relances de loyers, suivi des biens, sans passer par une agence.\n\nL’équipe est aujourd’hui composée de ses deux cofondateurs. Vous travaillerez directement avec eux, dans une structure à taille humaine où chacune de vos contributions aura un impact concret sur le développement de l’entreprise.\n\nEn janvier, Propea démarre son lancement commercial à grande échelle, porté par un partenariat avec le Club des Propriétaires, avec l’objectif d’atteindre 1 000 clients via ce partenariat d’ici mars. Nous recherchons un stagiaire qui saura mettre en place une communication adaptée.\n\nVos missions, côté communication et marketing, couvriront l’ensemble des sujets de la croissance :\n\nParticiper au lancement commercial : comunity management, suivi des prospects dans le CRM, échanges avec les premiers clients, création de contenu pour les réseaux\n\nCommuniquer avec les nouveaux utilisateurs et faire remonter leurs retours pour améliorer le produit\n\nCréer du contenu : articles de blog, posts LinkedIn, newsletters, supports commerciaux\n\nContribuer à l’image de marque et aux campagnes d’acquisition\n\nAnalyser les résultats (chiffres, canaux, messages) et proposer des pistes d’amélioration\n\nPrendre part aux réflexions sur le développement de Propea\n\nCe stage vous offrira une vision complète de la création d’entreprise, de l’autonomie et des responsabilités réelles, avec un apprentissage rapide au contact des fondateurs.\n\nLe stage se déroule au Pôle Alpha de Sophia Antipolis, dans un cadre de travail agréable et entouré d’autres startups.\n\nDurée : 1 à 3 mois à temps plein, du 4 janvier au 26 février 2027, adaptable selon vos besoins.\n\nProfil recherché : vous êtes curieux(se), à l’aise à l’écrit comme à l’oral, et intéressé(e) par l’entrepreneuriat, le commercial ou le marketing. Un intérêt pour l’immobilier est un plus, sans être indispensable.\n\nPour en savoir plus : propea.fr\n\nRémunération : 100,00€ à 4 000,00€ par mois\n\nLieu du poste : En présentiel",
-"date_posted": "2026-12-09",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "2eef7148506b72b9",
-"first_seen": "2026-12-09T18:30:44+00:00",
-"parts": {
-"cv": 0.505,
-"domaine": 0.181,
-"titre": 0.0,
-"debut": 1.0,
-"duree": 0.35,
-"appris": 0.244
-},
-"duree_txt": "1 à 3 mois",
-"debut_txt": "février",
-"mots": [
-"commercial"
-],
 "score": 24
 },
 {
@@ -3131,7 +3157,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.532,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3157,7 +3183,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.582,
+"cv": 0.588,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -3185,7 +3211,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.876,
+"cv": 0.877,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3211,7 +3237,7 @@
 "fp": "25d691256deda8b8",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.496,
+"cv": 0.5,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.6,
@@ -3240,7 +3266,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.436,
+"cv": 0.442,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3266,7 +3292,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.323,
+"cv": 0.327,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -3325,7 +3351,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.712,
+"cv": 0.715,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3351,7 +3377,7 @@
 "fp": "5e97c127ee7e8677",
 "first_seen": "2026-12-22T22:50:00+00:00",
 "parts": {
-"cv": 0.62,
+"cv": 0.626,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3383,7 +3409,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.486,
+"cv": 0.491,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3409,12 +3435,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.451,
+"cv": 0.457,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.262
+"appris": 0.263
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3435,12 +3461,12 @@
 "fp": "f4f14ac1f40c0595",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.479,
+"cv": 0.484,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.191
+"appris": 0.192
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3464,7 +3490,7 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.202,
+"cv": 0.205,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -3492,12 +3518,12 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.575,
+"cv": 0.582,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.245
+"appris": 0.246
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3518,7 +3544,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.464,
+"cv": 0.469,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3544,7 +3570,7 @@
 "fp": "63543db99b40dfaf",
 "first_seen": "2026-12-19T11:44:41+00:00",
 "parts": {
-"cv": 0.516,
+"cv": 0.52,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.1,
@@ -3576,12 +3602,12 @@
 "fp": "58958ca09b41093f",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.36,
+"cv": 0.367,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.22
+"appris": 0.221
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -3602,7 +3628,7 @@
 "fp": "64c842cf6231203b",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.872,
+"cv": 0.874,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -3630,7 +3656,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.413,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3656,7 +3682,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.829,
+"cv": 0.83,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3682,7 +3708,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.272,
+"cv": 0.274,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3708,12 +3734,12 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.326,
+"cv": 0.331,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.243
+"appris": 0.244
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3734,7 +3760,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.482,
+"cv": 0.487,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3760,7 +3786,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.296,
+"cv": 0.297,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3786,7 +3812,7 @@
 "fp": "d93f308fa819d190",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.29,
+"cv": 0.292,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3795,6 +3821,32 @@
 },
 "duree_txt": "",
 "debut_txt": "",
+"mots": [],
+"score": 21
+},
+{
+"id": "indeed-4b9420450f611fb0",
+"source": "indeed",
+"title": "Assistant Gérant Allocataire en Stage",
+"company": "Betex Concept",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=4b9420450f611fb0",
+"description": "**Active Asset Allocation recherche son / sa prochain(e) Assistant(e) Gérant Allocataire en stage**\n---------------------------------------------------------------------------------------------------\n\n**Active Asset Allocation, qui sommes-nous ?**\n----------------------------------------------\n\nCréée en 2010, Active Asset Allocation (AAA) est une société d’ingénierie financière digitale, ou **FinTech**, basée dans le centre-ville de Nice.\n\nNotre mission est de donner à chaque institution financière et individu les moyens d’atteindre ses objectifs financiers, indépendamment de sa situation financière ou de son niveau d’éducation.\n\nPour cela, nous mettons à disposition de nos clients (compagnies d’assurances, sociétés de gestion, réseaux de distribution et institutionnels) **des outils digitaux pour la gestion d’actifs et la distribution de produits d’épargne**. Nous concevons également des **solutions d’investissement sur-mesure** basées sur une méthodologie propriétaire de gestion des risques.\n\n  \n\n**Parmi les services proposés par AAA** :\n\n* Analyse de portefeuille\n* Conception et implémentation de solutions d’investissement\n* Portefeuilles modèles profilés\n* Outils digitaux pour les conseillers en investissement et asset managers\n* Portfolio Management System pour les sociétés de gestion\n* Simulations stochastiques et back-testing\n* Site en ligne pour la comparaison de gestions pilotées\n* Et bien plus encore…\n  \n\n**Missions proposées**\n----------------------\n\nLe(a) candidat(e) rejoindra l’équipe d’Active Asset Allocation pour un **stage de 6 mois à temps plein**. Il (elle) travaillera **en étroite collaboration avec le gérant allocataire** ainsi qu’avec les équipes internes (notamment gestion, risque et IT).\n\n**Les missions seront réparties entre :**\n\n* Conception et maintenance d’outils d’aide à la décision et d’analyse de marchés\n* Étude des meilleures sources de données financières via API : revue de marché, sélection, test d’intégration\n* Recherche et Backtest de stratégies d’allocation quantitatives\n* Contribution à la gestion et à la mise à jour des grilles d’allocations et d’arbitrages\n* Développement et maintien d’une base de données financières (SQL)\n* Restitution des analyses via des rapports automatisés (Excel, PowerPoint, Python, VBA)\n  \n\n**Profil recherché**\n--------------------\n\n* Étudiant(e) de fin d’études (M2), disponible 6 mois à temps plein\n* Formation en ingénierie financière ou data appliquée à la finance\n* Solides connaissances en Excel/VBA ; maîtrise de Python et SQL fortement appréciée\n* Intérêt marqué pour les marchés financiers et les stratégies d’allocation d’actifs\n* Autonomie, rigueur, curiosité intellectuelle et sens de l’initiative\n* Bonne capacité de communication écrite et orale en français et anglais\n  \n\n**Le stage**\n------------\n\n* Lors de son stage, le(a) candidat(e) acquerra des compétences dans la finance de marché.\n* **Début** : Dès que possible\n* **Durée** : 6 mois (de juillet à décembre 2025)\n* **Lieu** : Nice (centre-ville)\n  \n\n**Pourquoi nous rejoindre ?**\n-----------------------------\n\n* L’opportunité de rejoindre une FinTech en pleine croissance et à taille humaine\n* Un environnement stimulant, innovant et bienveillant\n* Une expérience enrichissante en finance et tech\n* Possibilité de pré-embauche en cas de stage de fin d’études\n* Avantages : Prise en charge à 50 % des frais de transport, tickets restaurant\n  \n\nSi votre profil correspond à cette offre, envoyez-nous votre CV à l’adresse suivante : **hr@active-asset-allocation.com**",
+"date_posted": "2026-12-15",
+"contract": "fulltime, internship",
+"distance_km": 0.0,
+"fp": "8656c90df3a5108b",
+"first_seen": "2026-12-15T23:31:23+00:00",
+"parts": {
+"cv": 0.41,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.1,
+"duree": 1.0,
+"appris": 0.235
+},
+"duree_txt": "6 mois",
+"debut_txt": "juillet",
 "mots": [],
 "score": 21
 },
@@ -3812,7 +3864,7 @@
 "fp": "578e092dad9d85d2",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.221,
+"cv": 0.224,
 "domaine": 0.722,
 "titre": 0.0,
 "debut": 0.1,
@@ -3845,12 +3897,12 @@
 "fp": "ede2d0f24141915a",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.572,
+"cv": 0.578,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.184
+"appris": 0.185
 },
 "duree_txt": "4 mois",
 "debut_txt": "mai",
@@ -3871,7 +3923,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.489,
+"cv": 0.494,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3880,32 +3932,6 @@
 },
 "duree_txt": "",
 "debut_txt": "",
-"mots": [],
-"score": 20
-},
-{
-"id": "indeed-4b9420450f611fb0",
-"source": "indeed",
-"title": "Assistant Gérant Allocataire en Stage",
-"company": "Betex Concept",
-"location": "Nice, B8, France",
-"url": "https://fr.indeed.com/viewjob?jk=4b9420450f611fb0",
-"description": "**Active Asset Allocation recherche son / sa prochain(e) Assistant(e) Gérant Allocataire en stage**\n---------------------------------------------------------------------------------------------------\n\n**Active Asset Allocation, qui sommes-nous ?**\n----------------------------------------------\n\nCréée en 2010, Active Asset Allocation (AAA) est une société d’ingénierie financière digitale, ou **FinTech**, basée dans le centre-ville de Nice.\n\nNotre mission est de donner à chaque institution financière et individu les moyens d’atteindre ses objectifs financiers, indépendamment de sa situation financière ou de son niveau d’éducation.\n\nPour cela, nous mettons à disposition de nos clients (compagnies d’assurances, sociétés de gestion, réseaux de distribution et institutionnels) **des outils digitaux pour la gestion d’actifs et la distribution de produits d’épargne**. Nous concevons également des **solutions d’investissement sur-mesure** basées sur une méthodologie propriétaire de gestion des risques.\n\n  \n\n**Parmi les services proposés par AAA** :\n\n* Analyse de portefeuille\n* Conception et implémentation de solutions d’investissement\n* Portefeuilles modèles profilés\n* Outils digitaux pour les conseillers en investissement et asset managers\n* Portfolio Management System pour les sociétés de gestion\n* Simulations stochastiques et back-testing\n* Site en ligne pour la comparaison de gestions pilotées\n* Et bien plus encore…\n  \n\n**Missions proposées**\n----------------------\n\nLe(a) candidat(e) rejoindra l’équipe d’Active Asset Allocation pour un **stage de 6 mois à temps plein**. Il (elle) travaillera **en étroite collaboration avec le gérant allocataire** ainsi qu’avec les équipes internes (notamment gestion, risque et IT).\n\n**Les missions seront réparties entre :**\n\n* Conception et maintenance d’outils d’aide à la décision et d’analyse de marchés\n* Étude des meilleures sources de données financières via API : revue de marché, sélection, test d’intégration\n* Recherche et Backtest de stratégies d’allocation quantitatives\n* Contribution à la gestion et à la mise à jour des grilles d’allocations et d’arbitrages\n* Développement et maintien d’une base de données financières (SQL)\n* Restitution des analyses via des rapports automatisés (Excel, PowerPoint, Python, VBA)\n  \n\n**Profil recherché**\n--------------------\n\n* Étudiant(e) de fin d’études (M2), disponible 6 mois à temps plein\n* Formation en ingénierie financière ou data appliquée à la finance\n* Solides connaissances en Excel/VBA ; maîtrise de Python et SQL fortement appréciée\n* Intérêt marqué pour les marchés financiers et les stratégies d’allocation d’actifs\n* Autonomie, rigueur, curiosité intellectuelle et sens de l’initiative\n* Bonne capacité de communication écrite et orale en français et anglais\n  \n\n**Le stage**\n------------\n\n* Lors de son stage, le(a) candidat(e) acquerra des compétences dans la finance de marché.\n* **Début** : Dès que possible\n* **Durée** : 6 mois (de juillet à décembre 2025)\n* **Lieu** : Nice (centre-ville)\n  \n\n**Pourquoi nous rejoindre ?**\n-----------------------------\n\n* L’opportunité de rejoindre une FinTech en pleine croissance et à taille humaine\n* Un environnement stimulant, innovant et bienveillant\n* Une expérience enrichissante en finance et tech\n* Possibilité de pré-embauche en cas de stage de fin d’études\n* Avantages : Prise en charge à 50 % des frais de transport, tickets restaurant\n  \n\nSi votre profil correspond à cette offre, envoyez-nous votre CV à l’adresse suivante : **hr@active-asset-allocation.com**",
-"date_posted": "2026-12-15",
-"contract": "fulltime, internship",
-"distance_km": 0.0,
-"fp": "8656c90df3a5108b",
-"first_seen": "2026-12-15T23:31:23+00:00",
-"parts": {
-"cv": 0.404,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.1,
-"duree": 1.0,
-"appris": 0.235
-},
-"duree_txt": "6 mois",
-"debut_txt": "juillet",
 "mots": [],
 "score": 20
 },
@@ -3923,7 +3949,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.779,
+"cv": 0.782,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3949,7 +3975,7 @@
 "fp": "18b47c530deb8bcf",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.808,
+"cv": 0.81,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3975,7 +4001,7 @@
 "fp": "841f015ad840c082",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.383,
+"cv": 0.39,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -3983,6 +4009,32 @@
 "appris": 0.187
 },
 "duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 20
+},
+{
+"id": "linkedin-4494156632",
+"source": "linkedin",
+"title": "Internship: Quantitative Research Analyst",
+"company": "STOXX",
+"location": "Nice, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4494156632",
+"description": "",
+"date_posted": "2026-11-24",
+"contract": "",
+"distance_km": 0.0,
+"fp": "144149855e696d36",
+"first_seen": "2026-11-30T21:36:42+00:00",
+"parts": {
+"cv": 0.746,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.184
+},
+"duree_txt": "",
 "debut_txt": "",
 "mots": [],
 "score": 20
@@ -4001,7 +4053,7 @@
 "fp": "1748123a30cf8cb4",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.329,
+"cv": 0.334,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -4010,32 +4062,6 @@
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
-"mots": [],
-"score": 19
-},
-{
-"id": "linkedin-4494156632",
-"source": "linkedin",
-"title": "Internship: Quantitative Research Analyst",
-"company": "STOXX",
-"location": "Nice, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4494156632",
-"description": "",
-"date_posted": "2026-11-24",
-"contract": "",
-"distance_km": 0.0,
-"fp": "144149855e696d36",
-"first_seen": "2026-11-30T21:36:42+00:00",
-"parts": {
-"cv": 0.743,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.184
-},
-"duree_txt": "",
-"debut_txt": "",
 "mots": [],
 "score": 19
 },
@@ -4053,7 +4079,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.805,
+"cv": 0.807,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4079,7 +4105,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.911,
+"cv": 0.909,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4105,7 +4131,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.908,
+"cv": 0.912,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4131,7 +4157,7 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.427,
+"cv": 0.433,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4157,7 +4183,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.532,
+"cv": 0.536,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4183,7 +4209,7 @@
 "fp": "d5a775af48de9bf5",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.279,
+"cv": 0.281,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4209,7 +4235,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.252,
+"cv": 0.255,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4261,7 +4287,7 @@
 "fp": "729148e6f9346846",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.44,
+"cv": 0.446,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -4271,7 +4297,33 @@
 "duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
-"score": 18
+"score": 19
+},
+{
+"id": "linkedin-4506176207",
+"source": "linkedin",
+"title": "Kerry Internship Programme 2027 - Research, Development & Application (RDA)",
+"company": "Kerry",
+"location": "Grasse, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4506176207",
+"description": "",
+"date_posted": "2026-12-24",
+"contract": "",
+"distance_km": 28.0,
+"fp": "eca892572597ea40",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.36,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.21
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 19
 },
 {
 "id": "indeed-ddf70d83d1594127",
@@ -4287,7 +4339,7 @@
 "fp": "1ec94fcdebc2474e",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.26,
+"cv": 0.262,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4313,7 +4365,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.308,
+"cv": 0.31,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4339,7 +4391,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.493,
+"cv": 0.497,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4365,7 +4417,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.586,
+"cv": 0.592,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -4394,7 +4446,7 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.264,
+"cv": 0.267,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4420,7 +4472,7 @@
 "fp": "fc9d7333274a2e43",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.287,
+"cv": 0.289,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4446,7 +4498,7 @@
 "fp": "fcc7bf2da9517276",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.443,
+"cv": 0.449,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4472,7 +4524,7 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.653,
+"cv": 0.658,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4498,7 +4550,7 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.179,
+"cv": 0.183,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4524,7 +4576,7 @@
 "fp": "48ae5c127ec60526",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.231,
+"cv": 0.234,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -4550,7 +4602,7 @@
 "fp": "ead6f4c8fa9f2523",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.244,
+"cv": 0.247,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4577,7 +4629,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.412,
+"cv": 0.418,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4603,7 +4655,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.356,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4629,7 +4681,7 @@
 "fp": "8bdddb34b81c15df",
 "first_seen": "2026-12-22T05:59:10+00:00",
 "parts": {
-"cv": 0.144,
+"cv": 0.149,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4655,7 +4707,7 @@
 "fp": "51ee776a387da73c",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.333,
+"cv": 0.337,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4681,7 +4733,7 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.248,
+"cv": 0.251,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4707,7 +4759,7 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.14,
+"cv": 0.144,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4733,7 +4785,7 @@
 "fp": "9203e9007de595de",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.447,
+"cv": 0.453,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -4759,7 +4811,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.344,
+"cv": 0.348,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4785,7 +4837,7 @@
 "fp": "79535544851e995d",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.117,
+"cv": 0.122,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.3,
@@ -4813,7 +4865,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.75,
+"cv": 0.753,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4839,7 +4891,7 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.108,
+"cv": 0.113,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4865,7 +4917,7 @@
 "fp": "4b339411ded38f0e",
 "first_seen": "2026-12-14T07:16:09+00:00",
 "parts": {
-"cv": 0.282,
+"cv": 0.285,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4891,7 +4943,7 @@
 "fp": "a8a8dff9ebdb5059",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.206,
+"cv": 0.209,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4917,7 +4969,7 @@
 "fp": "a51691c35c1e5ea2",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.212,
+"cv": 0.216,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4943,12 +4995,12 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.568,
+"cv": 0.574,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.122
+"appris": 0.123
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4969,7 +5021,7 @@
 "fp": "cbb660e27a90a44c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.336,
+"cv": 0.341,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4995,12 +5047,12 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.275,
+"cv": 0.278,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.152
+"appris": 0.151
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5021,7 +5073,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.374,
+"cv": 0.381,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5047,7 +5099,7 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.155,
+"cv": 0.159,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5057,7 +5109,33 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 14
+"score": 15
+},
+{
+"id": "linkedin-4503384195",
+"source": "linkedin",
+"title": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
+"company": "Qualcomm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4503384195",
+"description": "**Company**\nQualcomm France S.A.R.L.\n  \n  \n**Job Area**\nInterns Group, Interns Group > Interim Intern\n  \n  \n**Brief**\nGeneral Summary:\n  \n  \nThe goal of the internship is to design a firmware framework and to port existing drivers from OPTEE into the Kinibi micro-kernel-based operating system.\n  \n  \nThe intern needs to learn how to compile OPTEE and Kinibi and run them on the QEMU emulator.\n  \n  \nThe process begins with identifying relevant drivers in OPTEE, followed by selecting and porting one driver to Kinibi, identify missing dependencies (APIs), then implementing such dependencies, and finally developing a test harness.\n  \n  \n**Background**\nA world leader in smart mobile technologies, QUALCOMM (QCT) offers complete solutions that enable continuous innovation for today's smart connected devices. Our vast expertise in wireless technology, combined with our unique systems’ approach to developing solutions, puts QCT at the forefront of the rapidly expanding mobile industry. QCT offers solutions for CDMA, UMTS, GSM and LTE technologies, providing support for both 3G, 4G and now 5G networks and devices. Qualcomm also offers a broad portfolio of additional wired and wireless technologies for the mobile, networking, computing and consumer electronics product segments. All of our solutions and products are elegantly engineered for optimal performance and power consumption. Our system-on-chip solutions like Snapdragon bring together CPU, GPU, connectivity, security, multimedia and GPS technologies in a way that is redefining mobile possibilities for people everywhere. Because of its unsurpassed performance and capabilities, Snapdragon is enhancing mobile experience and fueling an ever-expanding array of new connected device categories, ranging from smartphones to tablets to e-readers and beyond.\n  \n  \nQualcomm Technologies Inc. sponsors and contributes to dozens of open source communities and projects. We also host our own open source projects. The collaborative nature of open source is key to our ongoing diversification and growth across industries, standards, and technological areas, at the same time enhancing support and improving efficiency for our own developer communities.\n  \n  \nQualcomm is currently developing and validating a number of drivers on OPTEE and on Kinibi. Being able to reuse these efforts efficiently in Kinibi and in OPTEE will improve the software maintenance costs and engineering efficiency.\n  \n  \nSuccessful candidates will have a unique opportunity to work on a strong security product and influence the firmware in future Snapdragon products.\n  \n  \n**Required Qualifications**\n\n* Pursuing MS/PhD or engineering program in Computer Science, Computer Engineering, or related fields.\n* Strong C language development\n\n**Preferred Qualifications**\n\n* ARM/Linux Embedded software development experience (firmware, Linux kernel, QEMU)\n* Secure Coding in C\n* TEE concept and Trusted Application development, RTOS\n* CPU architecture and system security.\n* Development Lifecycle: AI, secure workflow: git, code review, Static Code Analysis, CI Tests.\n* Excellent problem solving, self-driven and able to work with minimum supervision,\n* Proficiency in one or more developer skills: C, C++, Rust, Python.\n\n**Location:**\nQualcomm France S.A.R.L.; 535 Route des Lucioles; Les Acqueducs Batiment 2; Valbonne Sophia-Antipolis, 06560 (France)\n  \n  \n**Duration**\n6 months\n  \n  \n\n* References to a particular number of years experience are for indicative purposes only. Applications from candidates with equivalent experience will be considered, provided that the candidate can demonstrate an ability to fulfill the principal duties of the role and possesses the required competencies.\n\n**Applicants**\n: Qualcomm is an equal opportunity employer. If you are an individual with a disability and need an accommodation during the application/hiring process, rest assured that Qualcomm is committed to providing an accessible process. You may e-mail disability-accomodations@qualcomm.com or call Qualcomm's toll-free number found here. Upon request, Qualcomm will provide reasonable accommodations to support individuals with disabilities to be able participate in the hiring process. Qualcomm is also committed to making our workplace accessible for individuals with disabilities. (Keep in mind that this email address is used to provide reasonable accommodations for individuals with disabilities. We will not respond here to requests for updates on applications or resume inquiries).\n  \n  \nQualcomm expects its employees to abide by all applicable policies and procedures, including but not limited to security and other requirements regarding protection of Company confidential information and other confidential and/or proprietary information, to the extent those requirements are permissible under applicable law.\n  \n  \n**To all Staffing and Recruiting Agencies:**\nOur Careers Site is only for individuals seeking a job at Qualcomm. Staffing and recruiting agencies and individuals being represented by an agency are not authorized to use this site or to submit profiles, applications or resumes, and any such submissions will be considered unsolicited. Qualcomm does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Qualcomm employees or any other company location. Qualcomm is not responsible for any fees related to unsolicited resumes/applications.\n  \n  \nIf you would like more information about this role, please contact Qualcomm Careers.",
+"date_posted": "2026-12-19",
+"contract": "fulltime",
+"distance_km": 19.5,
+"fp": "f148ceec1f11afb6",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.317,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.122
+},
+"duree_txt": "6 mois",
+"debut_txt": "",
+"mots": [],
+"score": 15
 },
 {
 "id": "linkedin-4489135985",
@@ -5073,7 +5151,7 @@
 "fp": "5034e5ade4ebe575",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.402,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -5099,7 +5177,7 @@
 "fp": "6049ecf3ed5e5d9c",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.121,
+"cv": 0.126,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5125,12 +5203,12 @@
 "fp": "b67807ab76cd7259",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.256,
+"cv": 0.259,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.147
+"appris": 0.146
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5151,7 +5229,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.501,
+"cv": 0.506,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5177,7 +5255,7 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.189,
+"cv": 0.193,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5203,7 +5281,7 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.086,
+"cv": 0.091,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5229,12 +5307,38 @@
 "fp": "69b2c2bf547363d5",
 "first_seen": "2026-12-08T23:14:59+00:00",
 "parts": {
-"cv": 0.236,
+"cv": 0.239,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.142
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 14
+},
+{
+"id": "linkedin-4490394602",
+"source": "linkedin",
+"title": "Stage – Ingénieur Category Buyer – (H/F)",
+"company": "Thales",
+"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4490394602",
+"description": "",
+"date_posted": "2026-12-04",
+"contract": "",
+"distance_km": 26.1,
+"fp": "71ff7784837367e2",
+"first_seen": "2026-12-04T18:11:35+00:00",
+"parts": {
+"cv": 0.397,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.12
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5255,7 +5359,7 @@
 "fp": "c88054efd3a3be34",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.042,
+"cv": 0.044,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -5283,7 +5387,7 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.197,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5310,38 +5414,12 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.311,
+"cv": 0.313,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.125
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [],
-"score": 13
-},
-{
-"id": "linkedin-4490394602",
-"source": "linkedin",
-"title": "Stage – Ingénieur Category Buyer – (H/F)",
-"company": "Thales",
-"location": "Cannes, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4490394602",
-"description": "",
-"date_posted": "2026-12-04",
-"contract": "",
-"distance_km": 26.1,
-"fp": "71ff7784837367e2",
-"first_seen": "2026-12-04T18:11:35+00:00",
-"parts": {
-"cv": 0.391,
-"domaine": 0.0,
-"titre": 0.0,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.12
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5362,7 +5440,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.523,
+"cv": 0.527,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5388,7 +5466,7 @@
 "fp": "4399d575c122ad38",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.686,
+"cv": 0.69,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5414,7 +5492,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.363,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5440,12 +5518,38 @@
 "fp": "f6611a55d34daf42",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.227,
+"cv": 0.23,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.129
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 13
+},
+{
+"id": "linkedin-4478489252",
+"source": "linkedin",
+"title": "CPU Physical Implementation Intern",
+"company": "Arm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4478489252",
+"description": "",
+"date_posted": "2026-12-19",
+"contract": "",
+"distance_km": 19.5,
+"fp": "35463acf10b679eb",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.009,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.158
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5466,7 +5570,7 @@
 "fp": "1b92188c24a8ef04",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.216,
+"cv": 0.219,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -5492,7 +5596,7 @@
 "fp": "8a105948ac6e91ef",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.184,
+"cv": 0.188,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5518,7 +5622,7 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.055,
+"cv": 0.058,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5544,7 +5648,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.348,
+"cv": 0.352,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5570,7 +5674,7 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.073,
+"cv": 0.078,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5596,7 +5700,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.128,
+"cv": 0.133,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5622,12 +5726,12 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.387,
+"cv": 0.394,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.084
+"appris": 0.085
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5648,7 +5752,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.268,
+"cv": 0.27,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5674,7 +5778,7 @@
 "fp": "ca12bc969a92c811",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.027,
+"cv": 0.03,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5700,7 +5804,7 @@
 "fp": "de0a0544eb30081f",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.01,
+"cv": 0.013,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5726,7 +5830,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.063,
+"cv": 0.066,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5752,7 +5856,7 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.198,
+"cv": 0.201,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5804,7 +5908,7 @@
 "fp": "6c4043109b3eb9eb",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.151,
+"cv": 0.155,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5831,7 +5935,7 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.137,
+"cv": 0.141,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5863,7 +5967,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.1
+"appris": 0.099
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5884,7 +5988,7 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.077,
+"cv": 0.083,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5910,7 +6014,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.111,
+"cv": 0.116,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5936,7 +6040,7 @@
 "fp": "c347eae7395bf63f",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.209,
+"cv": 0.212,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5962,7 +6066,7 @@
 "fp": "064ce834f3c4f534",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.013,
+"cv": 0.016,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5994,14 +6098,40 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.031,
+"cv": 0.034,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
+"appris": 0.092
 },
 "duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 10
+},
+{
+"id": "linkedin-4487303535",
+"source": "linkedin",
+"title": "FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia",
+"company": "Qualcomm",
+"location": "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4487303535",
+"description": "",
+"date_posted": "2026-12-20",
+"contract": "",
+"distance_km": 19.5,
+"fp": "2a584f8e7c29650f",
+"first_seen": "2026-12-26T11:45:10+00:00",
+"parts": {
+"cv": 0.074,
+"domaine": 0.0,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 1.0,
+"appris": 0.075
+},
+"duree_txt": "6 mois",
 "debut_txt": "",
 "mots": [],
 "score": 10
@@ -6512,47 +6642,48 @@
 "linkedin-4505183045": "2026-12-25",
 "linkedin-4504921034": "2026-12-25",
 "linkedin-4505278306": "2026-12-26",
-"linkedin-4495421485": "2026-12-26"
+"linkedin-4495421485": "2026-12-26",
+"linkedin-4506348218": "2026-12-26"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-26T05:52"
+"at": "2026-12-26T11:45"
 },
 "Linkedin": {
 "ok": true,
-"message": "72 offres",
-"n": 72,
-"at": "2026-12-26T05:55"
+"message": "70 offres",
+"n": 70,
+"at": "2026-12-26T11:47"
 },
 "Indeed": {
 "ok": true,
-"message": "15 offres",
-"n": 15,
-"at": "2026-12-26T05:56"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-26T11:48"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-26T05:57"
+"at": "2026-12-26T11:49"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-26T05:57"
+"at": "2026-12-26T11:49"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-26T05:57"
+"at": "2026-12-26T11:49"
 }
 },
-"updated": "2026-12-26T05:52:10+00:00",
+"updated": "2026-12-26T11:45:10+00:00",
 "apprentissage": {
 "n_avis": 65,
 "n_pos": 18,
@@ -6561,6 +6692,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-26T05:52:10+00:00",
-"last_added": 0
+"last_collect": "2026-12-26T11:45:10+00:00",
+"last_added": 5
 }
