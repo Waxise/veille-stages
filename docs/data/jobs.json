@@ -964,7 +964,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.589
+"appris": 0.588
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1001,7 +1001,7 @@
 "score": 45
 },
 {
-"id": "linkedin-4497522884",
+"id": "linkedin-4497819912",
 "source": "linkedin",
 "title": "International Talent Acquisition Officer (F/H)",
 "company": "Mouratoglou Tennis Center",
@@ -1020,36 +1020,6 @@
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.419
-},
-"duree_txt": "",
-"debut_txt": "",
-"mots": [
-"logistique",
-"sourcing",
-"international"
-],
-"score": 45
-},
-{
-"id": "linkedin-4497819912",
-"source": "linkedin",
-"title": "International Talent Acquisition Officer (F/H)",
-"company": "Mouratoglou Tennis Center",
-"location": "Biot, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4497522884",
-"description": "Dans le cadre de notre développement et de notre stratégie de recrutement, nous recherchons un(e)\n**stagiaire International Talent Acquisition Officer (F/H)**\npour rejoindre notre équipe et contribuer activement à l’attractivité de nos centres à l’international.\n  \n  \n**MISSIONS**\nEn support du service RH, vos principales missions seront les suivantes :\n  \n  \n**Sourcing & gestion des talents**\n\n* Identifier, approcher et qualifier des profils en adéquation avec les besoins de l’entreprise\n* Réaliser le sourcing et analyser les candidatures reçues\n* Développer et animer un vivier de candidats qualifiés\n\n**Recrutement & expérience candidat**\n\n* Garantir une expérience candidat fluide, positive et qualitative tout au long du processus\n* Organiser et coordonner les entretiens avec les équipes concernées\n* Assurer le suivi des candidatures et maintenir une communication régulière avec les candidats\n\n**Support & coordination internationale**\n\n* Collaborer étroitement avec les managers et les équipes internationales\n* Support administratif et logistique pour la gestion RH internationale\n\n**Profil Recherché**\n**VOTRE PROFIL**\n\n* Étudiant(e) Bac+3/4/5 en ressources humaines, management, commerce ou équivalent\n* Première expérience en recrutement appréciée\n* Maîtrise des outils de sourcing / ATS\n* Organisé(e), proactif(ve), bon relationnel\n* Français & anglais courants, une autre langue serait un plus\n\n**CE QUE NOUS VOUS OFFRONS**\n\n* Un cadre de vie et de travail exceptionnel, avec des infrastructures sportives premium en libre accès : 34 courts de Tennis & 4 terrains de Padel, une salle de sport\n* Opportunités potentielles de déplacements à l’international dans le cadre des projets en cours\n* Restaurant d’entreprise",
-"date_posted": "2026-12-04",
-"contract": "internship",
-"distance_km": 16.0,
-"fp": "0f3e7fcac664e66c",
-"first_seen": "2026-12-05T06:13:26+00:00",
-"parts": {
-"cv": 0.658,
-"domaine": 0.551,
-"titre": 0.6,
-"debut": 0.5,
-"duree": 0.6,
-"appris": 0.418
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1087,6 +1057,36 @@
 "logistique"
 ],
 "score": 45
+},
+{
+"id": "linkedin-4497522884",
+"source": "linkedin",
+"title": "International Talent Acquisition Officer (F/H)",
+"company": "Mouratoglou Tennis Center",
+"location": "Biot, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4497522884",
+"description": "Dans le cadre de notre développement et de notre stratégie de recrutement, nous recherchons un(e)\n**stagiaire International Talent Acquisition Officer (F/H)**\npour rejoindre notre équipe et contribuer activement à l’attractivité de nos centres à l’international.\n  \n  \n**MISSIONS**\nEn support du service RH, vos principales missions seront les suivantes :\n  \n  \n**Sourcing & gestion des talents**\n\n* Identifier, approcher et qualifier des profils en adéquation avec les besoins de l’entreprise\n* Réaliser le sourcing et analyser les candidatures reçues\n* Développer et animer un vivier de candidats qualifiés\n\n**Recrutement & expérience candidat**\n\n* Garantir une expérience candidat fluide, positive et qualitative tout au long du processus\n* Organiser et coordonner les entretiens avec les équipes concernées\n* Assurer le suivi des candidatures et maintenir une communication régulière avec les candidats\n\n**Support & coordination internationale**\n\n* Collaborer étroitement avec les managers et les équipes internationales\n* Support administratif et logistique pour la gestion RH internationale\n\n**Profil Recherché**\n**VOTRE PROFIL**\n\n* Étudiant(e) Bac+3/4/5 en ressources humaines, management, commerce ou équivalent\n* Première expérience en recrutement appréciée\n* Maîtrise des outils de sourcing / ATS\n* Organisé(e), proactif(ve), bon relationnel\n* Français & anglais courants, une autre langue serait un plus\n\n**CE QUE NOUS VOUS OFFRONS**\n\n* Un cadre de vie et de travail exceptionnel, avec des infrastructures sportives premium en libre accès : 34 courts de Tennis & 4 terrains de Padel, une salle de sport\n* Opportunités potentielles de déplacements à l’international dans le cadre des projets en cours\n* Restaurant d’entreprise",
+"date_posted": "2026-12-04",
+"contract": "internship",
+"distance_km": 16.0,
+"fp": "0f3e7fcac664e66c",
+"first_seen": "2026-12-05T06:13:26+00:00",
+"parts": {
+"cv": 0.658,
+"domaine": 0.551,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.418
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"logistique",
+"sourcing",
+"international"
+],
+"score": 44
 },
 {
 "id": "indeed-9f1fb57647001b33",
@@ -1645,7 +1645,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.474
+"appris": 0.473
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1697,7 +1697,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.399
+"appris": 0.398
 },
 "duree_txt": "3 à 6 mois",
 "debut_txt": "janvier",
@@ -1808,7 +1808,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.423
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -2773,7 +2773,7 @@
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.275
+"appris": 0.274
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -4138,7 +4138,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.18
+"appris": 0.181
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4237,7 +4237,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.913,
+"cv": 0.91,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4263,7 +4263,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.91,
+"cv": 0.913,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4346,7 +4346,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.226
+"appris": 0.227
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5574,7 +5574,7 @@
 "titre": 0.0,
 "debut": 0.6,
 "duree": 0.6,
-"appris": 0.108
+"appris": 0.109
 },
 "duree_txt": "",
 "debut_txt": "avril",
@@ -6071,7 +6071,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.112
+"appris": 0.113
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6839,40 +6839,40 @@
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-27T17:43"
+"at": "2026-12-27T22:47"
 },
 "Linkedin": {
 "ok": true,
-"message": "86 offres",
-"n": 86,
-"at": "2026-12-27T17:47"
+"message": "55 offres",
+"n": 55,
+"at": "2026-12-27T22:50"
 },
 "Indeed": {
 "ok": true,
-"message": "13 offres",
-"n": 13,
-"at": "2026-12-27T17:48"
+"message": "14 offres",
+"n": 14,
+"at": "2026-12-27T22:51"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-27T17:49"
+"at": "2026-12-27T22:52"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-27T17:49"
+"at": "2026-12-27T22:52"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-27T17:49"
+"at": "2026-12-27T22:52"
 }
 },
-"updated": "2026-12-27T17:43:23+00:00",
+"updated": "2026-12-27T22:47:29+00:00",
 "apprentissage": {
 "n_avis": 66,
 "n_pos": 18,
@@ -6881,6 +6881,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-27T17:43:23+00:00",
-"last_added": 2
+"last_collect": "2026-12-27T22:47:29+00:00",
+"last_added": 0
 }
