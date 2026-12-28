@@ -6833,47 +6833,48 @@
 "linkedin-4504621027": "2026-12-26",
 "linkedin-4504075540": "2026-12-27",
 "linkedin-4399149603": "2026-12-27",
-"indeed-f9f49e7488e79ef4": "2026-12-28"
+"indeed-f9f49e7488e79ef4": "2026-12-28",
+"linkedin-4506194026": "2026-12-28"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-28T06:12"
+"at": "2026-12-28T11:58"
 },
 "Linkedin": {
 "ok": true,
-"message": "63 offres",
-"n": 63,
-"at": "2026-12-28T06:14"
+"message": "70 offres",
+"n": 70,
+"at": "2026-12-28T12:01"
 },
 "Indeed": {
 "ok": true,
-"message": "14 offres",
-"n": 14,
-"at": "2026-12-28T06:15"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-28T12:02"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-28T06:15"
+"at": "2026-12-28T12:02"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-28T06:15"
+"at": "2026-12-28T12:02"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-28T06:15"
+"at": "2026-12-28T12:03"
 }
 },
-"updated": "2026-12-28T06:11:38+00:00",
+"updated": "2026-12-28T11:58:01+00:00",
 "apprentissage": {
 "n_avis": 66,
 "n_pos": 18,
@@ -6882,6 +6883,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-28T06:11:38+00:00",
+"last_collect": "2026-12-28T11:58:01+00:00",
 "last_added": 0
 }
