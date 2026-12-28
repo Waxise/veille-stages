@@ -387,7 +387,7 @@
 "titre": 1.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.574
+"appris": 0.573
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -1029,7 +1029,7 @@
 "score": 45
 },
 {
-"id": "linkedin-4497522884",
+"id": "linkedin-4497819912",
 "source": "linkedin",
 "title": "International Talent Acquisition Officer (F/H)",
 "company": "Mouratoglou Tennis Center",
@@ -1059,7 +1059,7 @@
 "score": 45
 },
 {
-"id": "linkedin-4497819912",
+"id": "linkedin-4497522884",
 "source": "linkedin",
 "title": "International Talent Acquisition Officer (F/H)",
 "company": "Mouratoglou Tennis Center",
@@ -1476,7 +1476,7 @@
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.38
+"appris": 0.381
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1803,12 +1803,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.759,
+"cv": 0.762,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.423
+"appris": 0.424
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -1829,12 +1829,12 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.762,
+"cv": 0.759,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.424
+"appris": 0.423
 },
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
@@ -3215,7 +3215,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.26
+"appris": 0.261
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -3438,7 +3438,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.198
+"appris": 0.197
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4741,7 +4741,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.206
+"appris": 0.207
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4846,7 +4846,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.167
+"appris": 0.168
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5630,7 +5630,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.133
+"appris": 0.134
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6870,47 +6870,57 @@
 "linkedin-4506698784": "2026-12-28",
 "linkedin-4506809121": "2026-12-28",
 "linkedin-4506699572": "2026-12-28",
-"indeed-5281d7dcdb2f0227": "2026-12-28"
+"indeed-5281d7dcdb2f0227": "2026-12-28",
+"linkedin-4505029780": "2026-12-28",
+"linkedin-4494665407": "2026-12-28",
+"linkedin-4494661536": "2026-12-28",
+"linkedin-4494660610": "2026-12-28",
+"linkedin-4494653775": "2026-12-28",
+"linkedin-4494659546": "2026-12-28",
+"linkedin-4505282105": "2026-12-28",
+"linkedin-4504419205": "2026-12-28",
+"linkedin-4506698817": "2026-12-28",
+"linkedin-4506811090": "2026-12-28"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-28T17:56"
+"at": "2026-12-28T22:54"
 },
 "Linkedin": {
 "ok": true,
-"message": "73 offres",
-"n": 73,
-"at": "2026-12-28T17:59"
+"message": "94 offres",
+"n": 94,
+"at": "2026-12-28T22:58"
 },
 "Indeed": {
 "ok": true,
-"message": "10 offres",
-"n": 10,
-"at": "2026-12-28T17:59"
+"message": "9 offres",
+"n": 9,
+"at": "2026-12-28T22:59"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-28T18:00"
+"at": "2026-12-28T22:59"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-28T18:00"
+"at": "2026-12-28T23:00"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-28T18:00"
+"at": "2026-12-28T23:00"
 }
 },
-"updated": "2026-12-28T17:55:45+00:00",
+"updated": "2026-12-28T22:54:21+00:00",
 "apprentissage": {
 "n_avis": 66,
 "n_pos": 18,
@@ -6919,6 +6929,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-28T17:55:45+00:00",
-"last_added": 1
+"last_collect": "2026-12-28T22:54:21+00:00",
+"last_added": 0
 }
