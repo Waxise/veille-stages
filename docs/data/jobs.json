@@ -14,7 +14,7 @@
 "fp": "7658901dd9a8ba2a",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.794,
+"cv": 0.796,
 "domaine": 0.952,
 "titre": 1.0,
 "debut": 0.8,
@@ -81,7 +81,7 @@
 }
 ],
 "parts": {
-"cv": 0.944,
+"cv": 0.945,
 "domaine": 0.962,
 "titre": 1.0,
 "debut": 0.1,
@@ -112,7 +112,7 @@
 "fp": "8d72a74044a85e9b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.606,
+"cv": 0.612,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -145,7 +145,7 @@
 "fp": "907905d1bdca3ad2",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.547,
+"cv": 0.55,
 "domaine": 0.939,
 "titre": 1.0,
 "debut": 0.5,
@@ -183,7 +183,7 @@
 "fp": "e2dc013888ffeb84",
 "first_seen": "2026-12-23T11:54:46+00:00",
 "parts": {
-"cv": 0.55,
+"cv": 0.554,
 "domaine": 0.814,
 "titre": 1.0,
 "debut": 0.8,
@@ -214,7 +214,7 @@
 "fp": "d6ac507599d2ffb4",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.731,
+"cv": 0.734,
 "domaine": 0.743,
 "titre": 1.0,
 "debut": 0.5,
@@ -249,7 +249,7 @@
 }
 ],
 "parts": {
-"cv": 0.509,
+"cv": 0.513,
 "domaine": 0.781,
 "titre": 1.0,
 "debut": 1.0,
@@ -279,7 +279,7 @@
 "fp": "d2132547cbbc981d",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.322,
+"cv": 0.326,
 "domaine": 0.909,
 "titre": 1.0,
 "debut": 0.5,
@@ -315,7 +315,7 @@
 "fp": "ec208d6f169ec4cd",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.42,
+"cv": 0.423,
 "domaine": 0.687,
 "titre": 0.6,
 "debut": 1.0,
@@ -352,7 +352,7 @@
 "fp": "9e3f20de47eac1c0",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.901,
+"cv": 0.902,
 "domaine": 0.79,
 "titre": 1.0,
 "debut": 0.5,
@@ -410,12 +410,12 @@
 "fp": "bfc712fc31e69d5c",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.623,
+"cv": 0.628,
 "domaine": 0.982,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.452
+"appris": 0.453
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -441,7 +441,7 @@
 "fp": "291930979cf4e07a",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.768,
+"cv": 0.77,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -470,12 +470,12 @@
 "fp": "a0838c4267db9635",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.305,
+"cv": 0.31,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.1,
 "duree": 1.0,
-"appris": 0.581
+"appris": 0.582
 },
 "duree_txt": "4 mois",
 "debut_txt": "juin",
@@ -505,7 +505,7 @@
 "fp": "356cd91953af56a7",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.697,
+"cv": 0.7,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 1.0,
@@ -533,12 +533,12 @@
 "fp": "f9ad0dd42a99d322",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.106,
+"cv": 0.105,
 "domaine": 0.865,
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.499
+"appris": 0.498
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -562,7 +562,7 @@
 "fp": "64e7497e5fe87760",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.342,
+"cv": 0.346,
 "domaine": 0.722,
 "titre": 1.0,
 "debut": 0.45,
@@ -591,12 +591,12 @@
 "fp": "aba82b16b0d42e72",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.684,
+"cv": 0.688,
 "domaine": 0.687,
 "titre": 1.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.338
+"appris": 0.339
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -632,6 +632,35 @@
 "score": 50
 },
 {
+"id": "indeed-36aba1e764a21883",
+"source": "indeed",
+"title": "Chargé(e) commercial B2B et partenariats- marque décoration art contemporain - STAGE",
+"company": "SPACE - Art Gallery",
+"location": "Saint-Paul, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=36aba1e764a21883",
+"description": "**Miquaseo** est un projet artistique contemporain spécialisé dans la création d'œuvres en mosaïque photographique imprimées sur plexiglas, produites en éditions limitées. Chaque œuvre offre une double lecture : une image visible à distance, composée de centaines de détails à découvrir de près.\n\nDans le cadre de notre développement, nous recherchons un(e) **stagiaire en Développement Commercial, Vente & Partenariats Artistiques** afin de participer activement à la croissance de la galerie et de la marque.\n\n**Vos missions :**\n\nCe stage est partagé entre deux univers complémentaires : le **développement commercial B2B** et **l'accueil des visiteurs au sein de la galerie**.\n\nDéveloppement commercial & partenariats\n\n* Identifier et contacter de nouveaux partenaires : galeries d'art, hôtels, restaurants, architectes, décorateurs, concept stores, entreprises...\n* Participer à la création d'offres professionnelles et de partenariats.\n* Réaliser des actions de prospection par téléphone, e-mail, LinkedIn ou Instagram.\n* Rechercher des opportunités d'exposition, d'événements et de collaborations.\n* Suivre les prospects et participer au développement commercial de la marque.\n\nVente & galerie d'art\n\n* Accueillir les visiteurs de la galerie.\n* Présenter l'univers artistique de Miquaseo et expliquer le concept des œuvres.\n* Conseiller les clients et les accompagner dans leur choix.\n* Participer aux ventes et à l'expérience client.\n* Veiller à la bonne présentation de la galerie et des œuvres.\n\n**Profil recherché :**\n\nNous recherchons une personne curieuse, dynamique et ayant envie de découvrir le fonctionnement d'une galerie d'art contemporaine.\n\nQualités appréciées :\n\n* Excellent relationnel et sens du contact.\n* Goût pour la vente et le conseil client.\n* Intérêt pour l'art, le design, la décoration ou le luxe.\n* Esprit d'initiative et autonomie.\n* Bon niveau rédactionnel.\n* Sens de l'organisation.\n* Maîtrise des outils bureautiques et des réseaux sociaux (Canva, Instagram, LinkedIn...).\n* L'anglais est un plus.\n\n**Ce que ce stage vous apportera**\n\nVous découvrirez le fonctionnement d'une galerie d'art indépendante en participant directement à son développement.\n\nVous développerez des compétences concrètes en :\n\n* Vente et relation client.\n* Développement commercial B2B.\n* Prospection et négociation.\n* Communication professionnelle.\n* Création de partenariats.\n* Marketing et stratégie de marque.\n* Organisation d'événements artistiques.\n* Découverte du marché de l'art contemporain.\n\nVous serez pleinement intégré(e) à l'activité de la galerie et participerez à des missions variées, avec une réelle autonomie.r\n\n**Aucun frais n'est demandé au candidat. L'établissement de formation est librement choisi par le stagiaire.**\n\nRémunération : 400,00€ à 1 000,00€ par mois\n\nQuestion(s) de présélection:\n\n* Avez-vous de l'expérience en B2B/commerce ?\n* êtes-vous disponible et véhiculé pour venir à St Paul de Vence ?\n* Quelle durée minimum/maximum vous avez pour le stage/alternance ? À partir de quelle date ?\n\nLieu du poste : Télétravail hybride (06570 Saint-Paul)",
+"date_posted": "2026-12-30",
+"contract": "internship",
+"distance_km": null,
+"fp": "dba45c5d1707e97e",
+"first_seen": "2026-12-30T11:53:00+00:00",
+"parts": {
+"cv": 0.205,
+"domaine": 0.722,
+"titre": 1.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.473
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"développement commercial",
+"commercial"
+],
+"score": 50
+},
+{
 "id": "linkedin-4496981086",
 "source": "linkedin",
 "title": "STAGE - Assistant(e) Direction & Opérations - Boutique Nice Mode - Janvier 2027",
@@ -645,7 +674,7 @@
 "fp": "baed5f2ab1e3ba3f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.468,
+"cv": 0.472,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.8,
@@ -674,7 +703,7 @@
 "fp": "98811b1d8e6fecf9",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.677,
+"cv": 0.681,
 "domaine": 0.302,
 "titre": 0.0,
 "debut": 0.8,
@@ -687,6 +716,34 @@
 "commerciale"
 ],
 "score": 49
+},
+{
+"id": "linkedin-4496726825",
+"source": "linkedin",
+"title": "Stage Finance Business Partner H/F",
+"company": "EA Pharma",
+"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
+"url": "https://www.linkedin.com/jobs/view/4496726825",
+"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
+"date_posted": "2026-12-01",
+"contract": "internship",
+"distance_km": 24.6,
+"fp": "58f34303b5c1fb4f",
+"first_seen": "2026-12-01T13:19:50+00:00",
+"parts": {
+"cv": 0.644,
+"domaine": 0.302,
+"titre": 0.0,
+"debut": 0.8,
+"duree": 1.0,
+"appris": 0.566
+},
+"duree_txt": "6 mois",
+"debut_txt": "janvier",
+"mots": [
+"commerciale"
+],
+"score": 48
 },
 {
 "id": "linkedin-4504584008",
@@ -707,42 +764,14 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.452
+"appris": 0.451
 },
 "duree_txt": "",
 "debut_txt": "",
 "mots": [
 "logistique"
 ],
-"score": 48
-},
-{
-"id": "linkedin-4496726825",
-"source": "linkedin",
-"title": "Stage Finance Business Partner H/F",
-"company": "EA Pharma",
-"location": "Mougins, Provence-Alpes-Côte d'Azur, France",
-"url": "https://www.linkedin.com/jobs/view/4496726825",
-"description": "**Et si vous rejoigniez le laboratoire qui affiche la plus forte croissance en pharmacie en France depuis 3 ans ?**\n**EA Pharma**\nest une société française experte en santé naturelle et nutrition depuis 1948. Basée à Sophia Antipolis, elle est la filiale française du groupe international Olyos, adossé à\n**Motion Equity Partners**\n, fonds de private equity européen de référence.\n  \n  \nAvec\n**+38% en 2023, +46% en 2024 et +34% en 2025,**\nEA Pharma est, trois années de suite, le laboratoire affichant la plus forte croissance en valeur sur les compléments alimentaires en pharmacies et parapharmacies en France, se hissant aujourd'hui au rang de\n**4ᵉ laboratoire du secteur.**\nDerrière cette trajectoire, un portefeuille de marques premium et reconnues :\n**Granions, Eafit et Punch Power.**\nEA Pharma maîtrise l'ensemble de la chaîne : de la formulation scientifique, dans le respect des standards pharmaceutiques, jusqu'à la commercialisation. Avec ses sites de production et logistiques implantés en France, et une force de vente terrain active sur tout le territoire, EA Pharma s'appuie sur un outil industriel solide et intégré. Son modèle commercial, orienté sell-out et innovation, lui permet de gagner des parts de marché de façon durable.\n  \n  \nUne équipe à taille humaine, agile, dans un groupe international où la culture entrepreneuriale et l'initiative sont valorisées.\n  \n  \nEngagé dans une démarche d'amélioration continue en matière sociale et environnementale, notre mission est de contribuer au bien-être de tous.\n  \n  \nAvec une volonté de se développer activement, nous poursuivons notre croissance, à la fois organique, mais aussi externe. C'est dans ce cadre, que nous recrutons\n**un(e) Stagiaire Finance Business Partner.**\n**Avantages**\n\n* Engagement en faveur du bien-être et du sport (prise en charge d'événements sportifs, environnement adapté...)\n* Remboursement transport (50%)\n* Convention Collective Industrie Pharma\n* Tickets restaurants\n* Congés autorisés\n\nLe groupe pharmaceutique EA PHARMA recrute un(e) Stagiaire Finance Business Partner pour accompagner sa croissance.\n  \n  \n**Tes Principales Missions**\nDans une entreprise et un environnement dynamique, tu auras la possibilité de te développer et d'apprendre, tout en contribuant directement à la croissance et à la structuration de nos activités. Les missions de stage pourront concerner, selon profil et besoins, l'analyse financière & controlling sur nos périmètres marketing & ventes ou sur nos activités industrielles, ou sur bien des projets de Business Analysis.\n  \n  \nAu sein de la Direction financière et en collaboration avec ton manager, tes missions pourront inclure :\n  \n  \n**Structuration des Process de mesure de la performance**\n\n* Analyse de variation du Chiffre d'Affaires, par canal, par marque\n* Analyse de la variation de la Marge Brute, dans un environnement coût volatil\n* Contribution à la mise en place des cycles de revue de performance\n* Fiabilisation des prix de revient industriels\n* Suivi de la performance des sites de production\n* La rédaction de reporting à destination de la DAF et de la Direction Générale\n* Optimisation de certains process de reporting\n\n**Analyses De ROI / Recommandations D'améliorations**\n\n* Analyse et suivi de la performance des innovations\n* ROI des activités marketing : promotions, challenges pharmacies, animations, publicités, etc.\n* Recommandations sur politique commerciale\n\n**Business Analysis**\n\n* Analyse des résultats commerciaux, mise en place d'outils de suivi et de prévisions :\n* Concevoir des tableaux de bord de suivi de la performance commerciale et des outils de reporting pour les commerciaux, les distributeurs ;\n* Analyser les bases de données (calcul de performance de l'activité / étude du chiffre d'affaires par clients, par produits, par régions, par commerciaux, par canaux de vente / volumétrie des commandes on ou off-line / analyse d'audience dans le cas de digital business analyst / études mix-marketing...) ;\n* Élaborer des rapports d'activité à destination de la direction des ventes, de la direction générale ;\n* Participer, en lien avec la DSI, à l'optimisation des outils et des analyses prédictives.\n\nCes différentes missions te permettront de travailler en équipe (y compris avec les partenaires multifonctionnels en dehors de l'équipe finance), de développer tes capacités analytiques, d'être exposé au management, et de créer une vraie différence.\n  \n  \n**Ton Profil**\nTu as un profil financier et tu es...\n  \n  \n\n* Étudiant(e) Bac+4/5 en finances / contrôle de gestion / Business Analysis ;\n* Curieux/se, organisé(e), avec un bon esprit de synthèse et d'analyse ;\n* Aptitude confirmée à évoluer dans un environnement international ;\n* Autonome et tu as un très bon relationnel ;\n* Force de proposition et tu as une capacité de communication pour établir des recommandations stratégiques et des axes d'amélioration (techniques, informatiques, organisationnels) ;\n* Organisé(e) pour pouvoir intervenir sur plusieurs projets simultanément, et tu as une aisance relationnelle pour travailler avec différents services (Marketing, financiers, communications...) ;\n\n**Le Grand Plus**\n\n* Tu as déjà eu une première expérience réussie : stage en cabinet d'audit ou en conseil, stage dans l'industrie FMCG ou pharmaceutique.\n* Tu as déjà travaillé sur un ERP\n* Excel n'a aucun secret pour toi, tu le maîtrises parfaitement ! (Power BI aussi idéalement !)\n\n**Informations pratiques**\n\n* Lieu de travail : Mougins/Sophia Antipolis (06)\n* Durée : 6 mois en stage (convention de stage obligatoire)\n* Disponibilité : à compter de janvier 2027",
-"date_posted": "2026-12-01",
-"contract": "internship",
-"distance_km": 24.6,
-"fp": "58f34303b5c1fb4f",
-"first_seen": "2026-12-01T13:19:50+00:00",
-"parts": {
-"cv": 0.639,
-"domaine": 0.302,
-"titre": 0.0,
-"debut": 0.8,
-"duree": 1.0,
-"appris": 0.566
-},
-"duree_txt": "6 mois",
-"debut_txt": "janvier",
-"mots": [
-"commerciale"
-],
-"score": 48
+"score": 47
 },
 {
 "id": "linkedin-4487021917",
@@ -758,7 +787,7 @@
 "fp": "8159d3aa1f1a7b08",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.893,
+"cv": 0.894,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -787,7 +816,7 @@
 "fp": "4907b4d1c32878f0",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.433,
+"cv": 0.435,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -816,7 +845,7 @@
 "fp": "a27d0026247bec71",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.301,
+"cv": 0.306,
 "domaine": 0.711,
 "titre": 1.0,
 "debut": 0.5,
@@ -846,7 +875,7 @@
 "fp": "40bf8ce355e32f28",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.834,
+"cv": 0.836,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -872,7 +901,7 @@
 "fp": "9079d69465c4e42c",
 "first_seen": "2026-12-03T00:09:46+00:00",
 "parts": {
-"cv": 0.631,
+"cv": 0.636,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
@@ -901,7 +930,7 @@
 "fp": "d17782f8ca402cab",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.752,
+"cv": 0.754,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.5,
@@ -935,7 +964,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.413
+"appris": 0.412
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -959,7 +988,7 @@
 "fp": "c37a0c0e3333e415",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.917,
+"cv": 0.918,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -985,12 +1014,12 @@
 "fp": "0216713065927e9d",
 "first_seen": "2026-12-03T07:37:32+00:00",
 "parts": {
-"cv": 0.603,
+"cv": 0.608,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.507
+"appris": 0.508
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -1019,7 +1048,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.445
+"appris": 0.443
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1042,7 +1071,7 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.66,
+"cv": 0.661,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
@@ -1072,12 +1101,12 @@
 "fp": "0f3e7fcac664e66c",
 "first_seen": "2026-12-05T06:13:26+00:00",
 "parts": {
-"cv": 0.657,
+"cv": 0.664,
 "domaine": 0.551,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.418
+"appris": 0.419
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1086,7 +1115,7 @@
 "sourcing",
 "international"
 ],
-"score": 44
+"score": 45
 },
 {
 "id": "indeed-9f1fb57647001b33",
@@ -1102,12 +1131,12 @@
 "fp": "27e8d02f7b76e1dd",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.813,
+"cv": 0.815,
 "domaine": 0.66,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.462
+"appris": 0.463
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1134,7 +1163,7 @@
 "fp": "d5db0e283df95680",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.844,
+"cv": 0.846,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.5,
@@ -1167,7 +1196,7 @@
 "titre": 1.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.426
+"appris": 0.425
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1190,7 +1219,7 @@
 "fp": "db47f53f1d880d1c",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.848,
+"cv": 0.849,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1216,7 +1245,7 @@
 "fp": "1fd4a0b1a123b4d0",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.771,
+"cv": 0.773,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.8,
@@ -1245,12 +1274,12 @@
 "fp": "3df929bd61e43d7c",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.626,
+"cv": 0.631,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 1.0,
-"appris": 0.484
+"appris": 0.485
 },
 "duree_txt": "6 mois",
 "debut_txt": "avril",
@@ -1274,12 +1303,12 @@
 "fp": "598040b801ce83cb",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.517,
+"cv": 0.521,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.516
+"appris": 0.515
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
@@ -1300,7 +1329,7 @@
 "fp": "f6071f0f3b7cfb53",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.738,
+"cv": 0.741,
 "domaine": 0.451,
 "titre": 0.0,
 "debut": 0.8,
@@ -1329,12 +1358,12 @@
 "fp": "65f59b63171683fc",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.129,
+"cv": 0.127,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.496
+"appris": 0.495
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1363,7 +1392,7 @@
 "fp": "00af93ca2e598be1",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.318,
+"cv": 0.323,
 "domaine": 0.568,
 "titre": 0.6,
 "debut": 0.5,
@@ -1419,12 +1448,12 @@
 "fp": "171645933be7a052",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.616,
+"cv": 0.621,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.475
+"appris": 0.476
 },
 "duree_txt": "6 mois",
 "debut_txt": "février",
@@ -1445,7 +1474,7 @@
 "fp": "50359014da33f032",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.369,
+"cv": 0.373,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -1471,12 +1500,12 @@
 "fp": "45242db83ae28bc6",
 "first_seen": "2026-12-19T22:43:23+00:00",
 "parts": {
-"cv": 0.17,
+"cv": 0.167,
 "domaine": 0.585,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.381
+"appris": 0.38
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1501,7 +1530,7 @@
 "fp": "e52635cd631d1623",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.784,
+"cv": 0.786,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 1.0,
@@ -1529,7 +1558,7 @@
 "fp": "95fd539ba320f0b1",
 "first_seen": "2026-12-14T12:58:47+00:00",
 "parts": {
-"cv": 0.674,
+"cv": 0.678,
 "domaine": 0.473,
 "titre": 0.0,
 "debut": 0.8,
@@ -1558,7 +1587,7 @@
 "fp": "35637fff1eaba6ae",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.72,
+"cv": 0.723,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1584,7 +1613,7 @@
 "fp": "b7033cbf7dc0f145",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.456,
+"cv": 0.458,
 "domaine": 0.632,
 "titre": 1.0,
 "debut": 0.1,
@@ -1612,12 +1641,12 @@
 "fp": "62c89643cebd678e",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.599,
+"cv": 0.604,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.369
+"appris": 0.37
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -1640,7 +1669,7 @@
 "fp": "798f63638484b8fd",
 "first_seen": "2026-12-27T17:43:23+00:00",
 "parts": {
-"cv": 0.868,
+"cv": 0.869,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1666,7 +1695,7 @@
 "fp": "c0e9fc91c82038c9",
 "first_seen": "2026-12-19T05:49:11+00:00",
 "parts": {
-"cv": 0.821,
+"cv": 0.823,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -1692,7 +1721,7 @@
 "fp": "f5449ad0a2330a40",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.852,
+"cv": 0.853,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.8,
@@ -1719,7 +1748,7 @@
 "fp": "112bd72d00e4c125",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.609,
+"cv": 0.614,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -1745,7 +1774,7 @@
 "fp": "de44e181ea598a7f",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.929,
+"cv": 0.93,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -1777,7 +1806,7 @@
 "fp": "3ac53c2607d6329b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.561,
+"cv": 0.564,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -1787,7 +1816,7 @@
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
 "mots": [],
-"score": 36
+"score": 37
 },
 {
 "id": "linkedin-4484730098",
@@ -1829,7 +1858,7 @@
 "fp": "feaf63cc6be01fbb",
 "first_seen": "2026-12-11T23:24:07+00:00",
 "parts": {
-"cv": 0.761,
+"cv": 0.767,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -1839,6 +1868,35 @@
 "duree_txt": "3 à 4 mois",
 "debut_txt": "",
 "mots": [],
+"score": 36
+},
+{
+"id": "indeed-7323ea47c5f4c534",
+"source": "indeed",
+"title": "Assistant(e) e-commerce - secteur décoration art contemporain (H/F) - STAGE",
+"company": "SPACE - Art Gallery",
+"location": "Saint-Paul, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=7323ea47c5f4c534",
+"description": "Miquaseo est un projet artistique contemporain spécialisé dans la création d’œuvres visuelles composées de milliers d’images miniatures formant une image globale.\n\nLes œuvres sont imprimées sur plexiglas en éditions limitées, et diffusées à la fois en ligne et en galerie.  \nLe projet se situe à la croisée de l’art contemporain, du design et du e-commerce, avec une approche moderne de la diffusion artistique : réseaux sociaux, ventes en ligne, collaborations et événements.\n\nL’activité est basée à Saint-Paul-de-Vence, au cœur d’un environnement artistique reconnu. Les bureaux sont situés dans une galerie d’art partenaire, qui accueille régulièrement des visiteurs, expositions et événements.  \nDans le cadre du développement de la marque, nous recherchons une personne motivée pour développer les partenariats professionnels et le réseau de distribution.\n\n**Description du poste**\n\nVous participerez à la gestion quotidienne de l’activité e-commerce et des opérations liées aux commandes clients.\n\nCe poste est idéal pour découvrir concrètement le fonctionnement d’une **marque artistique vendue en ligne**, de la commande jusqu’à la livraison.\n\n**Gestion des commandes**\n\n* Préparation des commandes clients\n* Emballage et organisation des expéditions\n* Suivi des livraisons avec les transporteurs\n* Gestion des retours et des éventuels problèmes de livraison\n\n**Service client (SAV)**\n\n* Réponse aux demandes clients par email\n* Suivi des commandes et des livraisons\n* Gestion des réclamations et recherche de solutions\n\n**Logistique**\n\n* Organisation du stock et du matériel d’expédition\n* Préparation des colis et contrôle des produits\n* Suivi des flux logistiques\n\n**E-commerce**\n\n* Participation à la gestion de la boutique en ligne\n* Mise en ligne de produits\n* Mise à jour des fiches produits\n\nSelon les profils, certaines missions de communication pourront également s'ajouter :\n\n* participation à la création de contenu\n* aide lors d’événements ou d’expositions\n* assistance aux activités de la galerie partenaire\n\n**Profil recherché**\n\nNous recherchons une personne **organisée, sérieuse et polyvalente**, ayant envie de s’impliquer dans un projet entrepreneurial.\n\nProfil idéal :\n\n* Intérêt pour **l’e-commerce ou l’entrepreneuriat**\n* Sens de l’organisation et rigueur\n* Autonomie et esprit pratique\n* Bon relationnel et sens du service client\n* Capacité à gérer plusieurs missions différentes\n\nUne première expérience avec des outils comme **Shopify ou des plateformes e-commerce** est un plus.\n\nNote Indeed : Offre de stage / Aucun frais d'entrée / L'école est libre de choix par le candidat\n\nRémunération : 400,00€ à 1 000,00€ par mois\n\nQuestion(s) de présélection:\n\n* Est-ce que vous êtes disponible pour travailler à St Paul de Vence (06) ?\n* Quelle est la durée minimale/maximale de votre stage/alternance ? À partir de quelle période ?\n* Est-ce que vous avez de l'expérience dans le secteur du e-commerce et/ou de la préparation de commande ?\n\nLieu du poste : Télétravail hybride (06570 Saint-Paul)",
+"date_posted": "2026-12-30",
+"contract": "internship",
+"distance_km": null,
+"fp": "7d53d5abe81a923b",
+"first_seen": "2026-12-30T11:53:00+00:00",
+"parts": {
+"cv": 0.302,
+"domaine": 0.513,
+"titre": 0.6,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.341
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [
+"flux",
+"e-commerce"
+],
 "score": 36
 },
 {
@@ -1889,7 +1947,7 @@
 }
 ],
 "parts": {
-"cv": 0.578,
+"cv": 0.581,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 1.0,
@@ -1915,12 +1973,12 @@
 "fp": "c87df4c0a4f53b32",
 "first_seen": "2026-12-06T17:57:42+00:00",
 "parts": {
-"cv": 0.165,
+"cv": 0.163,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.3,
 "duree": 1.0,
-"appris": 0.367
+"appris": 0.366
 },
 "duree_txt": "5 mois",
 "debut_txt": "mai",
@@ -1944,7 +2002,7 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.593,
+"cv": 0.596,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.8,
@@ -1972,12 +2030,12 @@
 "fp": "1bc62139cc0f26c5",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.177,
+"cv": 0.175,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.37
+"appris": 0.369
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2027,7 +2085,7 @@
 "fp": "505aef357f13550a",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.474,
+"cv": 0.479,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2053,7 +2111,7 @@
 "fp": "528c077eddc881b4",
 "first_seen": "2026-12-29T06:37:39+00:00",
 "parts": {
-"cv": 0.756,
+"cv": 0.759,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2079,12 +2137,12 @@
 "fp": "272522dc9a6e78f7",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.536,
+"cv": 0.539,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.4
+"appris": 0.401
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2105,7 +2163,7 @@
 "fp": "8a5a782014940767",
 "first_seen": "2026-12-15T18:34:04+00:00",
 "parts": {
-"cv": 0.774,
+"cv": 0.777,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.8,
@@ -2133,7 +2191,7 @@
 "fp": "189a4c22eac0d52a",
 "first_seen": "2026-12-03T19:12:17+00:00",
 "parts": {
-"cv": 0.667,
+"cv": 0.671,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
@@ -2161,7 +2219,7 @@
 "fp": "37bc3d086b753279",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.7,
+"cv": 0.704,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.5,
@@ -2195,12 +2253,12 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.838,
+"cv": 0.842,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.359
+"appris": 0.36
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2221,7 +2279,7 @@
 "fp": "2e1fbc0265f4cdac",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.841,
+"cv": 0.839,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2247,12 +2305,12 @@
 "fp": "41f951977f0115fd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.471,
+"cv": 0.476,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.394
+"appris": 0.395
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2273,7 +2331,7 @@
 "fp": "d0cba8e1d6562dd7",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.799,
+"cv": 0.801,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 1.0,
@@ -2299,7 +2357,7 @@
 "fp": "d82b7110f7ecff01",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.745,
+"cv": 0.748,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
@@ -2331,7 +2389,7 @@
 }
 ],
 "parts": {
-"cv": 0.647,
+"cv": 0.652,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.45,
@@ -2360,7 +2418,7 @@
 "fp": "85e91c7ce8da98c2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.789,
+"cv": 0.791,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
@@ -2386,7 +2444,7 @@
 "fp": "dc6623bd8e3f1bea",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.59,
+"cv": 0.593,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2412,7 +2470,7 @@
 "fp": "bc5bc77921e43b0b",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.705,
+"cv": 0.708,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.5,
@@ -2425,7 +2483,7 @@
 "flux",
 "stocks"
 ],
-"score": 29
+"score": 30
 },
 {
 "id": "indeed-c599fe34d256ce67",
@@ -2441,12 +2499,12 @@
 "fp": "63315217d084fcce",
 "first_seen": "2026-12-21T17:53:36+00:00",
 "parts": {
-"cv": 0.65,
+"cv": 0.655,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 1.0,
-"appris": 0.24
+"appris": 0.241
 },
 "duree_txt": "6 mois",
 "debut_txt": "mars",
@@ -2470,7 +2528,7 @@
 "fp": "be6d9bd5abea5cbd",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.728,
+"cv": 0.731,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2498,7 +2556,7 @@
 "fp": "d0a6cf5497d0c241",
 "first_seen": "2026-12-13T12:16:08+00:00",
 "parts": {
-"cv": 0.693,
+"cv": 0.697,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.5,
@@ -2526,12 +2584,12 @@
 "fp": "862d73d3a1f4c8c8",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.554,
+"cv": 0.558,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.331
+"appris": 0.332
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -2552,7 +2610,7 @@
 "fp": "b483543eda94364b",
 "first_seen": "2026-12-05T17:58:08+00:00",
 "parts": {
-"cv": 0.366,
+"cv": 0.369,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
@@ -2580,7 +2638,7 @@
 "fp": "56ae3e74f4cf6ebd",
 "first_seen": "2026-12-23T17:56:02+00:00",
 "parts": {
-"cv": 0.709,
+"cv": 0.712,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2606,7 +2664,7 @@
 "fp": "4fa57b36eaf01ba3",
 "first_seen": "2026-12-16T11:57:00+00:00",
 "parts": {
-"cv": 0.872,
+"cv": 0.873,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.1,
@@ -2635,7 +2693,7 @@
 "fp": "c889be5c25c62cf9",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.539,
+"cv": 0.543,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.8,
@@ -2663,7 +2721,7 @@
 "fp": "33332ef7335f9697",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.533,
+"cv": 0.536,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -2689,7 +2747,7 @@
 "fp": "925289b68011c663",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.426,
+"cv": 0.428,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2715,7 +2773,7 @@
 "fp": "919861fb95b1a9e5",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.663,
+"cv": 0.667,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2741,7 +2799,7 @@
 "fp": "97d6d0890cdcac19",
 "first_seen": "2026-12-20T22:56:28+00:00",
 "parts": {
-"cv": 0.46,
+"cv": 0.462,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2767,7 +2825,7 @@
 "fp": "6f4d3c3268c8bfdc",
 "first_seen": "2026-12-29T11:56:27+00:00",
 "parts": {
-"cv": 0.564,
+"cv": 0.567,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -2793,7 +2851,7 @@
 "fp": "b04285659ae3e4b2",
 "first_seen": "2026-12-21T11:57:10+00:00",
 "parts": {
-"cv": 0.724,
+"cv": 0.727,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -2820,7 +2878,7 @@
 "fp": "f6fe3db78a798e4c",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.81,
+"cv": 0.812,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -2846,12 +2904,12 @@
 "fp": "2abb5cb047180d23",
 "first_seen": "2026-12-05T12:03:21+00:00",
 "parts": {
-"cv": 0.506,
+"cv": 0.51,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.202
+"appris": 0.203
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2874,12 +2932,12 @@
 "fp": "13684b162baf38ff",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.636,
+"cv": 0.64,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.317
+"appris": 0.318
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -2900,7 +2958,7 @@
 "fp": "97ca711302b2c722",
 "first_seen": "2026-12-26T17:43:35+00:00",
 "parts": {
-"cv": 0.681,
+"cv": 0.685,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2926,7 +2984,7 @@
 "fp": "88b7f092d3148cf8",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.67,
+"cv": 0.674,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2952,7 +3010,7 @@
 "fp": "4fe8907f4a05773c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.558,
+"cv": 0.561,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -2984,7 +3042,7 @@
 "fp": "da29c96131b2a0ca",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.612,
+"cv": 0.618,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.5,
@@ -3012,7 +3070,7 @@
 "fp": "32f35fe39255aa6d",
 "first_seen": "2026-12-27T17:43:23+00:00",
 "parts": {
-"cv": 0.859,
+"cv": 0.861,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.6,
@@ -3040,7 +3098,7 @@
 "fp": "338446ca2af54eaa",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.372,
+"cv": 0.376,
 "domaine": 0.244,
 "titre": 0.0,
 "debut": 0.3,
@@ -3068,7 +3126,7 @@
 "fp": "ac05e3181d6a342b",
 "first_seen": "2026-12-08T12:19:17+00:00",
 "parts": {
-"cv": 0.734,
+"cv": 0.737,
 "domaine": 0.381,
 "titre": 0.0,
 "debut": 0.5,
@@ -3097,12 +3155,12 @@
 "fp": "7edb1fde75a6e3c8",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.829,
+"cv": 0.831,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
 "duree": 0.6,
-"appris": 0.239
+"appris": 0.24
 },
 "duree_txt": "",
 "debut_txt": "mars",
@@ -3123,7 +3181,7 @@
 "fp": "8c56fd6499e6aebd",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.716,
+"cv": 0.719,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3149,12 +3207,12 @@
 "fp": "3b9f7638a123c27c",
 "first_seen": "2026-12-02T13:22:53+00:00",
 "parts": {
-"cv": 0.1,
+"cv": 0.099,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.228
+"appris": 0.227
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3177,7 +3235,7 @@
 "fp": "56483238b86505ad",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.404,
+"cv": 0.407,
 "domaine": 0.429,
 "titre": 0.0,
 "debut": 0.8,
@@ -3206,7 +3264,7 @@
 "fp": "868ed461a7fbc4a1",
 "first_seen": "2026-12-28T17:55:45+00:00",
 "parts": {
-"cv": 0.856,
+"cv": 0.857,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.3,
@@ -3218,6 +3276,32 @@
 "mots": [
 "stocks"
 ],
+"score": 25
+},
+{
+"id": "indeed-5314966c1151e18a",
+"source": "indeed",
+"title": "Stage Communication Digitale & IA (6 mois) - H/F",
+"company": "IBD Monaco",
+"location": "Monaco, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=5314966c1151e18a",
+"description": "L'IA transforme les métiers de la communication. Vous voulez l'apprendre sur de vrais projets clients ?\n\nIBD Monaco est une agence de communication 360° basée à Monaco : réseaux sociaux, design graphique, sites web et campagnes digitales. Avec AIM, notre studio créatif dédié à l'IA, nous concevons aussi des visuels et packshots IA, des vidéos, des boutiques e-commerce et des outils IA sur mesure.\n\nNous recherchons un(e) stagiaire pour accompagner notre équipe de 6 personnes et participer au développement d'AIM.\n\n**Vos missions**\n\nSocial media & contenu\n\n* Participer aux stratégies de communication et aux plannings éditoriaux\n* Créer des contenus (posts, reels, stories) et animer les comptes de nos clients\n* Suivre les performances et contribuer aux reportings\n\nCréation & IA avec AIM\n\n* Produire des visuels, packshots et vidéos avec des outils d'IA générative\n* Rédiger, tester et améliorer des prompts\n* Participer à la création d'outils IA et à l'automatisation de tâches\n* Assurer une veille sur les nouveaux outils et usages\n\nDéveloppement de l'agence\n\n* Contribuer à la communication d'IBD Monaco et d'AIM (réseaux sociaux, newsletter, campagnes Ads)\n* Participer à la veille concurrentielle et à la prospection\n\n**Votre profil**\n\n* Étudiant(e) de niveau licence à master (Bac +3 à Bac +5) en communication, digital, marketing ou IA\n* Vous utilisez déjà des outils d'IA et gardez un regard critique sur leurs résultats\n* À l'aise avec les réseaux sociaux et à l'écrit, avec un bon sens visuel\n* Curieux(se), autonome et organisé(e)\n* La maîtrise d'outils de création, de montage ou d'automatisation est un plus\n\n**Informations pratiques**\n\n* Type de contrat : stage, convention obligatoire\n* Durée : 6 mois\n* Début : dès que possible\n* Lieu : Monaco, en présentiel du lundi au jeudi\n* Télétravail : 1 jour par semaine, le vendredi\n* Horaires : temps plein, 39 h par semaine maximum\n* Gratification : 700 € par mois\n* Avantage : prise en charge du transport quotidien\n\n**Pour postuler**  \nEnvoyez votre CV, vos disponibilités et quelques lignes sur un projet ou un usage de l'IA dont vous êtes fier(e) à peter@ibd-monaco.com. Portfolio ou comptes créés bienvenus.\n\nRémunération : 700,00€ par mois\n\nAvantages :\n\n* Prise en charge du transport quotidien\n\nLieu du poste : En présentiel",
+"date_posted": "2026-12-30",
+"contract": "fulltime, internship",
+"distance_km": 13.3,
+"fp": "a2a3e0bf9e34678c",
+"first_seen": "2026-12-30T11:53:00+00:00",
+"parts": {
+"cv": 0.6,
+"domaine": 0.077,
+"titre": 0.0,
+"debut": 0.45,
+"duree": 1.0,
+"appris": 0.258
+},
+"duree_txt": "6 mois",
+"debut_txt": "dès que possible",
+"mots": [],
 "score": 25
 },
 {
@@ -3234,7 +3318,7 @@
 "fp": "2eef7148506b72b9",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.503,
+"cv": 0.507,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 1.0,
@@ -3262,12 +3346,12 @@
 "fp": "a6e712f385528329",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.38,
+"cv": 0.383,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.261
+"appris": 0.26
 },
 "duree_txt": "5 mois",
 "debut_txt": "",
@@ -3288,7 +3372,7 @@
 "fp": "f42e13480a0990ef",
 "first_seen": "2026-12-18T17:45:49+00:00",
 "parts": {
-"cv": 0.524,
+"cv": 0.528,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3314,7 +3398,7 @@
 "fp": "cae7639b6395dbeb",
 "first_seen": "2026-12-12T23:13:34+00:00",
 "parts": {
-"cv": 0.584,
+"cv": 0.587,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.1,
@@ -3342,7 +3426,7 @@
 "fp": "4833831edd86bff9",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.543,
+"cv": 0.546,
 "domaine": 0.33,
 "titre": 0.0,
 "debut": 0.1,
@@ -3371,7 +3455,7 @@
 "fp": "87b261a262129c81",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.879,
+"cv": 0.88,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.8,
@@ -3397,7 +3481,7 @@
 "fp": "25d691256deda8b8",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.494,
+"cv": 0.498,
 "domaine": 0.405,
 "titre": 0.0,
 "debut": 0.6,
@@ -3426,7 +3510,7 @@
 "fp": "08e54c7d73f3525b",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.438,
+"cv": 0.441,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3452,7 +3536,7 @@
 "fp": "910f9d9acfefa3c0",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.325,
+"cv": 0.329,
 "domaine": 0.711,
 "titre": 0.0,
 "debut": 0.5,
@@ -3485,7 +3569,7 @@
 "fp": "0f1126f6b147e0b9",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.896,
+"cv": 0.897,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3511,7 +3595,7 @@
 "fp": "7323fd2247c1e676",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.712,
+"cv": 0.715,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3537,7 +3621,7 @@
 "fp": "3960dc870eae1dce",
 "first_seen": "2026-12-12T18:14:13+00:00",
 "parts": {
-"cv": 0.484,
+"cv": 0.489,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3563,12 +3647,12 @@
 "fp": "954c66e6bbd7c86c",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.452,
+"cv": 0.454,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.266
+"appris": 0.265
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -3589,7 +3673,7 @@
 "fp": "5e97c127ee7e8677",
 "first_seen": "2026-12-22T22:50:00+00:00",
 "parts": {
-"cv": 0.62,
+"cv": 0.625,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -3621,7 +3705,7 @@
 "fp": "f4f14ac1f40c0595",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.478,
+"cv": 0.482,
 "domaine": 0.356,
 "titre": 0.0,
 "debut": 0.5,
@@ -3650,12 +3734,12 @@
 "fp": "78bb010c47e0515e",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.205,
+"cv": 0.202,
 "domaine": 0.33,
 "titre": 0.6,
 "debut": 0.5,
 "duree": 0.15,
-"appris": 0.204
+"appris": 0.203
 },
 "duree_txt": "2 mois",
 "debut_txt": "",
@@ -3678,7 +3762,7 @@
 "fp": "7c6e601589427d92",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.575,
+"cv": 0.578,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3704,7 +3788,7 @@
 "fp": "93a1f7d84e8b8885",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.464,
+"cv": 0.466,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3713,6 +3797,32 @@
 },
 "duree_txt": "4 à 6 mois",
 "debut_txt": "février",
+"mots": [],
+"score": 22
+},
+{
+"id": "indeed-a55fea34b90dae22",
+"source": "indeed",
+"title": "Stage 2 MOIS - Assistant wedding planner",
+"company": "D Day Wedding Planner Nice",
+"location": "Nice, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=a55fea34b90dae22",
+"description": "***STAGE DE 2 MOIS MAXIMUM***\n\n**À propos du poste**\n\nEn intégrant l’équipe de D DAY WEDDING PLANNER NICE vous intégrez la plus grande agence de Wedding Planner en France. D Day Wedding Planner c’est une expertise de 11 ans ainsi que 34 franchises en France, en Suisse, en Belgique et au Canada. Une équipe d’entrepreneuses en robe rouge prête à travailler autant qu’il le faudra pour confectionner sur mesure le mariage de chaque futurs mariés.\n\nLors de ce stage vous mettrez en pratique vos connaissances théoriques et développerez des actions en faveur de l’accroissement de l’image de marque. Cela à travers les réseaux sociaux et le site internet. Je cherche des personnes également motivées en mesure de m’accompagner sur les mariages afin d’assurer la mise en place, la coordination et la gestion des imprévus.\n\n**Vos missions :**\n\n* Aider à la création de supports de communication 50% : Rédaction des articles de blog, Recherches des tendances, Création de contenu (publication, stories, ...)\n* Coordination évènementiel 30% : Accompagnement sur les mariages, Répondre aux sollicitations, Gestion des imprévus, Relationnel prestataires, Coordination de l’évènement\n* Organisation évènementielle 20 % : Recherche des prestataires, Comparaison des devis, Rétroplanning\n\n**Profil recherché** :\n\nVous êtes fait(e) pour ce poste si vous avez :\n\n* Il est impératif de vivre dans **les Alpes-Maritimes** pour ce poste\n* Une bonne maîtrise de Microsoft Office, Word press et Canva\n* Connaissance et maitrise des différents réseaux sociaux ainsi que leurs outils\n* De solides compétences en communication écrite et orale en français. **L'anglais est un plus**\n* Un intérêt marqué pour la communication et l'évènementiel\n* Une capacité à travailler en équipe tout en étant autonome dans vos missions\n* Un sens de l'organisation et une attention aux détails\n\n**Compétences** :\n\n* Créativité, notamment pour la création sur les réseaux sociaux\n* Gestion du stress\n* Un sourire à toute épreuve\n\n**Informations supplémentaires**\n\n* Stage conventionné de deux mois maximum\n* Possibilité d’effectuer une partie du stage à distance\n* Grande autonomie sur l’organisation de son travail\n* Travail parfois le samedi\n* Pas d’expérience professionnelle requise\n* Débutants acceptés\n\nType d'emploi : Stage\n\nRémunération : 1,00€ par an\n\nAvantages :\n\n* Flextime\n* Prise en charge du transport quotidien\n* Travail à domicile occasionnel\n\nLieu du poste : Télétravail hybride (06100 Nice)",
+"date_posted": "2026-12-30",
+"contract": "internship",
+"distance_km": 0.0,
+"fp": "23a513f3512e8049",
+"first_seen": "2026-12-30T11:53:00+00:00",
+"parts": {
+"cv": 0.469,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.15,
+"appris": 0.265
+},
+"duree_txt": "2 mois",
+"debut_txt": "",
 "mots": [],
 "score": 22
 },
@@ -3730,7 +3840,7 @@
 "fp": "63543db99b40dfaf",
 "first_seen": "2026-12-19T11:44:41+00:00",
 "parts": {
-"cv": 0.513,
+"cv": 0.517,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.1,
@@ -3762,7 +3872,7 @@
 "fp": "58958ca09b41093f",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.362,
+"cv": 0.366,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -3788,7 +3898,7 @@
 "fp": "64c842cf6231203b",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.876,
+"cv": 0.877,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -3816,7 +3926,7 @@
 "fp": "f4fd38b844a979da",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.41,
+"cv": 0.413,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3842,7 +3952,7 @@
 "fp": "63b7674a838008b2",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.825,
+"cv": 0.827,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -3868,7 +3978,7 @@
 "fp": "68aa3fe65baf991e",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.274,
+"cv": 0.276,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3894,7 +4004,7 @@
 "fp": "cbdc1e56e1093e19",
 "first_seen": "2026-12-10T12:46:38+00:00",
 "parts": {
-"cv": 0.328,
+"cv": 0.332,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3920,7 +4030,7 @@
 "fp": "4ff3bdf30040c200",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.481,
+"cv": 0.486,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 1.0,
@@ -3946,7 +4056,7 @@
 "fp": "49d09f8cd703f58e",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.296,
+"cv": 0.298,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -3972,7 +4082,7 @@
 "fp": "d93f308fa819d190",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.291,
+"cv": 0.293,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -3998,7 +4108,7 @@
 "fp": "8656c90df3a5108b",
 "first_seen": "2026-12-15T23:31:23+00:00",
 "parts": {
-"cv": 0.407,
+"cv": 0.41,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.1,
@@ -4024,7 +4134,7 @@
 "fp": "d9f0cd537528c853",
 "first_seen": "2026-12-26T17:43:35+00:00",
 "parts": {
-"cv": 0.642,
+"cv": 0.647,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4055,7 +4165,7 @@
 "titre": 0.0,
 "debut": 0.1,
 "duree": 0.6,
-"appris": 0.135
+"appris": 0.134
 },
 "duree_txt": "",
 "debut_txt": "juillet",
@@ -4083,7 +4193,7 @@
 "fp": "ede2d0f24141915a",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.571,
+"cv": 0.574,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -4109,7 +4219,7 @@
 "fp": "d65d108623a88553",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.488,
+"cv": 0.492,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4135,7 +4245,7 @@
 "fp": "e35657a4b7f5c778",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.778,
+"cv": 0.781,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 1.0,
@@ -4161,7 +4271,7 @@
 "fp": "18b47c530deb8bcf",
 "first_seen": "2026-12-12T12:20:23+00:00",
 "parts": {
-"cv": 0.806,
+"cv": 0.808,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4187,12 +4297,12 @@
 "fp": "f282955646581445",
 "first_seen": "2026-12-26T22:46:00+00:00",
 "parts": {
-"cv": 0.136,
+"cv": 0.134,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.8,
 "duree": 1.0,
-"appris": 0.201
+"appris": 0.2
 },
 "duree_txt": "6 mois",
 "debut_txt": "janvier",
@@ -4213,7 +4323,7 @@
 "fp": "e7217e69a45ebfbe",
 "first_seen": "2026-12-29T17:55:56+00:00",
 "parts": {
-"cv": 0.259,
+"cv": 0.262,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4239,12 +4349,12 @@
 "fp": "841f015ad840c082",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.385,
+"cv": 0.388,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.181
+"appris": 0.18
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4265,12 +4375,12 @@
 "fp": "144149855e696d36",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.741,
+"cv": 0.744,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.18
+"appris": 0.181
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4291,7 +4401,7 @@
 "fp": "1748123a30cf8cb4",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.331,
+"cv": 0.335,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.3,
@@ -4317,7 +4427,7 @@
 "fp": "74f14eb6639b9885",
 "first_seen": "2026-12-04T12:19:19+00:00",
 "parts": {
-"cv": 0.803,
+"cv": 0.805,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4343,7 +4453,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.91,
+"cv": 0.914,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4369,7 +4479,7 @@
 "fp": "a26f824d4b1d7c58",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.913,
+"cv": 0.911,
 "domaine": 0.077,
 "titre": 0.0,
 "debut": 0.6,
@@ -4395,7 +4505,7 @@
 "fp": "ae3602c63d6922cb",
 "first_seen": "2026-12-07T23:19:45+00:00",
 "parts": {
-"cv": 0.43,
+"cv": 0.432,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4421,7 +4531,7 @@
 "fp": "390a3a55c78e1b4b",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.528,
+"cv": 0.531,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4447,12 +4557,12 @@
 "fp": "d5a775af48de9bf5",
 "first_seen": "2026-12-17T05:54:16+00:00",
 "parts": {
-"cv": 0.281,
+"cv": 0.283,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.227
+"appris": 0.226
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4473,7 +4583,7 @@
 "fp": "5996b5e14789a5ff",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.253,
+"cv": 0.255,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4525,7 +4635,7 @@
 "fp": "eca892572597ea40",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.356,
+"cv": 0.359,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4551,12 +4661,12 @@
 "fp": "0f47bd1175d9106e",
 "first_seen": "2026-12-26T17:43:35+00:00",
 "parts": {
-"cv": 0.117,
+"cv": 0.115,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.223
+"appris": 0.222
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4577,7 +4687,7 @@
 "fp": "729148e6f9346846",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.441,
+"cv": 0.444,
 "domaine": 0.113,
 "titre": 0.0,
 "debut": 0.5,
@@ -4603,7 +4713,7 @@
 "fp": "1ec94fcdebc2474e",
 "first_seen": "2026-12-14T18:37:10+00:00",
 "parts": {
-"cv": 0.263,
+"cv": 0.265,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4629,7 +4739,7 @@
 "fp": "5ffa7c012b25a5c7",
 "first_seen": "2026-12-02T19:14:56+00:00",
 "parts": {
-"cv": 0.308,
+"cv": 0.313,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4655,7 +4765,7 @@
 "fp": "0de261b1bdcde5f3",
 "first_seen": "2026-12-09T12:50:22+00:00",
 "parts": {
-"cv": 0.491,
+"cv": 0.495,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4681,7 +4791,7 @@
 "fp": "7ee51e4754e7c667",
 "first_seen": "2026-12-11T12:39:02+00:00",
 "parts": {
-"cv": 0.267,
+"cv": 0.269,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4707,7 +4817,7 @@
 "fp": "8d42b88d5c9683af",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.587,
+"cv": 0.59,
 "domaine": 0.274,
 "titre": 0.0,
 "debut": 0.1,
@@ -4736,12 +4846,12 @@
 "fp": "fc9d7333274a2e43",
 "first_seen": "2026-12-16T17:47:41+00:00",
 "parts": {
-"cv": 0.288,
+"cv": 0.29,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.18
+"appris": 0.179
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4762,7 +4872,7 @@
 "fp": "fcc7bf2da9517276",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.445,
+"cv": 0.447,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4788,12 +4898,12 @@
 "fp": "123b4defa66f20e4",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.653,
+"cv": 0.658,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.156
+"appris": 0.157
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4814,12 +4924,12 @@
 "fp": "3a6a26ca46bd77c6",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.184,
+"cv": 0.182,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.207
+"appris": 0.206
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4845,7 +4955,7 @@
 "titre": 0.0,
 "debut": 0.8,
 "duree": 0.6,
-"appris": 0.182
+"appris": 0.181
 },
 "duree_txt": "",
 "debut_txt": "janvier",
@@ -4893,7 +5003,7 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.415,
+"cv": 0.418,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -4919,7 +5029,7 @@
 "fp": "489b099ad9a05139",
 "first_seen": "2026-12-29T17:55:56+00:00",
 "parts": {
-"cv": 0.581,
+"cv": 0.584,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -4945,12 +5055,12 @@
 "fp": "81fac509a31be797",
 "first_seen": "2026-12-06T12:00:05+00:00",
 "parts": {
-"cv": 0.352,
+"cv": 0.356,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.168
+"appris": 0.167
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -4971,12 +5081,12 @@
 "fp": "8bdddb34b81c15df",
 "first_seen": "2026-12-22T05:59:10+00:00",
 "parts": {
-"cv": 0.15,
+"cv": 0.148,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.162
+"appris": 0.161
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -4997,7 +5107,7 @@
 "fp": "51ee776a387da73c",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.335,
+"cv": 0.339,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5023,7 +5133,7 @@
 "fp": "ecb1fa9008fbd000",
 "first_seen": "2026-12-09T23:22:40+00:00",
 "parts": {
-"cv": 0.249,
+"cv": 0.251,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5049,12 +5159,12 @@
 "fp": "845d1634fcdee1ba",
 "first_seen": "2026-12-05T22:58:06+00:00",
 "parts": {
-"cv": 0.146,
+"cv": 0.144,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.189
+"appris": 0.188
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5075,12 +5185,12 @@
 "fp": "449188e46dc64e78",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.11,
+"cv": 0.108,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.187
+"appris": 0.186
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5101,7 +5211,7 @@
 "fp": "6b969a1f8733f40e",
 "first_seen": "2026-12-26T17:43:35+00:00",
 "parts": {
-"cv": 0.4,
+"cv": 0.403,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5127,7 +5237,7 @@
 "fp": "9203e9007de595de",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.448,
+"cv": 0.45,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -5153,7 +5263,7 @@
 "fp": "9b6eaeba94ae7c89",
 "first_seen": "2026-12-07T12:18:35+00:00",
 "parts": {
-"cv": 0.345,
+"cv": 0.349,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.5,
@@ -5179,12 +5289,12 @@
 "fp": "79535544851e995d",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.122,
+"cv": 0.12,
 "domaine": 0.181,
 "titre": 0.0,
 "debut": 0.3,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.15
 },
 "duree_txt": "",
 "debut_txt": "mai",
@@ -5207,7 +5317,7 @@
 "fp": "75efb84858d3a943",
 "first_seen": "2026-12-11T18:34:06+00:00",
 "parts": {
-"cv": 0.748,
+"cv": 0.751,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5233,7 +5343,7 @@
 "fp": "4b339411ded38f0e",
 "first_seen": "2026-12-14T07:16:09+00:00",
 "parts": {
-"cv": 0.284,
+"cv": 0.286,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5264,7 +5374,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.171
+"appris": 0.17
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5311,7 +5421,7 @@
 "fp": "61bc81341ee1fc16",
 "first_seen": "2026-12-10T23:38:46+00:00",
 "parts": {
-"cv": 0.567,
+"cv": 0.57,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5337,7 +5447,7 @@
 "fp": "cbb660e27a90a44c",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.338,
+"cv": 0.342,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5363,7 +5473,7 @@
 "fp": "82809c10ee924889",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.278,
+"cv": 0.28,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5389,7 +5499,7 @@
 "fp": "b660ac6c3013936e",
 "first_seen": "2026-12-08T18:04:41+00:00",
 "parts": {
-"cv": 0.376,
+"cv": 0.379,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5415,12 +5525,12 @@
 "fp": "c237fdd38d1ac4b0",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.16,
+"cv": 0.158,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.163
+"appris": 0.162
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5441,7 +5551,7 @@
 "fp": "f148ceec1f11afb6",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.315,
+"cv": 0.32,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5467,7 +5577,7 @@
 "fp": "5034e5ade4ebe575",
 "first_seen": "2026-12-24T11:55:44+00:00",
 "parts": {
-"cv": 0.396,
+"cv": 0.399,
 "domaine": 0.039,
 "titre": 0.0,
 "debut": 0.3,
@@ -5493,12 +5603,12 @@
 "fp": "6049ecf3ed5e5d9c",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.125,
+"cv": 0.123,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.153
+"appris": 0.152
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5519,7 +5629,7 @@
 "fp": "b67807ab76cd7259",
 "first_seen": "2026-12-18T22:46:10+00:00",
 "parts": {
-"cv": 0.256,
+"cv": 0.259,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5545,7 +5655,7 @@
 "fp": "6b4d4bcc2caedb37",
 "first_seen": "2026-12-03T13:29:42+00:00",
 "parts": {
-"cv": 0.499,
+"cv": 0.503,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5571,12 +5681,12 @@
 "fp": "4b6136dfcbad0192",
 "first_seen": "2026-11-30T21:28:44+00:00",
 "parts": {
-"cv": 0.193,
+"cv": 0.191,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.151
+"appris": 0.15
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5597,12 +5707,12 @@
 "fp": "8debb8a19336af73",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.088,
+"cv": 0.087,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.161
+"appris": 0.16
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5628,7 +5738,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.146
+"appris": 0.145
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5649,7 +5759,7 @@
 "fp": "71ff7784837367e2",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.392,
+"cv": 0.395,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5701,12 +5811,12 @@
 "fp": "c88054efd3a3be34",
 "first_seen": "2026-12-25T17:48:49+00:00",
 "parts": {
-"cv": 0.043,
+"cv": 0.042,
 "domaine": 0.213,
 "titre": 0.0,
 "debut": 0.6,
 "duree": 0.6,
-"appris": 0.109
+"appris": 0.108
 },
 "duree_txt": "",
 "debut_txt": "avril",
@@ -5729,12 +5839,12 @@
 "fp": "5aae1201bb11e976",
 "first_seen": "2026-12-09T18:30:44+00:00",
 "parts": {
-"cv": 0.197,
+"cv": 0.194,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.134
+"appris": 0.133
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5756,7 +5866,7 @@
 "fp": "430a45cb6915478f",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.311,
+"cv": 0.316,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5782,7 +5892,7 @@
 "fp": "5d3fc40515793b9d",
 "first_seen": "2026-12-01T13:19:50+00:00",
 "parts": {
-"cv": 0.52,
+"cv": 0.524,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5808,7 +5918,7 @@
 "fp": "601bfee628c328a5",
 "first_seen": "2026-12-01T19:01:41+00:00",
 "parts": {
-"cv": 0.359,
+"cv": 0.363,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5886,12 +5996,38 @@
 "fp": "8a105948ac6e91ef",
 "first_seen": "2026-12-17T17:48:51+00:00",
 "parts": {
-"cv": 0.189,
+"cv": 0.186,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
 "appris": 0.126
+},
+"duree_txt": "",
+"debut_txt": "",
+"mots": [],
+"score": 13
+},
+{
+"id": "indeed-546d6cadfd7f7092",
+"source": "indeed",
+"title": "Assistant(e) marketing et communication dans de secteur de l'art et la décoration (H/F) - STAGE",
+"company": "SPACE - Art Gallery",
+"location": "Saint-Paul, B8, France",
+"url": "https://fr.indeed.com/viewjob?jk=546d6cadfd7f7092",
+"description": "**À propos de Miquaseo**\n\nMiquaseo est un projet artistique contemporain spécialisé dans la création d’œuvres visuelles composées de milliers d’images miniatures formant une image globale.  \nLes œuvres sont imprimées sur plexiglas en éditions limitées et diffusées en ligne, en galerie et lors d’événements.  \nLe projet se situe à la croisée de l’art contemporain, du design et du digital, avec une approche moderne de la diffusion artistique : réseaux sociaux, e-commerce, collaborations, influence et événements.  \nL’activité est basée à Saint-Paul-de-Vence, au sein d’une galerie d’art partenaire.\n\n**Description du poste :**\n\nDans le cadre du développement de Miquaseo, nous recherchons une personne pour participer à la communication globale du projet, au développement de sa visibilité et à la mise en place d’actions marketing.  \nVous interviendrez notamment sur les réseaux sociaux, la création de contenu, l’influence, le marketing digital, la communication événementielle et la mise en valeur des œuvres.\n\n**Missions principales :**\n\n* Participation à la stratégie de communication et au développement de l’image de marque\n* Création de contenus pour Instagram, TikTok, Pinterest, Facebook et autres plateformes\n* Réalisation de Reels, vidéos courtes, stories et contenus visuels\n* Captation de contenus à la galerie, en atelier ou lors d’événements\n* Publication et gestion des réseaux sociaux\n* Veille sur les tendances, formats viraux et bonnes pratiques social media\n* Rédaction de contenus pour les réseaux sociaux, newsletters, site internet ou supports de communication\n* Réalisation de mockups, montages et visuels de présentation pour mettre en situation les œuvres et les collections\n* Création de supports de communication : dossiers de présentation, invitations, visuels événementiels, présentations simples\n* Recherche et prise de contact avec des influenceurs, créateurs de contenu, médias, blogs ou partenaires pertinents\n* Participation à la communication autour des expositions, vernissages, événements, collaborations et lancements\n* Veille sur les tendances art, design, décoration, réseaux sociaux, e-commerce et marketing digital\n\n**Profil recherché**\n\nNous recherchons une personne créative, curieuse et motivée, avec un intérêt pour la communication, le marketing digital et les réseaux sociaux.\n\n**Profil idéal :**\n\n* Intérêt pour l’art, la culture, le design, la décoration ou le lifestyle\n* Bonne compréhension des réseaux sociaux et des formats actuels\n* À l’aise avec la création de contenu photo et vidéo\n* Sensibilité esthétique et sens de l’image\n* Bonnes qualités rédactionnelles\n* Autonomie, créativité et esprit d’initiative\n* Intérêt pour l’influence, le marketing, l’e-commerce et le développement de marque\n* À l’aise avec les outils de création visuelle pour réaliser des montages, mockups ou supports de communication\n\nLa maîtrise d’outils comme CapCut, Canva, Photoshop est un plus.\n\n**Ce que nous proposons**\n\nUne expérience concrète au sein d’un projet artistique en développement, mêlant art contemporain, communication, marketing digital, e-commerce, influence et événementiel.\n\nVous participerez directement au développement de la visibilité d’une marque artistique, dans un environnement créatif, vivant et polyvalent.\n\n**Note Indeed :** Offre de stage / Aucun frais d’entrée / L’école est libre de choix par le candidat.\n\nRémunération : 300,00€ à 1 000,00€ par mois\n\nQuestion(s) de présélection:\n\n* Est-ce que vous êtes disponible pour travailler à St Paul de Vence (06) ?\n* Est-ce que vous avez de l'expérience dans le secteur de la communication/réseaux sociaux ?\n* Est-ce que vous avez de l'expérience dans le secteur de l'art ?\n* Quelle est la durée minimum/maximum de votre stage/alternance ? Quand devez vous commencer ?\n\nLieu du poste : Télétravail hybride (06570 Saint-Paul)",
+"date_posted": "2026-12-30",
+"contract": "internship",
+"distance_km": null,
+"fp": "5b69c54a732aa00d",
+"first_seen": "2026-12-30T11:53:00+00:00",
+"parts": {
+"cv": 0.248,
+"domaine": 0.039,
+"titre": 0.0,
+"debut": 0.5,
+"duree": 0.6,
+"appris": 0.117
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5912,7 +6048,7 @@
 "fp": "4399d575c122ad38",
 "first_seen": "2026-12-22T17:55:03+00:00",
 "parts": {
-"cv": 0.688,
+"cv": 0.692,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -5938,12 +6074,12 @@
 "fp": "9bd697c3839faf59",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.056,
+"cv": 0.055,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.137
+"appris": 0.136
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5964,12 +6100,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.349,
+"cv": 0.353,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.094
+"appris": 0.095
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -5990,12 +6126,12 @@
 "fp": "9b55712c8327bae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.076,
+"cv": 0.075,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.125
+"appris": 0.124
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6016,7 +6152,7 @@
 "fp": "3dea1c6dae6ed820",
 "first_seen": "2026-11-30T21:00:04+00:00",
 "parts": {
-"cv": 0.132,
+"cv": 0.13,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6042,7 +6178,7 @@
 "fp": "6e634ca0c6f2473c",
 "first_seen": "2026-12-10T07:01:06+00:00",
 "parts": {
-"cv": 0.389,
+"cv": 0.392,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6068,7 +6204,7 @@
 "fp": "279ac3652fb6ed7e",
 "first_seen": "2026-12-01T23:57:29+00:00",
 "parts": {
-"cv": 0.27,
+"cv": 0.273,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6146,7 +6282,7 @@
 "fp": "5a2a4d937c971ae4",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.064,
+"cv": 0.063,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6172,12 +6308,12 @@
 "fp": "5f0f7df8bb39f50a",
 "first_seen": "2026-12-04T18:11:35+00:00",
 "parts": {
-"cv": 0.201,
+"cv": 0.199,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.096
+"appris": 0.095
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6203,7 +6339,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.113
+"appris": 0.112
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6224,7 +6360,7 @@
 "fp": "6c4043109b3eb9eb",
 "first_seen": "2026-12-15T06:53:42+00:00",
 "parts": {
-"cv": 0.156,
+"cv": 0.154,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6234,7 +6370,7 @@
 "duree_txt": "",
 "debut_txt": "",
 "mots": [],
-"score": 11,
+"score": 10,
 "autres_sources": []
 },
 {
@@ -6251,12 +6387,12 @@
 "fp": "4ca0b3d8b13f4d51",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.143,
+"cv": 0.141,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
+"appris": 0.092
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6283,7 +6419,7 @@
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.103
+"appris": 0.102
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6304,12 +6440,12 @@
 "fp": "90fac61cf04332eb",
 "first_seen": "2026-12-10T18:39:37+00:00",
 "parts": {
-"cv": 0.08,
+"cv": 0.079,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.096
+"appris": 0.095
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6330,7 +6466,7 @@
 "fp": "d418e4ad4d4478d4",
 "first_seen": "2026-11-30T20:53:50+00:00",
 "parts": {
-"cv": 0.113,
+"cv": 0.112,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
@@ -6414,12 +6550,12 @@
 "fp": "9ba90e228ef03a17",
 "first_seen": "2026-11-30T21:36:42+00:00",
 "parts": {
-"cv": 0.033,
+"cv": 0.032,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 0.6,
-"appris": 0.093
+"appris": 0.092
 },
 "duree_txt": "",
 "debut_txt": "",
@@ -6440,12 +6576,12 @@
 "fp": "2a584f8e7c29650f",
 "first_seen": "2026-12-26T11:45:10+00:00",
 "parts": {
-"cv": 0.072,
+"cv": 0.071,
 "domaine": 0.0,
 "titre": 0.0,
 "debut": 0.5,
 "duree": 1.0,
-"appris": 0.077
+"appris": 0.076
 },
 "duree_txt": "6 mois",
 "debut_txt": "",
@@ -7006,47 +7142,48 @@
 "linkedin-4505321581": "2026-12-30",
 "linkedin-4505352038": "2026-12-30",
 "linkedin-4505330986": "2026-12-30",
-"linkedin-4506814154": "2026-12-30"
+"linkedin-4506814154": "2026-12-30",
+"linkedin-4507375076": "2026-12-30"
 },
 "status": {
 "France Travail": {
 "ok": true,
 "message": "0 nouvelles offres via le site (0 vues)",
 "n": 0,
-"at": "2026-12-30T06:02"
+"at": "2026-12-30T11:53"
 },
 "Linkedin": {
 "ok": true,
-"message": "74 offres",
-"n": 74,
-"at": "2026-12-30T06:08"
+"message": "80 offres",
+"n": 80,
+"at": "2026-12-30T12:00"
 },
 "Indeed": {
 "ok": true,
-"message": "9 offres",
-"n": 9,
-"at": "2026-12-30T06:09"
+"message": "13 offres",
+"n": 13,
+"at": "2026-12-30T12:01"
 },
 "Google": {
 "ok": true,
 "message": "0 offres",
 "n": 0,
-"at": "2026-12-30T06:09"
+"at": "2026-12-30T12:02"
 },
 "HelloWork": {
 "ok": true,
 "message": "0 nouvelles offres (0 vues)",
 "n": 0,
-"at": "2026-12-30T06:09"
+"at": "2026-12-30T12:02"
 },
 "Alertes email": {
 "ok": true,
 "message": "0 nouvelles offres (0 emails lus)",
 "n": 0,
-"at": "2026-12-30T06:09"
+"at": "2026-12-30T12:02"
 }
 },
-"updated": "2026-12-30T06:01:39+00:00",
+"updated": "2026-12-30T11:53:00+00:00",
 "apprentissage": {
 "n_avis": 66,
 "n_pos": 18,
@@ -7055,6 +7192,6 @@
 "methode": "embeddings"
 },
 "zone": "Nice + 30 km",
-"last_collect": "2026-12-30T06:01:39+00:00",
-"last_added": 0
+"last_collect": "2026-12-30T11:53:00+00:00",
+"last_added": 5
 }
